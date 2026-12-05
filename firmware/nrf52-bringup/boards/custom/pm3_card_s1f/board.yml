@@ -1,0 +1,6 @@
+board:
+  name: pm3_card_s1f
+  full_name: PM3 Card S1F
+  vendor: others
+  socs:
+    - name: nrf52840

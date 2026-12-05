@@ -1,0 +1,14 @@
+{
+ "named_schematic_pins": 791,
+ "physical_pin_differences": 0,
+ "schematic_nets": 160,
+ "routing_vias": 821,
+ "smallest_trace_mm": 0.09400032,
+ "minimum_drill_mm": 0.29999939999999997,
+ "pours_mm2": {
+  "('GND', 15)": 1323.5502357676874,
+  "('GND', 18)": 1257.1241438141622,
+  "('CORE_1V0', 16)": 85.79467151457888,
+  "('IO_3V3', 17)": 76.39337597398443
+ }
+}

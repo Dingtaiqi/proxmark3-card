@@ -1,0 +1,101 @@
+/dts-v1/;
+#include <nordic/nrf52840_qiaa.dtsi>
+#include <zephyr/dt-bindings/gpio/gpio.h>
+#include <zephyr/dt-bindings/adc/adc.h>
+#include <zephyr/dt-bindings/adc/nrf-saadc.h>
+#include <zephyr/dt-bindings/pinctrl/nrf-pinctrl.h>
+
+/ {
+	model = "PM3 Card S1F";
+	compatible = "pm3,card-s1f";
+	chosen {
+		zephyr,sram = &sram0;
+		zephyr,flash = &flash0;
+	};
+	zephyr,user {
+		system-en-gpios = <&gpio1 13 GPIO_ACTIVE_HIGH>;
+		io-channels = <&adc 0>;
+		aux-en-gpios = <&gpio0 12 GPIO_ACTIVE_HIGH>;
+		io-en-gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;
+		afe-en-gpios = <&gpio1 10 GPIO_ACTIVE_HIGH>;
+		flash-cs-gpios = <&gpio0 27 GPIO_ACTIVE_LOW>;
+		flash-io2-gpios = <&gpio0 8 GPIO_ACTIVE_HIGH>;
+		flash-io3-gpios = <&gpio0 0 GPIO_ACTIVE_HIGH>;
+		fpga-prog-gpios = <&gpio1 6 GPIO_ACTIVE_LOW>;
+		fpga-done-gpios = <&gpio1 4 GPIO_ACTIVE_HIGH>;
+		fpga-init-gpios = <&gpio0 16 GPIO_ACTIVE_LOW>;
+		fpga-din-gpios = <&gpio0 1 GPIO_ACTIVE_HIGH>;
+		fpga-cclk-gpios = <&gpio0 13 GPIO_ACTIVE_HIGH>;
+		fpga-cs-gpios = <&gpio0 22 GPIO_ACTIVE_LOW>;
+		muxsel-hipkd-gpios = <&gpio1 15 GPIO_ACTIVE_HIGH>;
+		muxsel-hiraw-gpios = <&gpio0 28 GPIO_ACTIVE_HIGH>;
+		muxsel-lopkd-gpios = <&gpio0 31 GPIO_ACTIVE_HIGH>;
+		muxsel-loraw-gpios = <&gpio0 29 GPIO_ACTIVE_HIGH>;
+		sam-din-gpios = <&gpio1 0 GPIO_ACTIVE_HIGH>;
+		sam-dout-gpios = <&gpio0 4 GPIO_ACTIVE_HIGH>;
+		sam-frame-gpios = <&gpio0 25 GPIO_ACTIVE_HIGH>;
+		sam-sck-gpios = <&gpio0 24 GPIO_ACTIVE_HIGH>;
+	};
+};
+
+&adc {
+    status = "okay";
+    #address-cells = <1>;
+    #size-cells = <0>;
+    channel@0 {
+        reg = <0>;
+        zephyr,gain = "ADC_GAIN_1_2";
+        zephyr,reference = "ADC_REF_INTERNAL";
+        zephyr,acquisition-time = <ADC_ACQ_TIME(ADC_ACQ_TIME_MICROSECONDS, 20)>;
+        zephyr,input-positive = <NRF_SAADC_AIN3>;
+        zephyr,resolution = <12>;
+    };
+};
+
+&gpio0 { status = "okay"; };
+&gpio1 { status = "okay"; };
+&gpiote { status = "okay"; };
+&pinctrl {
+	s1f_flash_spi: s1f_flash_spi {
+		group1 {
+			psels = <NRF_PSEL(SPIM_SCK, 0, 26)>,
+				<NRF_PSEL(SPIM_MOSI, 0, 6)>,
+				<NRF_PSEL(SPIM_MISO, 1, 9)>;
+		};
+	};
+	s1f_flash_spi_sleep: s1f_flash_spi_sleep {
+		group1 {
+			psels = <NRF_PSEL(SPIM_SCK, 0, 26)>,
+				<NRF_PSEL(SPIM_MOSI, 0, 6)>,
+				<NRF_PSEL(SPIM_MISO, 1, 9)>;
+			low-power-enable;
+		};
+	};
+};
+&spi1 {
+	compatible = "nordic,nrf-spim";
+	pinctrl-0 = <&s1f_flash_spi>;
+	pinctrl-1 = <&s1f_flash_spi_sleep>;
+	pinctrl-names = "default", "sleep";
+	status = "okay";
+};
+
+&pinctrl {
+	s1f_fpga_spi: s1f_fpga_spi {
+		group1 { psels = <NRF_PSEL(SPIM_SCK, 0, 15)>, <NRF_PSEL(SPIM_MOSI, 0, 20)>, <NRF_PSEL(SPIM_MISO, 0, 17)>; };
+	};
+};
+
+&pinctrl {
+	s1f_fpga_spi_sleep: s1f_fpga_spi_sleep {
+		group1 { psels = <NRF_PSEL(SPIM_SCK, 0, 15)>, <NRF_PSEL(SPIM_MOSI, 0, 20)>, <NRF_PSEL(SPIM_MISO, 0, 17)>; low-power-enable; };
+	};
+};
+
+&spi2 {
+	compatible = "nordic,nrf-spim";
+	pinctrl-0 = <&s1f_fpga_spi>;
+	pinctrl-1 = <&s1f_fpga_spi_sleep>;
+	pinctrl-names = "default", "sleep";
+	status = "okay";
+};

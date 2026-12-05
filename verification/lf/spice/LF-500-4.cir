@@ -1,0 +1,28 @@
+LF-500-4
+Vsrc src 0 PULSE(0 5 2000.0n 4n 4n 996.0n 2000.0n)
+Rdrv src drive 41.142857142857146
+Cbase drive hot 870p
+Rw hot coil 18.89065
+Lw coil sense 99.06033577u
+Rsense sense 0 .001
+Ccoil hot 0 35p
+Ctap hot tap 100n
+Rrx tap 0 1047
+Cbank0 a0 hot 15800.0p
+Rsw0 drive a0 100meg
+Cport0 a0 0 78p
+Coff0 drive a0 3p
+Cbank1 a1 hot 13600.0p
+Rsw1 drive a1 100meg
+Cport1 a1 0 78p
+Coff1 drive a1 3p
+Cbank2 a2 hot 3300.0p
+Rsw2 drive a2 100meg
+Cport2 a2 0 78p
+Coff2 drive a2 3p
+Cbank3 a3 hot 870.0p
+Rsw3 drive a3 100meg
+Cport3 a3 0 78p
+Coff3 drive a3 3p
+.tran 3.076923076923077n 110000.0n
+.end

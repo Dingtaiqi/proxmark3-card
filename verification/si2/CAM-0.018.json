@@ -1,0 +1,14 @@
+{
+ "opens": {},
+ "shorts": [],
+ "copper_components_without_any_pad": [],
+ "not_listed_by_flying_probe": [],
+ "lost_mask_contacts": [],
+ "unassigned_pads_connected_to_named": {},
+ "pin_islands": {},
+ "named_circuits": 160,
+ "tested_named_pads": 807,
+ "cell_mm": 0.018,
+ "plated_vias": 821,
+ "plated_holes": 841
+}

@@ -1,0 +1,37 @@
+{
+ "125000": {
+  "nominal_zero_Hz": 125501.32030417117,
+  "sweep_min_Hz": 116009.51379703966,
+  "sweep_max_Hz": 136761.37019058672,
+  "corners": 64,
+  "bracketed": 64
+ },
+ "134000": {
+  "nominal_zero_Hz": 134606.06188124907,
+  "sweep_min_Hz": 124374.57264898281,
+  "sweep_max_Hz": 146742.28423995827,
+  "corners": 64,
+  "bracketed": 64
+ },
+ "250000": {
+  "nominal_zero_Hz": 247508.4687494202,
+  "sweep_min_Hz": 227037.49262832443,
+  "sweep_max_Hz": 271792.28742293007,
+  "corners": 64,
+  "bracketed": 64
+ },
+ "375000": {
+  "nominal_zero_Hz": 374744.44139555225,
+  "sweep_min_Hz": 339576.8061309027,
+  "sweep_max_Hz": 416775.10909019364,
+  "corners": 64,
+  "bracketed": 64
+ },
+ "500000": {
+  "nominal_zero_Hz": 498908.6890478063,
+  "sweep_min_Hz": 443118.88541796064,
+  "sweep_max_Hz": 569381.954103415,
+  "corners": 64,
+  "bracketed": 64
+ }
+}
