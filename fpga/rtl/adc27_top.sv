@@ -1,5 +1,6 @@
 `timescale 1ns/1ps
 module adc27_top(input wire CLK27,AFE_PERMIT,input wire [7:0] ADC_D,output wire ADC_CLOCK,
+    input wire SPI_SCK,SPI_MOSI,SPI_CS_N,output wire SPI_MISO,
     output wire TX_HF,TX_LF,TXOE1_N,TXOE2_N,TXOE3_N,TXOE4_N,LF_TUNE_EN,LF_TUNE_A0,LF_TUNE_A1);
 
     wire lfclk,lfsel,lftck,lfcap,lfshift,lfupdate,lftdi,lftdo,lfack,lfrq,lfready,lfon;
@@ -36,4 +37,8 @@ module adc27_top(input wire CLK27,AFE_PERMIT,input wire [7:0] ADC_D,output wire 
         .read_clock(tck),.read_addr(addr),.read_data(data));
     ODDR #(.DDR_CLK_EDGE("SAME_EDGE"),.INIT(1'b0)) forward(.C(fast),.CE(1'b1),
         .D1(drive_high),.D2(drive_high),.Q(ADC_CLOCK),.R(1'b0),.S(1'b0));
+    // Digital self-test towards the nRF, rtl/selftest_port.sv. Its own buffer,
+    // the capture and its JTAG read-out above are not part of it.
+    selftest_port #(.SEED(32'ha5a55a5a)) selftest(.fast(fast),.running(startup[2]),.sck(SPI_SCK),
+        .mosi(SPI_MOSI),.cs_n(SPI_CS_N),.miso(SPI_MISO));
 endmodule

@@ -22,6 +22,13 @@ set_property SLEW SLOW [all_outputs]
 set_property DRIVE 8 [all_outputs]
 set_property -dict {PACKAGE_PIN D13 IOSTANDARD LVCMOS33 PULLDOWN TRUE} [get_ports AFE_PERMIT]
 
+# The SPI of the nRF: H13 SCK, B13 MOSI, B14 MISO, C11 CS_N (R9 pulls it up), bank 14 on IO_3V3.
+# C11 is FCS_B, free after a slave serial configuration.
+set_property -dict {PACKAGE_PIN H13 IOSTANDARD LVCMOS33} [get_ports SPI_SCK]
+set_property -dict {PACKAGE_PIN B13 IOSTANDARD LVCMOS33} [get_ports SPI_MOSI]
+set_property -dict {PACKAGE_PIN B14 IOSTANDARD LVCMOS33} [get_ports SPI_MISO]
+set_property -dict {PACKAGE_PIN C11 IOSTANDARD LVCMOS33} [get_ports SPI_CS_N]
+
 set_property -dict {PACKAGE_PIN G4 IOSTANDARD LVCMOS33 DRIVE 8 SLEW SLOW} [get_ports LF_TUNE_EN]
 set_property -dict {PACKAGE_PIN K4 IOSTANDARD LVCMOS33 DRIVE 8 SLEW SLOW} [get_ports LF_TUNE_A0]
 set_property -dict {PACKAGE_PIN M10 IOSTANDARD LVCMOS33 DRIVE 8 SLEW SLOW} [get_ports LF_TUNE_A1]

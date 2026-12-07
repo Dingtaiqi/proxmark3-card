@@ -1,0 +1,161 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sat Dec  5 22:27:18 2026
+| Host         : ASUS-TUF running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 1 -return_string
+| Design       : adc27_top
+| Device       : xc7s15ftgb196-1
+| Speed File   : -1
+| Design State : Physopt postRoute
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------+---------------+------------+------------+---------+------+-----+--------+--------+------------+
+|    Instance   |     Module    | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++---------------+---------------+------------+------------+---------+------+-----+--------+--------+------------+
+| adc27_top     |         (top) |        566 |        563 |       0 |    3 | 964 |      2 |      1 |          0 |
+|   (adc27_top) |         (top) |          1 |          1 |       0 |    0 |   6 |      0 |      0 |          0 |
+|   adc         |   adc_capture |        109 |        109 |       0 |    0 | 337 |      1 |      1 |          0 |
+|   carrier     |    lf_carrier |         98 |         98 |       0 |    0 | 111 |      0 |      0 |          0 |
+|   lfport      |       lf_jtag |         16 |         16 |       0 |    0 |  51 |      0 |      0 |          0 |
+|   port        |    trace_jtag |         32 |         29 |       0 |    3 | 196 |      0 |      0 |          0 |
+|   selftest    | selftest_port |        310 |        310 |       0 |    0 | 263 |      1 |      0 |          0 |
++---------------+---------------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sat Dec  5 22:27:18 2026
+| Host         : ASUS-TUF running 64-bit major release  (build 9200)
+| Command      : check_timing -verbose -return_string
+| Design       : adc27_top
+| Device       : 7s15-ftgb196
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Physopt postRoute
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (4)
+6. checking no_output_delay (7)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (8)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (4)
+------------------------------
+ There are 0 input ports with no input delay specified.
+
+ There are 4 input ports with no input delay but user has a false path constraint. (MEDIUM)
+
+AFE_PERMIT
+SPI_CS_N
+SPI_MOSI
+SPI_SCK
+
+
+6. checking no_output_delay (7)
+-------------------------------
+ There are 6 ports with no output delay specified. (HIGH)
+
+LF_TUNE_A0
+LF_TUNE_A1
+LF_TUNE_EN
+TXOE2_N
+TXOE3_N
+TX_LF
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There is 1 port with no output delay but with a timing clock defined on it or propagating through it (LOW)
+
+ADC_CLOCK
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (8)
+------------------------------------
+ There are 8 input ports with partial input delay specified. (HIGH)
+
+ADC_D[0]
+ADC_D[1]
+ADC_D[2]
+ADC_D[3]
+ADC_D[4]
+ADC_D[5]
+ADC_D[6]
+ADC_D[7]
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+miso_bit_reg: OLOGIC_X0Y39 OLOGICE2.OUTFF IOB=TRUE
+selftest memory cells: selftest/buffer_reg
+selftest on the replica clock: 0

@@ -1,0 +1,65 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sat Dec  5 22:26:08 2026
+| Host         : ASUS-TUF running 64-bit major release  (build 9200)
+| Command      : report_pulse_width -file D:/360Downloads/.pm3-si2-build/rtl-build3/pulse.rpt
+| Design       : adc27_top
+| Device       : 7s15-ftgb196
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Physopt postRoute
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Pulse Width Report
+
+Clock Name:         crystal
+Waveform(ns):       { 0.000 18.437 }
+Period(ns):         36.873
+Sources:            { CLK27 }
+
+Check Type        Corner  Lib Pin            Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location         Pin
+Min Period        n/a     BUFG/I             n/a            2.155         36.873      34.718     BUFGCTRL_X0Y2    lf_reference/I
+Max Period        n/a     MMCME2_ADV/CLKIN1  n/a            100.000       36.873      63.127     MMCME2_ADV_X0Y0  mm/CLKIN1
+Low Pulse Width   Slow    MMCME2_ADV/CLKIN1  n/a            5.000         18.437      13.436     MMCME2_ADV_X0Y0  mm/CLKIN1
+High Pulse Width  Slow    MMCME2_ADV/CLKIN1  n/a            5.000         18.437      13.436     MMCME2_ADV_X0Y0  mm/CLKIN1
+
+Clock Name:         fast_raw
+Waveform(ns):       { 0.000 2.305 }
+Period(ns):         4.609
+Sources:            { mm/CLKOUT0 }
+
+Check Type        Corner  Lib Pin             Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location         Pin
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.944         4.609       1.665      RAMB36_X0Y7      selftest/buffer_reg/CLKARDCLK
+Max Period        n/a     MMCME2_ADV/CLKOUT0  n/a            213.360       4.609       208.751    MMCME2_ADV_X0Y0  mm/CLKOUT0
+Low Pulse Width   Slow    FDRE/C              n/a            0.500         2.305       1.805      SLICE_X29Y28     permit_sync_reg[0]/C
+High Pulse Width  Slow    FDRE/C              n/a            0.500         2.305       1.805      SLICE_X29Y28     permit_sync_reg[0]/C
+
+Clock Name:         fb_raw
+Waveform(ns):       { 0.000 18.437 }
+Period(ns):         36.873
+Sources:            { mm/CLKFBOUT }
+
+Check Type  Corner  Lib Pin             Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location         Pin
+Min Period  n/a     BUFG/I              n/a            2.155         36.873      34.718     BUFGCTRL_X0Y4    feedback/I
+Max Period  n/a     MMCME2_ADV/CLKFBIN  n/a            100.000       36.873      63.127     MMCME2_ADV_X0Y0  mm/CLKFBIN
+
+Clock Name:         jtag_tck
+Waveform(ns):       { 0.000 40.000 }
+Period(ns):         80.000
+Sources:            { scan/TCK }
+
+Check Type        Corner  Lib Pin             Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location      Pin
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.576         80.000      77.424     RAMB36_X0Y4   adc/trace_reg_0/CLKARDCLK
+Low Pulse Width   Slow    SRL16E/CLK          n/a            0.980         40.000      39.020     SLICE_X30Y25  port/dr_reg[100]_srl4___port_dr_reg_r_2/CLK
+High Pulse Width  Slow    SRL16E/CLK          n/a            0.980         40.000      39.020     SLICE_X30Y25  port/dr_reg[100]_srl4___port_dr_reg_r_2/CLK
+
+Clock Name:         lf_jtag
+Waveform(ns):       { 0.000 40.000 }
+Period(ns):         80.000
+Sources:            { lfscan/TCK }
+
+Check Type        Corner  Lib Pin  Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location       Pin
+Min Period        n/a     BUFG/I   n/a            2.155         80.000      77.845     BUFGCTRL_X0Y3  lftck_BUFG_inst/I
+Low Pulse Width   Slow    FDRE/C   n/a            0.500         40.000      39.500     SLICE_X21Y34   lfport/ack_s_reg[0]/C
+High Pulse Width  Slow    FDRE/C   n/a            0.500         40.000      39.500     SLICE_X21Y34   lfport/ack_s_reg[0]/C
+

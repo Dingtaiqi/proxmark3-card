@@ -1,0 +1,85 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sun Dec  6 00:54:36 2026
+| Host         : ASUS-TUF running 64-bit major release  (build 9200)
+| Command      : report_cdc -details -file D:/360Downloads/.pm3-si2-build/final-b/cdc.rpt
+| Design       : adc27_top
+| Device       : 7s15-ftgb196
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Physopt postRoute
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+CDC Report
+
+ID     Severity  Count  Description
+-----  --------  -----  ----------------------------------------------
+CDC-3  Info         15  1-bit synchronized with ASYNC_REG property
+CDC-6  Warning       2  Multi-bit synchronized with ASYNC_REG property
+
+Source Clock: input port clock
+Destination Clock: crystal
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                 Depth  Exception   Source (From)  Destination (To)
+---  -----  --------  ------------------------------------------  -----  ----------  -------------  -------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  AFE_PERMIT     carrier/ok_reg[0]/D
+
+Source Clock: lf_jtag
+Destination Clock: crystal
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                     Depth  Exception                Source (From)               Destination (To)
+---  -----  --------  ----------------------------------------------  -----  -----------------------  --------------------------  -------------------------------
+  1  CDC-6  Warning   Multi-bit synchronized with ASYNC_REG property      2  Max Delay Datapath Only  lfport/settings_reg[5:0]/C  carrier/command_meta_reg[5:0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property          3  False Path               lfport/request_reg/C        carrier/rq_reg[0]/D
+
+Source Clock: input port clock
+Destination Clock: fast_raw
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                 Depth  Exception   Source (From)  Destination (To)
+---  -----  --------  ------------------------------------------  -----  ----------  -------------  ---------------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  AFE_PERMIT     permit_sync_reg[0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  SPI_CS_N       selftest/cs_sync_reg[0]/D
+  3  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  SPI_MOSI       selftest/mosi_sync_reg[0]/D
+  4  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  SPI_SCK        selftest/sck_sync_reg[0]/D
+
+Source Clock: jtag_tck
+Destination Clock: fast_raw
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                     Depth  Exception                Source (From)              Destination (To)
+---  -----  --------  ----------------------------------------------  -----  -----------------------  -------------------------  ---------------------------
+  1  CDC-6  Warning   Multi-bit synchronized with ASYNC_REG property      2  Max Delay Datapath Only  port/settings_reg[41:0]/C  adc/config_meta_reg[41:0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property          5  False Path               port/request_reg/C         adc/request_sync_reg[0]/D
+
+Source Clock: fast_raw
+Destination Clock: jtag_tck
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                 Depth  Exception   Source (From)          Destination (To)
+---  -----  --------  ------------------------------------------  -----  ----------  ---------------------  ----------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  adc/accepted_reg/C     port/ack_s_reg[0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  adc/bad_capture_reg/C  port/bad_s_reg[0]/D
+  3  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  adc/finished_reg/C     port/done_s_reg[0]/D
+  4  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  permit_sync_reg[2]/C   port/permit_s_reg[0]/D
+
+Source Clock: crystal
+Destination Clock: lf_jtag
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                 Depth  Exception   Source (From)               Destination (To)
+---  -----  --------  ------------------------------------------  -----  ----------  --------------------------  ------------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  carrier/ack_reg/C           lfport/ack_s_reg[0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  carrier/emit_status_reg/C   lfport/active_s_reg[0]/D
+  3  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  carrier/ready_status_reg/C  lfport/ready_s_reg[0]/D
+
+Source Clock: input port clock
+Destination Clock: lf_jtag
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                 Depth  Exception   Source (From)  Destination (To)
+---  -----  --------  ------------------------------------------  -----  ----------  -------------  ------------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  AFE_PERMIT     lfport/permit_s_reg[0]/D
+

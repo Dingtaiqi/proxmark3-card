@@ -1,0 +1,110 @@
+/*
+ * PM3-Card-S1-SI2: nRF52840 (U6) and XC7S15-1FTGB196C (U5).
+ * Pins and nets follow the SI2 netlist, balls of U6 are named there.
+ *
+ * Copyright (C) Proxmark3 contributors. See AUTHORS.md for details.
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ */
+
+/dts-v1/;
+
+#include <nordic/nrf52840_qiaa.dtsi>
+#include <zephyr/dt-bindings/gpio/gpio.h>
+
+#include "pm3_card_s1_si2-pinctrl.dtsi"
+
+/ {
+	model = "PM3 Card S1 SI2";
+	compatible = "pm3,card-s1-si2";
+
+	chosen {
+		zephyr,sram = &sram0;
+		zephyr,flash = &flash0;
+	};
+
+	/* Net names of the schematic, U6 ball in a comment */
+	zephyr,user {
+		system-en-gpios = <&gpio1 13 GPIO_ACTIVE_HIGH>;	/* A16 SYSTEM_EN */
+		aux-en-gpios = <&gpio0 12 GPIO_ACTIVE_HIGH>;	/* U1 AUX_ENABLE */
+		io-en-gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;	/* A12 IO_ENABLE */
+		afe-en-gpios = <&gpio1 10 GPIO_ACTIVE_HIGH>;	/* A20 AFE_ENABLE */
+		/* AD22 SAM_DIN, AFE_PERMIT of the FPGA since SI2 */
+		afe-permit-gpios = <&gpio1 0 GPIO_ACTIVE_HIGH>;
+		/* The configuration port of the FPGA in slave serial mode, its MODE
+		 * pins M7 M8 M9 are tied to IO_3V3. Levels are physical ones. */
+		fpga-prog-gpios = <&gpio1 6 GPIO_ACTIVE_HIGH>;	/* R24 CFG_PROG_N, U5.L7 PROGRAM_B */
+		fpga-done-gpios = <&gpio1 4 GPIO_ACTIVE_HIGH>;	/* U24 CFG_DONE, U5.P9 DONE */
+		fpga-init-gpios = <&gpio0 16 GPIO_ACTIVE_HIGH>;	/* AC11 CFG_INIT_N, U5.P8 INIT_B */
+		fpga-din-gpios = <&gpio0 1 GPIO_ACTIVE_HIGH>;	/* F2 CFG_DIN, U5.B12 */
+		fpga-cclk-gpios = <&gpio0 13 GPIO_ACTIVE_HIGH>;	/* AD8 CFG_CCLK, U5.A8 */
+		muxsel-hipkd-gpios = <&gpio1 15 GPIO_ACTIVE_HIGH>;	/* A14 */
+		muxsel-hiraw-gpios = <&gpio0 28 GPIO_ACTIVE_HIGH>;	/* B11 */
+		muxsel-lopkd-gpios = <&gpio0 31 GPIO_ACTIVE_HIGH>;	/* A8 */
+		muxsel-loraw-gpios = <&gpio0 29 GPIO_ACTIVE_HIGH>;	/* A10 */
+		sam-dout-gpios = <&gpio0 4 GPIO_ACTIVE_HIGH>;	/* J1 SAM_DOUT */
+		sam-frame-gpios = <&gpio0 25 GPIO_ACTIVE_HIGH>;	/* AC21 SAM_FRAME */
+		sam-sck-gpios = <&gpio0 24 GPIO_ACTIVE_HIGH>;	/* AD20 SAM_SCK */
+		/* K2 CORE_PG through the SAADC: its 1.0 V is no logic high here */
+		io-channels = <&adc 0>;
+	};
+};
+
+&gpio0 {
+	status = "okay";
+};
+
+&gpio1 {
+	status = "okay";
+};
+
+&gpiote {
+	status = "okay";
+};
+
+/* CORE_PG is pulled up to the core rail, 1.0 V in regulation */
+&adc {
+	status = "okay";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	channel@0 {
+		reg = <0>;
+		zephyr,gain = "ADC_GAIN_1_2";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME(ADC_ACQ_TIME_MICROSECONDS, 20)>;
+		zephyr,input-positive = <NRF_SAADC_AIN3>;
+		zephyr,resolution = <12>;
+	};
+};
+
+/* The digital self-test port of the FPGA after its configuration. The chip
+ * select is the one of the configuration port, AD18 SPI_CS_N, pulled up to
+ * IO_3V3 by R9; the firmware releases it while the FPGA has no power. */
+&spi1 {
+	status = "okay";
+	pinctrl-0 = <&spi1_default>;
+	pinctrl-names = "default";
+	cs-gpios = <&gpio0 22 GPIO_ACTIVE_LOW>;
+
+	fpga_selftest: fpga-selftest@0 {
+		compatible = "pm3,fpga-selftest";
+		reg = <0>;
+		/* The port oversamples its pins with 216.96 MHz, 8 MHz is the most the
+		 * SPIM does. What the lines of the first board take is a measurement. */
+		spi-max-frequency = <4000000>;
+	};
+};
+
+/* VBUS AD2, USB_DM AD4, USB_DP AD6 are dedicated pins of the nRF52840 */
+zephyr_udc0: &usbd {
+	status = "okay";
+
+	pm3_cdc_acm: cdc_acm_pm3 {
+		compatible = "zephyr,cdc-acm-uart";
+		label = "PM3 data";
+	};
+};

@@ -1,0 +1,13 @@
+# Copyright (C) Proxmark3 contributors. See AUTHORS.md for details.
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+
+board:
+  name: pm3_card_s1_si2
+  full_name: PM3 Card S1 SI2
+  vendor: others
+  socs:
+    - name: nrf52840

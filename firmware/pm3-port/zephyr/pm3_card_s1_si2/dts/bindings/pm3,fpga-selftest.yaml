@@ -1,0 +1,15 @@
+# Copyright (C) Proxmark3 contributors. See AUTHORS.md for details.
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+
+description: |
+  The digital self-test port of the FPGA on the PM3 Card S1 SI2, an SPI
+  slave in proxmark3-card fpga/rtl/selftest_port.sv. Mode 0, most
+  significant bit first, one command byte per transaction.
+
+compatible: "pm3,fpga-selftest"
+
+include: [spi-device.yaml]

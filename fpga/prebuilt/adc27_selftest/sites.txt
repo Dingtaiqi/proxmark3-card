@@ -1,0 +1,8 @@
+adc/pad_sample_reg[0] ILOGIC_X1Y27 ILOGICE2.IFF
+adc/pad_sample_reg[1] ILOGIC_X1Y28 ILOGICE2.IFF
+adc/pad_sample_reg[2] ILOGIC_X1Y31 ILOGICE2.IFF
+adc/pad_sample_reg[3] ILOGIC_X1Y32 ILOGICE2.IFF
+adc/pad_sample_reg[4] ILOGIC_X1Y21 ILOGICE2.IFF
+adc/pad_sample_reg[5] ILOGIC_X1Y19 ILOGICE2.IFF
+adc/pad_sample_reg[6] ILOGIC_X1Y17 ILOGICE2.IFF
+adc/pad_sample_reg[7] ILOGIC_X1Y13 ILOGICE2.IFF

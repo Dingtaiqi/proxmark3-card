@@ -1,0 +1,23 @@
+tool Vivado Vivado v2025.2 (64-bit)
+SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+Tool Version Limit: 2025.11
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+
+part xc7s15ftgb196-1
+guard_percent 13
+returned_period_ns 24.999
+reference80_period_ns 12.499
+port_period_ns 4.609
+setup_wns_ns 0.052
+hold_whs_ns 0.044
+lines_setup_slack_ns 0.052
+lines_hold_slack_ns 0.676
+port_flops 232
+port_setup_worst_ns 0.550
+port_hold_worst_ns 0.044
+cdc_critical_rows 0
+cdc_warning_rows 0
+cdc_info_rows 1

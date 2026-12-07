@@ -1,0 +1,55 @@
+# Copyright (C) Proxmark3 contributors. See AUTHORS.md for details.
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+
+mainmenu "PM3 Card S1 SI2 firmware"
+
+source "Kconfig.zephyr"
+
+config PM3_BIGBUF_SIZE
+	int "Size of BigBuf in bytes"
+	default 32768
+	range 1024 131072
+	help
+	  Memory behind CMD_DOWNLOAD_BIGBUF. It holds the test block from
+	  boot until the first clear or capture.
+
+config PM3_POWER_HOLD_S
+	int "Seconds the digital domain stays on without a request"
+	default 30
+	range 1 3600
+	help
+	  The rails of the FPGA go off again this long after the last
+	  power request, the configuration of the FPGA goes with them.
+
+config PM3_USB_VID
+	hex "USB vendor ID"
+	default 0x9AC4
+	help
+	  The vendor ID of every Proxmark3, J. Westhues. Change it before a
+	  product ships under another owner.
+
+config PM3_USB_PID
+	hex "USB product ID"
+	default 0x4B8F
+	help
+	  "Proxmark-3 RFID Instrument", the product ID of the upstream firmware.
+
+config PM3_USB_MANUFACTURER
+	string "USB manufacturer string"
+	default "Proxmark3"
+
+config PM3_USB_PRODUCT
+	string "USB product string"
+	default "PM3-Card-S1-SI2"
+
+config PM3_USB_MAX_POWER
+	int "bMaxPower in 2 mA units"
+	default 250
+	range 0 255
+	help
+	  What the device may draw from VBUS once configured, 250 is the
+	  500 mA of a bus powered USB 2.0 device.

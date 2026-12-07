@@ -1,0 +1,14 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sat Dec  5 23:47:05 2026
+| Host         : ASUS-TUF running 64-bit major release  (build 9200)
+| Command      : report_clock_networks -clocks [get_clocks fast_raw] -file D:/360Downloads/.pm3-si2-build/ab/b3_clock_networks.rpt
+| Design       : adc27_top
+| Device       : 7s15-ftgb196
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Physopt postRoute
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Networks Report
+

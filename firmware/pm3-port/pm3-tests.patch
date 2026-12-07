@@ -1,0 +1,159 @@
+diff --git a/tools/pm3_tests.sh b/tools/pm3_tests.sh
+index dc970c4d0cc3d05629f8906a3db1800b49704325..530b6de17a94c5f15a64824649d47c85b8a66e97 100755
+--- a/tools/pm3_tests.sh
++++ b/tools/pm3_tests.sh
+@@ -35,6 +35,10 @@ TESTARMSRC=false
+ TESTCLIENT=false
+ TESTRECOVERY=false
+ TESTCOMMON=false
++TESTLOOPBACK=false
++TESTRTL=false
++TESTBOARD=false
++TESTSI3=false
+ 
+ # https://medium.com/@Drew_Stokes/bash-argument-parsing-54f3b81a6a8f
+ PARAMS=""
+@@ -42,11 +46,21 @@ while (( "$#" )); do
+   case "$1" in
+     -h|--help)
+       echo """
+-Usage: $0 [--long] [--opencl] [--clientbin /path/to/proxmark3] [mfkey|nonce2key|mf_nonce_brute|staticnested|mfd_aes_brute|mfulc_des_brute|cryptorf|fpga_compress|bootrom|armsrc|client|recovery|common]
++Usage: $0 [--long] [--opencl] [--clientbin /path/to/proxmark3] [mfkey|nonce2key|mf_nonce_brute|staticnested|mfd_aes_brute|mfulc_des_brute|cryptorf|fpga_compress|bootrom|armsrc|client|recovery|common|loopback|rtl|board|si3]
+     --long:          Enable slow tests
+     --opencl:        Enable tests requiring OpenCL (preferably a Nvidia GPU)
+     --clientbin ...: Specify path to proxmark3 binary to test
+     If no target given, all targets will be tested
++    rtl: PM3_GATE_NETLIST=DIR also runs the routed netlist of the card's build.tcl with its delays
++    board: the digital self-test tool of a board over a virtual serial pair of com0com, by name only;
++           without a pair on this machine the verdict says NOT TESTED and nothing is opened
++    si3: the frame path of PM3-Card-SI3 without a board: the firmware layer, the device sim and the host
++         harness over TCP and a com0com pair, and the RTL and the netlist of fpga/si3 with Vivado;
++         PM3_SI3_TRACES=DIR replays the traces of earlier simulations of this design instead of simulating
++         again, PM3_SI3_NETLIST=DIR takes the netlist from DIR instead of building it. The static timing
++         runs either way. Exit 1 is a check that failed, 2 what the machine lacks (NOT TESTED), 3 the
++         test out of order
++    PM3_TEST_LOGS=DIR: loopback, rtl, board and si3 keep their whole output there, one file per check
+ """
+       exit 0
+       ;;
+@@ -137,6 +151,26 @@ Usage: $0 [--long] [--opencl] [--clientbin /path/to/proxmark3] [mfkey|nonce2key|
+       TESTCOMMON=true
+       shift
+       ;;
++    loopback)
++      TESTALL=false
++      TESTLOOPBACK=true
++      shift
++      ;;
++    rtl)
++      TESTALL=false
++      TESTRTL=true
++      shift
++      ;;
++    board)
++      TESTALL=false
++      TESTBOARD=true
++      shift
++      ;;
++    si3)
++      TESTALL=false
++      TESTSI3=true
++      shift
++      ;;
+     -*|--*=) # unsupported flags
+       echo "Error: Unsupported flag $1" >&2
+       exit 1
+@@ -259,6 +293,61 @@ function CheckExecute() {
+   return $RESULT
+ }
+ 
++# <title> <command_line> <verdict line> [<verdict line>...]
++# The targets of this port, the loopback and the self-test port of the FPGA,
++# are judged two ways: by the exit status of their runner and by its last
++# line, the verdict, which has to be one of the lines given, whole. CheckExecute
++# looks at the output alone: a runner that prints a verdict and then fails
++# would pass there. The runners exit 0 when every check passed and print their
++# verdict last; a second line is a boundary the runner states in its place,
++# a test it could not run on this machine.
++# With PM3_TEST_LOGS naming a directory the whole output of a check is kept
++# there, one file per title: the test report.
++function CheckStrict() {
++  local TITLE="$1"
++  local COMMAND="$2"
++  shift 2
++
++  printf "%-40s" "$TITLE "
++  start=$(date +%s)
++  RES=$(eval "$COMMAND" 2>&1)
++  local RC=$?
++  if [ -n "${PM3_TEST_LOGS}" ]; then
++    mkdir -p "${PM3_TEST_LOGS}"
++    printf 'command: %s\nexit status: %d\n%s\n' "$COMMAND" "$RC" "$RES" > "${PM3_TEST_LOGS}/$(printf '%s' "$TITLE" | tr ' ' '_').log"
++  fi
++  end=$(date +%s)
++  local delta=$(expr $end - $start)
++  TIMEINFO=""
++  if [ $delta -gt 2 ]; then
++    TIMEINFO="  ($delta s)"
++  fi
++  LAST=$(printf '%s' "$RES" | tail -n 1)
++  if [ $RC -ne 0 ]; then
++    echo -e "[ ${C_RED}FAIL${C_NC} ] ${C_FAIL} $TIMEINFO"
++    echo "exit status $RC, the last line: $LAST"
++    echo -e "Execution trace:\n$RES"
++    return 1
++  fi
++  local FIRST="$1"
++  if [ "$LAST" == "$FIRST" ]; then
++    echo -e "[ ${C_GREEN}OK${C_NC} ] ${C_OK} $TIMEINFO"
++    return 0
++  fi
++  shift
++  local OTHER
++  for OTHER in "$@"; do
++    if [ "$LAST" == "$OTHER" ]; then
++      echo -e "[ ${C_YELLOW}BOUNDARY${C_NC} ] $LAST $TIMEINFO"
++      return 0
++    fi
++  done
++  echo -e "[ ${C_RED}FAIL${C_NC} ] ${C_FAIL} $TIMEINFO"
++  echo "exit status 0, but the last line is not the verdict: $LAST"
++  echo -e "Execution trace:\n$RES"
++  return 1
++}
++
+ echo -e "\n${C_BLUE}Iceman Proxmark3 test tool ${C_NC}\n"
+ 
+ echo -n "work directory: "
+@@ -435,6 +524,31 @@ while true; do
+       # Order of magnitude to crack it: ~15s -> tagged as "slow"
+       if ! CheckExecute slow opencl "ht2crack5opencl test"     "cd $HT2CRACK5OPENCLPATH; ./ht2crack5opencl $HT2CRACK5OPENCLUID $HT2CRACK5OPENCLNRAR" "Key found.*$HT2CRACK5OPENCLKEY"; then break; fi
+     fi
++    # The loopback needs cmake, ninja and a host compiler, so it is not part of "all" either.
++    # 6 link faults, 28 hardware scenarios and the USB drop: loopback_scenario.h lists the latter
++    if $TESTLOOPBACK; then
++      echo -e "\n${C_BLUE}Testing loopback:${C_NC}"
++      if ! CheckStrict "pm3 protocol loopback"           "$PYTHON zephyr/pm3_card_s1_si2/tests/host/run_loopback.py 2>&1" "loopback: 35 of 35 modes passed"; then break; fi
++    fi
++    # The self-test port of the FPGA needs Vivado and the RTL of the card, so it is not part of "all" either.
++    # PM3_GATE_NETLIST is the output directory of the card's build.tcl: the routed netlist with its delays runs too.
++    if $TESTRTL; then
++      echo -e "\n${C_BLUE}Testing the self-test port of the FPGA against its RTL:${C_NC}"
++      if ! CheckStrict "FPGA self-test port"              "$PYTHON zephyr/pm3_card_s1_si2/tests/host/run_loopback.py --rtl ${PM3_GATE_NETLIST:+--gate $PM3_GATE_NETLIST} 2>&1" "rtl self-test: PASS"; then break; fi
++    fi
++    # The digital self-test tool of a board needs a virtual serial pair of com0com on this machine.
++    # Is there none, the runner says so as its verdict and nothing was opened.
++    if $TESTBOARD; then
++      echo -e "\n${C_BLUE}Testing the board self-test tool over a virtual serial pair:${C_NC}"
++      if ! CheckStrict "pm3 board self-test tool"         "$PYTHON zephyr/pm3_card_s1_si2/tests/host/run_loopback.py --serial 2>&1" "board self-test over serial: PASS" "board self-test over serial: NOT TESTED"; then break; fi
++    fi
++    # The frame path of PM3-Card-SI3 needs Vivado, the RTL of the card and a compiler for the host tools.
++    # PM3_SI3_TRACES is a directory of traces of this design: they are replayed, nothing is simulated.
++    # PM3_SI3_NETLIST is the output of si3_build.tcl: the netlist simulations run with it, it is not built again.
++    if $TESTSI3; then
++      echo -e "\n${C_BLUE}Testing the frame path of PM3-Card-SI3 without a board:${C_NC}"
++      if ! CheckStrict "si3 frame path"                 "$PYTHON zephyr/pm3_card_s1_si2/tests/host/run_si3.py ${PM3_SI3_TRACES:+--traces $PM3_SI3_TRACES} ${PM3_SI3_NETLIST:+--netlist $PM3_SI3_NETLIST} 2>&1" "si3 frame path: PASS" "si3 frame path: PASS, over TCP, the serial pair NOT TESTED"; then break; fi
++    fi
+     if $TESTALL || $TESTCLIENT; then
+       echo -e "\n${C_BLUE}Testing client:${C_NC} ${CLIENTBIN:=./client/proxmark3}"
+       if ! CheckFileExist "proxmark3 exists"               "$CLIENTBIN"; then break; fi

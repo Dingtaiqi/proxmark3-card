@@ -2,6 +2,7 @@
 *.sv text eol=lf
 *.xdc text eol=lf
 *.tcl text eol=lf
+firmware/pm3-port/pm3-tests.patch text eol=lf
 *.epro2 binary
 *.pdf binary
 *.zip binary

@@ -1,0 +1,156 @@
+                                                           A               B1               B2               B3
+WNS @ uncertainty 1.05 ns                             -0.171           -0.148            0.017            0.040
+TNS, failing endpoints @ 1.05                     -4.496, 44       -4.343, 64         0.000, 0         0.000, 0
+WNS @ uncertainty 0.0 ns                               0.879            0.902            1.067            1.090
+TNS, failing endpoints @ 0.0                        0.000, 0         0.000, 0         0.000, 0         0.000, 0
+WHS                                                    0.073            0.064            0.083            0.067
+THS, failing endpoints                              0.000, 0         0.000, 0         0.000, 0         0.000, 0
+WPWS                                                   1.665            1.665            1.665            1.665
+worst setup path of the fast clock @1.05    -0.171 selftest/slot_reg[4]/C -> selftest/left_reg[14]/CE, 2 lv -0.148 selftest/left_reg[4]/C -> selftest/left_reg[12]/CE, 4 lv 0.017 selftest/bytes_in_reg[2]/C -> selftest/index_reg[9]/CE, 3 lv 0.040 adc/phase_reg[2]/C -> forward/D2, 1 lv
+worst hold path of the fast clock @1.05     0.073 adc/write_addr_reg[5]/C -> adc/trace_reg_1/ADDRBWRADDR[10], 0 lv 0.064 adc/write_data_reg[24]/C -> adc/trace_reg_0/DIADI[24], 0 lv 0.083 adc/write_data_reg[34]/C -> adc/trace_reg_0/DIBDI[2], 0 lv 0.087 adc/write_data_reg[58]/C -> adc/trace_reg_0/DIBDI[26], 0 lv
+worst setup path of the design @1.05        -0.171 selftest/slot_reg[4]/C -> selftest/left_reg[14]/CE, 2 lv -0.148 selftest/left_reg[4]/C -> selftest/left_reg[12]/CE, 4 lv 0.017 selftest/bytes_in_reg[2]/C -> selftest/index_reg[9]/CE, 3 lv 0.040 adc/phase_reg[2]/C -> forward/D2, 1 lv
+worst hold path of the design @1.05         0.073 adc/write_addr_reg[5]/C -> adc/trace_reg_1/ADDRBWRADDR[10], 0 lv 0.064 adc/write_data_reg[24]/C -> adc/trace_reg_0/DIADI[24], 0 lv 0.083 adc/write_data_reg[34]/C -> adc/trace_reg_0/DIBDI[2], 0 lv 0.067 port/dr_reg[80]/C -> port/dr_reg[75]_srl5___port_dr_reg_r_3/D, 0 lv
+
+=== A (ab/a)
+  buffer sampling_clock BUFG at BUFGCTRL_X0Y0, driven by sampling_clock_replica/O, phys_opt: CLOCK_OPT
+  buffer sampling_clock_replica BUFG at BUFGCTRL_X0Y15, driven by mm/CLKOUT0, phys_opt: CLOCK_OPT
+  cascaded global buffers: sampling_clock <- sampling_clock_replica/O
+  clock net loads: adc/fast 345, carrier/lfclk 111, fast 7, lfport/lftck_BUFG 51, port/tck_BUFG 199, selftest/fast 259, selftest/fast_repN_alias 5
+  DRC: PLBUFGOPT-1 Warning xNon-Optimal connections to BUFG (1)
+  CDC: CDC-3 Info x15 (1-bit synchronized with ASYNC_REG property), CDC-6 Warning x2 (Multi-bit synchronized with ASYNC_REG property)
+  selftest cells: LUT 342, FF 264, CARRY 11, RAM 1, SRL 0, MULT 0
+  utilization: Slice LUTs 566, Slice Registers 964, F7 Muxes 8, F8 Muxes 0, LUT as Logic 563, Slice Registers 964, Block RAM Tile 2, Bonded IOB 24, BUFGCTRL 6
+  worst setup path of the fast clock: delay 3.050 ns, logic 0.704, route 2.346, clock skew -0.367
+  tree adc/fast (345) -> fast (7): setup 1.294 adc/launch_reg/C -> forward/D2, clock skew -0.050, hold no paths
+  tree fast (7) -> adc/fast (345): setup 1.516 permit_sync_reg[2]/C -> adc/finished_reg/D, clock skew 0.038, hold no paths
+  tree fast (7) -> selftest/fast (259): setup 1.694 startup_reg[2]/C -> selftest/index_reg[4]/R, clock skew -0.014, hold no paths
+  tree selftest/fast (259) -> selftest/fast_repN_alias (5): setup 0.879 selftest/slot_reg[4]/C -> selftest/left_reg[14]/CE, clock skew -0.367, hold no paths
+  tree selftest/fast_repN_alias (5) -> selftest/fast (259): setup 0.935 selftest/left_reg[7]/C -> selftest/reply_reg[1]/R, clock skew 0.118, hold no paths
+  Setup families under 1.05 ns: 60, negative: 13
+  from                                               to                                           lv     n    worst
+  selftest/slot_reg[*]/C                             selftest/left_reg[*]/CE                       2    16   -0.171
+  selftest/command_reg[*]/C                          selftest/index_reg[*]/R                       3    10   -0.147
+  selftest/command_reg[*]/C                          selftest/lfsr_reg[*]/R                        3    16   -0.147
+  selftest/command_reg[*]/C                          selftest/lfsr_reg[*]/S                        3    16   -0.147
+  selftest/sck_sync_reg[*]/C                         selftest/shifted_reg[*]/D                     3     1   -0.146
+  selftest/in_buffer_reg/C                           selftest/reply_reg[*]/R                       2     8   -0.144
+  selftest/in_buffer_reg/C                           selftest/shifted_reg[*]/D                     3    29   -0.141
+  selftest/left_reg[*]/C                             selftest/left_reg[*]/D                        5     4   -0.136
+  selftest/left_reg[*]/C                             selftest/left_reg[*]/D                        4     7   -0.078
+  selftest/rx_byte_reg[*]/C                          selftest/in_buffer_reg/D                      4     1   -0.070
+  Hold families under 1.05 ns: 16, negative: 0
+  from                                               to                                           lv     n    worst
+  adc/write_addr_reg[*]/C                            adc/trace_reg_1/ADDRBWRADDR[*]                0     1    0.073
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIBDI[*]                      0     9    0.097
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIADI[*]                      0     6    0.102
+  adc/write_data_reg[*]/C                            adc/trace_reg_1/DIADI[*]                      0     1    0.110
+  adc/recent_reg[*]/C                                adc/write_data_reg[*]/D                       1     1    0.118
+  adc/config_meta_reg[*]/C                           adc/config_stable_reg[*]/D                    0    30    0.119
+  selftest/sck_sync_reg[*]/C                         selftest/sck_sync_reg[*]/D                    0     1    0.122
+  adc/request_sync_reg[*]/C                          adc/request_sync_reg[*]/D                     0     1    0.122
+  selftest/cs_sync_reg[*]/C                          selftest/cs_sync_reg[*]/D                     0     1    0.122
+  selftest/read_addr_reg[*]/C                        selftest/buffer_reg/ADDRBWRADDR[*]            0     2    0.133
+
+=== B1 (ab/b1)
+  buffer sampling_clock BUFG at BUFGCTRL_X0Y0, driven by mm/CLKOUT0, phys_opt: 
+  cascaded global buffers: none
+  clock net loads: adc/fast 345, carrier/lfclk 111, fast 7, lfport/lftck_BUFG 51, port/tck_BUFG 199, selftest/fast 263
+  DRC: none
+  CDC: CDC-3 Info x15 (1-bit synchronized with ASYNC_REG property), CDC-6 Warning x2 (Multi-bit synchronized with ASYNC_REG property)
+  selftest cells: LUT 323, FF 263, CARRY 11, RAM 1, SRL 0, MULT 0
+  utilization: Slice LUTs 547, Slice Registers 963, F7 Muxes 8, F8 Muxes 0, LUT as Logic 544, Slice Registers 963, Block RAM Tile 2, Bonded IOB 24, BUFGCTRL 5
+  worst setup path of the fast clock: delay 3.372 ns, logic 0.952, route 2.420, clock skew -0.023
+  tree adc/fast (345) -> fast (7): setup 0.949 adc/phase_reg[2]/C -> forward/D1, clock skew 0.010, hold no paths
+  tree fast (7) -> adc/fast (345): setup 1.292 startup_reg[2]/C -> adc/address_reg[4]/R, clock skew -0.118, hold no paths
+  tree fast (7) -> selftest/fast (263): setup 1.713 startup_reg[2]/C -> selftest/lfsr_reg[13]/R, clock skew -0.030, hold no paths
+  Setup families under 1.05 ns: 77, negative: 11
+  from                                               to                                           lv     n    worst
+  selftest/left_reg[*]/C                             selftest/left_reg[*]/CE                       4    16   -0.148
+  selftest/rx_byte_reg[*]_replica_1/C                selftest/lfsr_reg[*]/R                        4    16   -0.148
+  selftest/rx_byte_reg[*]_replica_1/C                selftest/lfsr_reg[*]/S                        4    16   -0.148
+  selftest/left_reg[*]/C                             selftest/more_reg/CE                          4     1   -0.134
+  selftest/ended_reg[*]_replica/C                    selftest/reply_reg[*]/D                       4    22   -0.116
+  selftest/rx_byte_reg[*]_replica_1/C                selftest/index_reg[*]/R                       4    10   -0.103
+  adc/phase_reg[*]/C                                 forward/D1                                    1     1   -0.101
+  selftest/left_reg[*]/C                             selftest/left_reg[*]/D                        4     2   -0.070
+  selftest/rx_byte_reg[*]/C                          selftest/in_buffer_reg/D                      4     1   -0.067
+  selftest/ended_reg[*]_replica/C                    selftest/reply_reg[*]/R                       3     8   -0.054
+  Hold families under 1.05 ns: 7, negative: 0
+  from                                               to                                           lv     n    worst
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIADI[*]                      0    14    0.064
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIBDI[*]                      0    14    0.073
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIPADIP[*]                    0     1    0.090
+  adc/config_meta_reg[*]/C                           adc/config_stable_reg[*]/D                    0    26    0.119
+  adc/write_addr_reg[*]/C                            adc/trace_reg_1/ADDRBWRADDR[*]                0     1    0.125
+  selftest/lfsr_reg[*]/C                             selftest/lfsr_reg[*]/D                        0     1    0.138
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIPBDIP[*]                    0     3    0.147
+
+=== B2 (ab/b2)
+  buffer sampling_clock BUFG at BUFGCTRL_X0Y0, driven by mm/CLKOUT0, phys_opt: 
+  cascaded global buffers: none
+  clock net loads: adc/fast 345, carrier/lfclk 111, fast 7, lfport/lftck_BUFG 51, port/tck_BUFG 199, selftest/fast 366
+  DRC: none
+  CDC: CDC-3 Info x15 (1-bit synchronized with ASYNC_REG property), CDC-6 Warning x2 (Multi-bit synchronized with ASYNC_REG property)
+  selftest cells: LUT 316, FF 366, CARRY 10, RAM 1, SRL 0, MULT 0
+  utilization: Slice LUTs 514, Slice Registers 1066, F7 Muxes 8, F8 Muxes 0, LUT as Logic 511, Slice Registers 1066, Block RAM Tile 2, Bonded IOB 24, BUFGCTRL 5
+  worst setup path of the fast clock: delay 3.221 ns, logic 0.890, route 2.331, clock skew -0.044
+  tree adc/fast (345) -> fast (7): setup 1.669 adc/phase_reg[2]/C -> forward/D1, clock skew -0.053, hold no paths
+  tree fast (7) -> adc/fast (345): setup 1.356 permit_sync_reg[2]/C -> adc/address_reg[8]/CE, clock skew -0.019, hold no paths
+  tree fast (7) -> selftest/fast (366): setup 1.376 startup_reg[2]/C -> selftest/fill_count_reg[4]/CE, clock skew -0.034, hold no paths
+  Setup families under 1.05 ns: 75, negative: 0
+  from                                               to                                           lv     n    worst
+  selftest/bytes_in_reg[*]/C                         selftest/index_reg[*]/CE                      3    10    0.017
+  selftest/bytes_in_reg[*]/C                         selftest/lfsr_reg[*]/CE                       3    32    0.017
+  selftest/bytes_in_reg[*]/C                         selftest/fill_count_reg[*]/CE                 3     8    0.022
+  adc/phase_reg[*]/C                                 adc/address_reg[*]/CE                         3     9    0.044
+  adc/phase_reg[*]/C                                 adc/address_reg[*]/R                          2     9    0.199
+  selftest/cs_sync_reg[*]/C                          selftest/miso_bit_reg/D                       1     1    0.213
+  startup_reg[*]/C                                   forward/D1                                    1     1    0.271
+  startup_reg[*]/C                                   forward/D2                                    1     1    0.273
+  selftest/rx_byte_reg[*]/C                          selftest/more_reg/D                           4     1    0.300
+  adc/phase_reg[*]/C                                 adc/busy_reg/D                                3     1    0.313
+  Hold families under 1.05 ns: 8, negative: 0
+  from                                               to                                           lv     n    worst
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIBDI[*]                      0    11    0.083
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIADI[*]                      0    10    0.087
+  selftest/lfsr_reg[*]/C                             selftest/buffer_reg/DIADI[*]                  0     2    0.104
+  adc/config_meta_reg[*]/C                           adc/config_stable_reg[*]/D                    0    32    0.119
+  selftest/cs_sync_reg[*]/C                          selftest/cs_sync_reg[*]/D                     0     1    0.122
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIPBDIP[*]                    0     2    0.143
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIPADIP[*]                    0     1    0.147
+  selftest/room_reg[*]/C                             selftest/room_big_reg/D                       1     1    0.151
+
+=== B3 (ab/b3)
+  buffer sampling_clock BUFG at BUFGCTRL_X0Y0, driven by mm/CLKOUT0, phys_opt: 
+  cascaded global buffers: none
+  clock net loads: adc/fast 345, carrier/lfclk 111, fast 7, lfport/lftck_BUFG 51, port/tck_BUFG 199, selftest/fast 366
+  DRC: none
+  CDC: CDC-3 Info x15 (1-bit synchronized with ASYNC_REG property), CDC-6 Warning x2 (Multi-bit synchronized with ASYNC_REG property)
+  selftest cells: LUT 315, FF 366, CARRY 10, RAM 1, SRL 0, MULT 0
+  utilization: Slice LUTs 518, Slice Registers 1066, F7 Muxes 8, F8 Muxes 0, LUT as Logic 515, Slice Registers 1066, Block RAM Tile 2, Bonded IOB 24, BUFGCTRL 5
+  worst setup path of the fast clock: delay 2.525 ns, logic 0.779, route 1.746, clock skew -0.053
+  tree adc/fast (345) -> fast (7): setup 1.090 adc/phase_reg[2]/C -> forward/D2, clock skew -0.053, hold no paths
+  tree fast (7) -> adc/fast (345): setup 1.480 permit_sync_reg[2]/C -> adc/queued_reg/D, clock skew -0.030, hold no paths
+  tree fast (7) -> selftest/fast (366): setup 2.025 startup_reg[2]/C -> selftest/fill_refused_reg/D, clock skew -0.095, hold no paths
+  Setup families under 1.05 ns: 85, negative: 0
+  from                                               to                                           lv     n    worst
+  adc/phase_reg[*]/C                                 forward/D2                                    1     1    0.040
+  adc/phase_reg[*]/C                                 forward/D1                                    1     1    0.137
+  selftest/shifted_reg[*]/C                          selftest/miso_bit_reg/D                       1     1    0.141
+  adc/settling_reg[*]/C                              adc/queued_reg/D                              4     1    0.201
+  selftest/ended_reg[*]/C                            selftest/reply_reg[*]/R                       2     7    0.306
+  adc/phase_reg[*]/C                                 adc/finished_reg/D                            3     1    0.400
+  adc/phase_reg[*]/C                                 adc/trace_reg_0/ENBWREN                       1     1    0.415
+  selftest/served_plus1_reg[*]/C                     selftest/more_reg/D                           4     1    0.442
+  selftest/rx_is_fill_reg/C                          selftest/fill_refused_reg/D                   3     1    0.447
+  selftest/sck_sync_reg[*]/C                         selftest/ended_reg[*]/R                       1     3    0.453
+  Hold families under 1.05 ns: 7, negative: 0
+  from                                               to                                           lv     n    worst
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIBDI[*]                      0    18    0.087
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIADI[*]                      0    10    0.098
+  adc/config_meta_reg[*]/C                           adc/config_stable_reg[*]/D                    0    28    0.119
+  selftest/fill_refused_reg/C                        selftest/status_word_reg[*]/D                 0     1    0.133
+  selftest/lfsr_reg[*]/C                             selftest/lfsr_reg[*]/D                        0     1    0.134
+  adc/write_data_reg[*]/C                            adc/trace_reg_0/DIPBDIP[*]                    0     1    0.134
+  adc/write_data_reg[*]/C                            adc/trace_reg_1/DIADI[*]                      0     1    0.145
+

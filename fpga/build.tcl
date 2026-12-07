@@ -34,6 +34,13 @@ if {[llength $cfg_lf]!=6 || [llength $meta_lf]!=6} {error "LF command bus width 
 set_max_delay -datapath_only 12 -from $cfg_lf -to $meta_lf
 set fast [get_clocks -of_objects [get_pins mm/CLKOUT0]]
 if {[llength $fast]!=1} {error "no sampling clock"}
+# The SPI read-out of the self-test: the inputs only reach synchronizers of the
+# fast clock, nothing is clocked by SCK. SCK is 8 MHz at most (nRF SPIM), half
+# a period is 62.5 ns against 14 ns of detection and launch.
+set_false_path -from [get_ports {SPI_SCK SPI_MOSI SPI_CS_N}]
+# MISO leaves from an IOB register of the fast clock. The path is bounded; its
+# place inside the SCK period is a matter of the design, not timed here.
+set_max_delay 20 -from $fast -to [get_ports SPI_MISO]
 set_clock_uncertainty -setup 1.05 $fast
 opt_design
 place_design -directive Explore
