@@ -1,5 +1,17 @@
 # PM3-Card-SI3：40 MS/s 单帧采样与帧端口（R9B）
 
+## 连续接收开发分支进度
+
+`wip/si3-continuous-rx` 保存 2026-12-07 暂停时的 I/Q 运算、查找表、缓冲和采样前端改动。已用 Vivado 2025.2 重新运行独立 I/Q 测试，Python 模型逐条核对 5,422 对输出，全部一致。测试在卡片仓库根目录运行，选择一个新的构建目录：
+
+```sh
+python -I -B fpga/si3/tools/si3_iq_model.py vectors build/iq
+vivado -mode batch -source fpga/si3/tools/si3_iq_sim.tcl -tclargs build/iq
+python -I -B fpga/si3/tools/si3_iq_model.py check build/iq
+```
+
+接手从顶层接线开始。采样前端已增加 `clock_req` 与 `sample_valid`，顶层仍使用原单帧接口。还需连接流缓冲、SPI 读端与固件，验证时钟域交叉、停读溢出及 4/8/32 MHz 的有效吞吐。下文的整帧结果和 [si3_frame.bit](prebuilt/si3_frame.bit) 对应 `main` 的单帧基线。连续模式的整机位流和端到端验证仍待完成。
+
 `fpga/si3/` 是 PM3-Card-SI3（R9B）上 FPGA 的一帧采样设计，带一个 SPI 从机帧端口，由 nRF52840 的固件经原有 SPI_SCK / MOSI / MISO / CS_N 四根线分块读回。设计取自 `reports/硬件改版/PM3-Card-SI3-R9-采样验证` 的台架（`timing40.v`、`burst_store.v`），把 JTAG 读出换成 nRF 的端口。
 
 **当前状态：无板验证通过，真实板未测。** 这份 README 写清三件事：哪些结论来自哪一层（串口模拟、RTL、布线后网表），哪些必须首板实测，以及哪些要交回硬件决定。制造文件、电源、射频和板级引脚分配不在本目录范围内。
