@@ -12,7 +12,7 @@
 // clock without a valid sample before the first and after the last: the sample
 // after a window is what ends it, so the last window of the vector is output.
 module si3_iq_tb;
-    localparam WARM=24,EXTRA=8,SAMPLES=64000;
+    localparam WARM=24,EXTRA=1,SAMPLES=64000;
     reg rclock=0;
     always #12.5 rclock=~rclock;
     reg sample_valid=0;

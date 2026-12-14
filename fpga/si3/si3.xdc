@@ -71,8 +71,15 @@ set_property DRIVE 8 [all_outputs]
 set_property SLEW FAST [get_ports {ADC_CLOCK}]
 
 # The three clocks have nothing to do with one another; what crosses between
-# them goes through the synchronizers tools/si3_build.tcl names
-set_clock_groups -asynchronous -group [get_clocks -include_generated_clocks crystal] \
-    -group [get_clocks -include_generated_clocks returned] -group [get_clocks -include_generated_clocks reference80]
+# them goes through the synchronizers tools/si3_build.tcl names. Four pairs of
+# them are false paths of the clocks. The fifth, the returned clock and the
+# clock of the port, is not: a false path is over every bound, and the Gray
+# buses of the continuous receive path between those two are bounded there
+# (4 ns). Every other crossing of that pair is a false path of its own by the
+# first register of its synchronizer, named in the same script
+set_false_path -from [get_clocks -include_generated_clocks crystal] -to [get_clocks reference80]
+set_false_path -from [get_clocks reference80] -to [get_clocks -include_generated_clocks crystal]
+set_false_path -from [get_clocks returned] -to [get_clocks reference80]
+set_false_path -from [get_clocks reference80] -to [get_clocks returned]
 # Extra margin on the internal reference and on the port, as in the bench
 set_clock_uncertainty -hold 0.20 [get_clocks {reference80}]

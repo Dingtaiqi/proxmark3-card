@@ -2,10 +2,11 @@
 # for the simulator and a bitstream. From anywhere:
 #   vivado -mode batch -source fpga/si3/tools/si3_build.tcl -tclargs DEST [GUARD]
 # DEST receives the reports, design.dcp, post.v with its two SDF files, and
-# si3_frame.bit. GUARD is the guard of the board budget in percent the eight
-# lines are constrained with, 13 by default (tools/si3_budget.tcl); it is also
-# written into DEST as text. The design ends with an error when a setup or a
-# hold slack is negative at that guard.
+# si3_stream.bit, the design with the continuous receive path (si3_frame.bit
+# was the frame port alone). GUARD is the guard of the board budget in percent
+# the eight lines are constrained with, 13 by default (tools/si3_budget.tcl);
+# it is also written into DEST as text. The design ends with an error when a
+# setup or a hold slack is negative at that guard.
 set base [file dirname [file normalize [info script]]]
 set dest [file normalize [lindex $argv 0]]
 set guard [expr {[llength $argv] > 1 ? [lindex $argv 1] : 13}]
@@ -27,14 +28,56 @@ synth_design -top si3_top -part xc7s15ftgb196-1 -flatten_hierarchy rebuilt
 set fast [get_clocks -of_objects [get_pins mm/CLKOUT0]]
 if {[llength $fast]!=1} {error "no clock of the port"}
 # The request of the port into the 80 MHz domain, the permission of the control
-# into the returned clock, the completion of a frame and the three lines of
-# the SPI into the port: every one through its own two or three registers,
-# the first of which is timed as a false path, as the asynchronous clock
-# groups say as well
-foreach prefix {frame_port/sck_sync frame_port/mosi_sync frame_port/cs_sync capture/want_sync capture/enable_sync capture/complete_sync capture/ready_sync} {
-    set first [get_pins -quiet -hier -filter "NAME =~ ${prefix}_reg?0?/D"]
+# into the returned clock, the completion of a frame and the three lines of the
+# SPI into the port: every one through its own two or three registers, the
+# first of which is timed as a false path. si3.xdc sets four pairs of the
+# clocks as false paths; the pair of the returned clock and the clock of the
+# port it leaves to this script, a crossing at a time, because a false path of
+# the clocks would be over the bound of the Gray buses below. The continuous
+# path adds the request of its clock (the stream is on and going) into the 80
+# MHz domain, the request of a frame into the returned clock, the six lines of
+# the port into the producer, its completion into the port and its beat and
+# its overrun there
+foreach prefix {frame_port/sck_sync frame_port/mosi_sync frame_port/cs_sync capture/want_sync capture/enable_sync capture/complete_sync capture/ready_sync
+                capture/clock_sync capture/frame_sync
+                producer/on_sync producer/go_sync producer/epoch_sync producer/mode_iq_sync producer/mode_inc_sync producer/mode_max_sync
+                stream_port/beat_meta stream_port/overrun_meta} {
+    set first [get_pins -quiet -hier -filter "NAME =~ ${prefix}_reg?0?/D || NAME =~ ${prefix}_reg/D"]
     if {[llength $first]!=1} {error "missing synchronizer $prefix $first"}
     set_false_path -to $first
+}
+# The four counts of the producer on their way to the port, and the blocks the
+# port freed on theirs to the producer: Gray code, one bit changing at a time,
+# each bit through two registers of its own. The second registers hold one
+# count or the one before it, never a mix, only if the bits of a bus arrive
+# within a clock of the port: every one of these paths is bounded to less than
+# its period, 4.609 ns. They are timed, not false: the place of the registers
+# is what makes the bound, and gray-*.rpt says whether the router kept it
+array set gray {written {producer/written_gray_reg* stream_port/written_meta_reg*}
+                dropped {producer/dropped_gray_reg* stream_port/dropped_meta_reg*}
+                stops   {producer/stops_gray_reg* stream_port/stops_meta_reg*}
+                session {producer/session_gray_reg* stream_port/session_meta_reg*}
+                freed   {stream_port/freed_gray_reg* producer/freed_meta_reg*}}
+foreach name [lsort [array names gray]] {
+    lassign $gray($name) from to
+    set sources [get_cells -quiet -hier -filter "NAME =~ $from"]
+    set targets [get_cells -quiet -hier -filter "NAME =~ $to"]
+    if {[llength $sources]==0 || [llength $sources]!=[llength $targets]} {error "the Gray bus $name: [llength $sources] give, [llength $targets] take"}
+    set_max_delay -datapath_only 4.0 -from $sources -to $targets
+}
+# Between those two clocks nothing is timed but the buses: a crossing added
+# without its false path or its bound would be timed against a period the two
+# clocks have no common multiple of in a thousand cycles
+set returned [get_clocks returned]
+set bus_bits 0
+foreach name [array names gray] {
+    lassign $gray($name) from to
+    set bus_bits [expr {$bus_bits + [llength [get_cells -quiet -hier -filter "NAME =~ $from"]]}]
+}
+set timed [llength [get_timing_paths -quiet -from $returned -to $fast -delay_type max -max_paths 1000]]
+set timed_back [llength [get_timing_paths -quiet -from $fast -to $returned -delay_type max -max_paths 1000]]
+if {$timed + $timed_back != $bus_bits} {
+    error "between the returned clock and the clock of the port $timed paths one way and $timed_back the other are timed, the Gray buses are $bus_bits: a crossing is neither a false path nor bounded"
 }
 # MISO leaves from an IOB register of the fast clock. The path is bounded; its
 # place inside the SCK period is a matter of the design, watched by the bench.
@@ -101,6 +144,12 @@ foreach lane [lsort -integer [array names capture_seat]] {
     set_property IS_ROUTE_FIXED 1 [lindex $nets 0]
 }
 route_design
+# The continuous receive path runs in the clock of the port, 216.96 MHz, and
+# has paths of two or three lookup tables behind registers that sit the length
+# of the port apart. After the router, with the eight lines fixed where they
+# were put, the optimiser of the physics of the design has its pass: it moves
+# logic nearer its register and replicates what many look at
+phys_opt_design
 # The property reads back as a braced string: its nodes are its words, the
 # braces are not
 proc route_nodes {route} {
@@ -124,6 +173,19 @@ report_timing -from [get_ports {ADC_D[*]}] -delay_type min -max_paths 8 -nworst 
 report_timing -rise_to [get_ports ADC_CLOCK] -delay_type min_max -max_paths 4 -path_type full_clock_expanded -file $dest/forward-rise.rpt
 report_timing -fall_to [get_ports ADC_CLOCK] -delay_type min_max -max_paths 4 -path_type full_clock_expanded -file $dest/forward-fall.rpt
 report_timing -to [get_ports SPI_MISO] -delay_type min_max -max_paths 4 -path_type full_clock_expanded -file $dest/miso.rpt
+# The paths of the Gray buses, one bus a section, each its slowest path: the
+# bound is the 4.0 ns of the constraint, and it is a fault of this script, not
+# of the design, if the clock groups made them false paths instead
+set gray_worst ""
+foreach name [lsort [array names gray]] {
+    lassign $gray($name) from to
+    set probe [get_timing_paths -quiet -from [get_cells -hier -filter "NAME =~ $from"] -to [get_cells -hier -filter "NAME =~ $to"] -delay_type max -max_paths 1]
+    set slack [expr {[llength $probe]==1 ? [get_property SLACK $probe] : "none"}]
+    # A path not timed says inf: a clock group or a false path is over the bound
+    if {![string is double -strict $slack]} {error "the paths of the Gray bus $name are not timed against the bound ($slack): it is not in force"}
+    lappend gray_worst "$name $slack"
+    report_timing -from [get_cells -hier -filter "NAME =~ $from"] -to [get_cells -hier -filter "NAME =~ $to"] -delay_type min_max -max_paths 2 -file $dest/gray-$name.rpt
+}
 report_timing -delay_type min -max_paths 8 -file $dest/global-hold.rpt
 report_timing -delay_type max -max_paths 8 -file $dest/global-setup.rpt
 report_cdc -details -file $dest/cdc.rpt
@@ -141,7 +203,7 @@ set setup [get_property SLACK [get_timing_paths -delay_type max -max_paths 1]]
 set hold [get_property SLACK [get_timing_paths -delay_type min -max_paths 1]]
 set lines_setup [get_property SLACK [get_timing_paths -delay_type max -from [get_ports {ADC_D[*]}] -max_paths 1]]
 set lines_hold [get_property SLACK [get_timing_paths -delay_type min -from [get_ports {ADC_D[*]}] -max_paths 1]]
-set port_flops [get_cells -hier -filter {NAME =~ frame_port/* && REF_NAME =~ FD*}]
+set port_flops [get_cells -hier -filter {(NAME =~ frame_port/* || NAME =~ stream_port/*) && REF_NAME =~ FD*}]
 if {[llength $port_flops] < 100} {error "the registers of the port are not found: [llength $port_flops]"}
 set port_setup [get_property SLACK [get_timing_paths -delay_type max -to $port_flops -max_paths 1]]
 set port_hold [get_property SLACK [get_timing_paths -delay_type min -to $port_flops -max_paths 1]]
@@ -159,6 +221,7 @@ puts $f "lines_hold_slack_ns $lines_hold"
 puts $f "port_flops [llength $port_flops]"
 puts $f "port_setup_worst_ns $port_setup"
 puts $f "port_hold_worst_ns $port_hold"
+puts $f "gray_bus_slack_ns $gray_worst"
 close $f
 # The severities of the CDC report, counted from its rows of detail
 set f [open $dest/cdc.rpt r]
@@ -173,6 +236,6 @@ write_checkpoint -force $dest/design.dcp
 write_verilog -force -mode timesim -sdf_anno false $dest/post.v
 foreach c {slow fast} {write_sdf -force -process_corner $c $dest/$c.sdf}
 set_property BITSTREAM.GENERAL.COMPRESS TRUE [current_design]
-write_bitstream -force $dest/si3_frame.bit
+write_bitstream -force $dest/si3_stream.bit
 if {$setup < 0 || $hold < 0} {error "Timing budget failed at $guard percent: setup $setup, hold $hold"}
 exit

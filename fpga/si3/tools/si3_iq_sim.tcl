@@ -28,7 +28,10 @@ proc run_tool {log args} {
     }
 }
 
-set sources [list [file join $si3 rtl si3_iq_dsp.sv] [file join $si3 rtl si3_iq_table.sv] [file join $si3 sim si3_iq_tb.sv]]
+# The RTL is fpga/si3/rtl, unless SI3_RTL names another directory: a copy
+# changed on purpose, for tools/si3_stream_run.py mutants
+set rtl [expr {[info exists ::env(SI3_RTL)] ? $::env(SI3_RTL) : [file join $si3 rtl]}]
+set sources [list [file join $rtl si3_iq_dsp.sv] [file join $rtl si3_iq_table.sv] [file join $si3 sim si3_iq_tb.sv]]
 run_tool xvlog.log [file join $bin xvlog.bat] -sv {*}$sources
 run_tool xelab.log [file join $bin xelab.bat] work.si3_iq_tb -s si3_iq_sim -timescale 1ns/1ps
 # xsim ends with 0 on a $fatal too: what it printed is read below

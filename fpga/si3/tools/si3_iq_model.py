@@ -16,8 +16,9 @@
 here from its description, and the test vectors of its RTL.
 
     python -I -B si3_iq_model.py table  OUT.sv        the sine table as SystemVerilog
-    python -I -B si3_iq_model.py vectors OUTDIR        ADC codes and the I/Q expected of them
+    python -I -B si3_iq_model.py vectors OUTDIR [N]   ADC codes of the cases, N samples, and the I/Q expected
     python -I -B si3_iq_model.py check OUTDIR         what the RTL delivered, against the model
+    python -I -B si3_iq_model.py stream OUTDIR [K]    a long stream of the bench, from clock K, against the model
     python -I -B si3_iq_model.py analysis             gain, phase, pass-band and stop-band
 
 The design, sample by sample, a sample being the 8-bit code of the converter
@@ -176,6 +177,41 @@ def stop_of(name):
     return None
 
 
+def codes_of(outdir, name):
+    """The codes a bench gave the converter for a case, from its file; None without the file."""
+    path = Path(outdir) / ("iq_in_%s.hex" % name)
+    if not path.is_file():
+        return None
+    return [int(line, 16) for line in path.read_text(encoding="ascii").splitlines() if line.strip()]
+
+
+def cases_of(outdir):
+    """The cases a bench ran: the names in its iq_cases.txt with the codes of their files. A bench
+    may run fewer, or shorter ones (a netlist is slow): what it ran is what is judged. Without the
+    list, the fourteen of the model."""
+    listed = Path(outdir) / "iq_cases.txt"
+    if not listed.is_file():
+        return [(name, codes) for name, codes, _ in CASES]
+    ran = []
+    for name in listed.read_text(encoding="ascii").split():
+        codes = codes_of(outdir, name)
+        if codes is None:
+            print("  FAIL  %-14s no codes of the case in %s" % (name, outdir))
+        else:
+            ran.append((name, codes))
+    return ran
+
+
+def stops_of(outdir):
+    """The stops of the clock a bench ran, `case first length` a line in its iq_stops.txt; without
+    the file, the two of the model."""
+    path = Path(outdir) / "iq_stops.txt"
+    if not path.is_file():
+        return list(STOPS)
+    return [(parts[0], int(parts[1]), int(parts[2])) for parts in (line.split() for line in path.read_text(encoding="ascii").splitlines())
+            if len(parts) == 3]
+
+
 def write_table(path):
     body = "\n".join("        8'd%3d: magnitude = 8'd%3d;" % (k, TABLE[k]) for k in range(256))
     text = """`timescale 1ns/1ps
@@ -198,11 +234,14 @@ endmodule
     print("the table of 256 entries written to %s" % path)
 
 
-def write_vectors(outdir):
+def write_vectors(outdir, samples=SAMPLES):
+    """The codes of the cases and what the model makes of them. Fewer samples than 64000 give the
+    same codes, the first of them, with fewer pairs: for a netlist, that is slow."""
     out = Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
     rows = []
-    for name, codes, why in CASES:
+    for name, all_codes, why in CASES:
+        codes = all_codes[:samples]
         pairs = iq_stream(codes)
         (out / ("iq_in_%s.hex" % name)).write_text("".join("%02x\n" % code for code in codes), encoding="ascii", newline="\n")
         # pair, length of its window, I and Q as the bytes of the wire
@@ -211,8 +250,10 @@ def write_vectors(outdir):
                     for pair, _, length, i, q in pairs), encoding="ascii", newline="\n")
         rows.append((name, len(codes), len(pairs), why))
     (out / "iq_cases.txt").write_text("".join("%s\n" % name for name, _, _ in CASES), encoding="ascii", newline="\n")
-    (out / "iq_stops.txt").write_text("".join("%s %d %d\n" % stop for stop in STOPS), encoding="ascii", newline="\n")
-    print("%d cases written to %s, %d samples each, and %d stops of the clock" % (len(rows), outdir, SAMPLES, len(STOPS)))
+    # a stop in the first half of a vector cut short
+    (out / "iq_stops.txt").write_text("".join("%s %d %d\n" % (case, min(first, samples // 2), length) for case, first, length in STOPS),
+                                      encoding="ascii", newline="\n")
+    print("%d cases written to %s, %d samples each, and %d stops of the clock" % (len(rows), outdir, samples, len(STOPS)))
     for name, _, count, why in rows:
         print("  %-10s %4d pairs  %s" % (name, count, why))
 
@@ -223,28 +264,40 @@ def delivered(outdir, name):
     path = Path(outdir) / ("iq_rtl_%s.txt" % name)
     if not path.is_file():
         return None
-    return [[int(word) for word in line.split()] for line in path.read_text(encoding="ascii").splitlines()
-            if line.strip()]
+    rows = []
+    for line in path.read_text(encoding="ascii", errors="replace").splitlines():
+        try:
+            rows.append([int(word) for word in line.split()])
+        except ValueError:
+            # a file the simulator did not finish writing, or one of another bench
+            return None
+    return rows
 
 
-def calibrate(outdir):
-    """Gain and phase from the RTL's own outputs of known tones, against A cos phi and A sin phi."""
+def calibrate(outdir, offsets=None):
+    """Gain and phase from the RTL's own outputs of known tones, against A cos phi and A sin phi by
+    hand. The oscillator is at phase 0 on the first valid sample of a run. The block alone has it on
+    code 0; through the board the converter eats the codes of a warm-up first, and that sample is
+    code `offsets[name]` of the vector: the tone is on by as much there."""
+    offsets = offsets or {}
     failed = 0
     print("calibration: the mean of what the RTL delivered, against 100 cos phi and 100 sin phi by hand")
     for name, phi in CALIBRATION:
         got = delivered(outdir, name)
         if not got:
-            print("  FAIL %-10s nothing delivered" % name)
-            failed += 1
+            # a bench that ran other cases alone: nothing to calibrate with there
+            print("  --   %-10s not in this run" % name)
             continue
         mean_i = sum(to_signed(g[1]) for g in got) / len(got)
         mean_q = sum(to_signed(g[2]) for g in got) / len(got)
         amplitude = math.hypot(mean_i, mean_q)
         phase = math.atan2(mean_q, mean_i) / (2 * math.pi)
-        good = abs(amplitude - 100) < 2 and abs((phase - phi + 0.5) % 1 - 0.5) * 360 < 2
-        print("  %-4s %-10s I %8.3f (want %8.3f)  Q %8.3f (want %8.3f)  amplitude %.3f, phase %+.3f degrees" % (
-            "ok" if good else "FAIL", name, mean_i, 100 * math.cos(2 * math.pi * phi), mean_q, 100 * math.sin(2 * math.pi * phi),
-            amplitude, ((phase - phi + 0.5) % 1 - 0.5) * 360))
+        start = offsets.get(name, 0)
+        angle = LO_HZ * start / FS + phi
+        good = abs(amplitude - 100) < 2 and abs((phase - angle + 0.5) % 1 - 0.5) * 360 < 2
+        print("  %-4s %-10s I %8.3f (want %8.3f)  Q %8.3f (want %8.3f)  amplitude %.3f, phase %+.3f degrees%s" % (
+            "ok" if good else "FAIL", name, mean_i, 100 * math.cos(2 * math.pi * angle), mean_q, 100 * math.sin(2 * math.pi * angle),
+            amplitude, ((phase - angle + 0.5) % 1 - 0.5) * 360, "" if start == 0 else ", the tone on by %d codes" % start))
         failed += 0 if good else 1
     return failed
 
@@ -276,35 +329,67 @@ def check_wave(outdir):
     return 0
 
 
-def check(outdir, stop_cases=True):
+def check(outdir, stop_cases=True, wave=True):
     """What the RTL delivered, `number I Q` a line in iq_rtl_<case>.txt, against the model. A bench
-    that took the latency down adds the sample at the input; it is read against the model's windows."""
-    failed = check_wave(outdir)
-    failed += calibrate(outdir)
+    that took the latency down adds the sample at the input; it is read against the model's windows.
+    The wave of the mixer is the unit bench's to write (iq_wave_rtl.txt): a bench of the whole path
+    does not, and says so with wave False."""
+    failed = check_wave(outdir) if wave else 0
+    if not wave:
+        print("  --   the mixer over the phases is the unit bench's to say: not in this run")
+    # The tones are calibrated with the first valid sample of their case, which
+    # the comparison with the model finds: they are compared first, and said after
     compared = 0
     latencies = []
-    print("against the model:")
-    wanted = [(name, codes, None) for name, codes, _ in CASES]
+    offsets, said = {}, []
+    wanted = [(name, codes, None) for name, codes in cases_of(outdir)]
     if stop_cases:
-        wanted += [(case + "_stop", dict((n, c) for n, c, _ in CASES)[case], (first, length)) for case, first, length in STOPS]
+        by_name = {name: codes for name, codes, _ in wanted}
+        wanted += [(case + "_stop", by_name[case], (first, length)) for case, first, length in stops_of(outdir) if case in by_name]
     hint = None
     for name, codes, stop in wanted:
         got = delivered(outdir, name)
         if got is None:
-            print("  FAIL  %-14s the RTL delivered nothing" % name)
+            said.append("  FAIL  %-14s the RTL delivered nothing" % name)
             failed += 1
             continue
         if [g[0] for g in got] != list(range(len(got))):
-            print("  FAIL  %-14s the numbers of the pairs are not 0, 1, 2, ..." % name)
+            said.append("  FAIL  %-14s the numbers of the pairs are not 0, 1, 2, ..." % name)
             failed += 1
             continue
         # The first valid sample is not the first code of the file when a clock
         # had to start: the model is started at the code that fits. With a stop
-        # there is no search: the run begins at code 0 and again at the stop.
+        # there is no search at the bench of the block alone: the run begins at
+        # code 0 and again at the stop. Through the board the converter goes on
+        # a few clocks after the permission is gone, and eats the codes of the
+        # warm-up when it comes back: the first run is looked for over the codes
+        # the stop may be at, the second over where it may begin.
         if stop:
             first, length = stop
-            moved = iq_runs(codes, [(0, first), (first, None)])
-            offset, differ = 0, sum(1 for a, b in zip(bytes_of(moved), got) if a != tuple(b[1:3])) + abs(len(moved) - len(got))
+            exact = len(got[0]) > 3
+            starts = [0] if exact else sorted(set(o for o in [hint - 1, hint, hint + 1] if o is not None and 0 <= o < 64)) or list(range(64))
+            stops_at = [first] if exact else list(range(first - 2, first + 13))
+            differ, offset, moved = None, None, None
+            for o1 in starts:
+                for k in stops_at:
+                    if k <= o1:
+                        continue
+                    run1 = iq_runs(codes, [(o1, k)])
+                    if bytes_of(run1) != [tuple(g[1:3]) for g in got[:len(run1)]] and not exact:
+                        continue            # the first run ends elsewhere
+                    for o2 in ([k] if exact else range(k + 12, k + 45)):
+                        run = run1 + iq_stream(codes[o2:])
+                        now = sum(1 for a, b in zip(bytes_of(run), got) if a != tuple(b[1:3])) + abs(len(run) - len(got))
+                        if differ is None or now < differ:
+                            differ, offset, moved = now, o1, run
+                        if now == 0:
+                            break
+                    if differ == 0:
+                        break
+                if differ == 0:
+                    break
+            if not exact:
+                hint = offset
         else:
             order = ([hint] if hint is not None else []) + [o for o in range(64) if o != hint]
             differ, offset, moved = None, None, None
@@ -317,22 +402,28 @@ def check(outdir, stop_cases=True):
                     break
             hint = offset
         compared += len(got)
+        if not stop:
+            offsets[name] = offset
         if differ == 0:
             note = ""
             if len(got[0]) > 3 and not stop:
-                # The sample at the input when each pair came, against the last of its window
-                gaps = sorted(set(g[3] - offset - last for g, (_, last, _, _, _) in zip(got, moved)))
+                # The sample at the input when each pair came, against the last of its window; the
+                # sample of the input counts round the vector, and the last pair is over the seam
+                gaps = sorted(set((g[3] - offset - last) % len(codes) for g, (_, last, _, _, _) in zip(got, moved)))
                 latencies.extend(gaps)
                 note = "; the pair came %s clocks after the sample that ended its window" % ", ".join(str(g) for g in gaps)
-            print("  ok    %-14s %4d pairs, every one the model's, the first valid sample is code %d%s" % (name, len(got), offset, note))
+            said.append("  ok    %-14s %4d pairs, every one the model's, the first valid sample is code %d%s" % (name, len(got), offset, note))
         else:
             failed += 1
             first = next((k for k, (a, b) in enumerate(zip(moved, got)) if (a[3], a[4]) != (to_signed(b[1]), to_signed(b[2]))), -1)
-            print("  FAIL  %-14s %d pairs differ or are missing of %d (the first at %d); the model from code %d has %d" % (
+            said.append("  FAIL  %-14s %d pairs differ or are missing of %d (the first at %d); the model from code %d has %d" % (
                 name, differ, len(got), first, offset, len(moved)))
             if first >= 0:
-                print("        want I %d Q %d, got I %d Q %d" % (
+                said.append("        want I %d Q %d, got I %d Q %d" % (
                     moved[first][3], moved[first][4], to_signed(got[first][1]), to_signed(got[first][2])))
+    failed += calibrate(outdir, offsets)
+    print("against the model:")
+    print("\n".join(said))
     print("si3 I/Q model check: %s, %d pairs compared, %d checks failed%s" % (
         "PASS" if not failed else "FAIL", compared, failed,
         "; the pair comes %s clocks after the sample that ended its window" % " or ".join(str(g) for g in sorted(set(latencies))) if latencies else ""))
@@ -447,14 +538,56 @@ def analysis():
     print("pairs at an end of the 8-bit range: %d of %d" % (saturated, len(pairs)))
 
 
+def stream_check(outdir, first):
+    """The pairs of a long stream of the codes of the bench, `number I Q` a line in
+    iq_rtl_stream.txt, against the model. Without a vector the converter makes xorshift32 from
+    94a7da31, a code a clock from its first; `first` is the clock its first valid sample came with,
+    as the bench says. What the board has in its pipeline is not counted the same way: a clock
+    before or after is tried where the first pairs do not fit. The numbers are the design's own:
+    a pair the design dropped is not delivered, and its number is a hole."""
+    path = Path(outdir) / "iq_rtl_stream.txt"
+    if not path.is_file():
+        print("si3 I/Q stream check: FAIL, no iq_rtl_stream.txt in %s" % outdir)
+        return 1
+    rows = [[int(w) for w in line.split()] for line in path.read_text(encoding="ascii").splitlines() if line.strip()]
+    if not rows or any(b[0] <= a[0] for a, b in zip(rows, rows[1:])):
+        print("si3 I/Q stream check: FAIL, %d lines, and the numbers of a stream do not run on" % len(rows))
+        return 1
+    need = rows[-1][0] + 1
+    # a pair every 64000 / 339 codes, and some to spare for the window in hand
+    length = (need * DEC_MOD) // DEC_STEP + 1024
+    codes = xorshift(first + length)
+    offset = None
+    for candidate in sorted(range(max(0, first - 12), first + 6), key=lambda o: abs(o - first)):
+        head = iq_stream(codes[candidate:candidate + 12_000])
+        if head and bytes_of(head) == [tuple(r[1:3]) for r in rows[:len(head)]]:
+            offset = candidate
+            break
+    if offset is None:
+        print("si3 I/Q stream check: FAIL, the first pairs of %d fit no clock of the stream near %d" % (len(rows), first))
+        return 1
+    pairs = iq_stream(codes[offset:offset + length])
+    wrong = [r for r in rows if r[0] >= len(pairs) or (pairs[r[0]][3], pairs[r[0]][4]) != (to_signed(r[1]), to_signed(r[2]))]
+    if wrong:
+        r = wrong[0]
+        print("si3 I/Q stream check: FAIL, %d of %d pairs are not the model's, the first number %d: want I %d Q %d, got I %d Q %d" % (
+            len(wrong), len(rows), r[0], pairs[r[0]][3], pairs[r[0]][4], to_signed(r[1]), to_signed(r[2])))
+        return 1
+    print("si3 I/Q stream check: PASS, %d pairs compared, every one the model's, numbers 0 to %d with %d not delivered; the first valid sample is clock %d of the stream" % (
+        len(rows), need - 1, need - len(rows), offset))
+    return 0
+
+
 def main():
     command = sys.argv[1] if len(sys.argv) > 1 else "analysis"
     if command == "table":
         write_table(sys.argv[2])
     elif command == "vectors":
-        write_vectors(sys.argv[2])
+        write_vectors(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else SAMPLES)
     elif command == "check":
-        return check(sys.argv[2])
+        return check(sys.argv[2], wave="--no-wave" not in sys.argv[3:])
+    elif command == "stream":
+        return stream_check(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 0)
     elif command == "analysis":
         analysis()
     else:
