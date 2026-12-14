@@ -1,5 +1,15 @@
 # Proxmark3 Card
 
+## SI3 · R9G v11 硬件样机
+
+[交付说明与首板测试清单](hardware/si3/r9g-v11/) · [原生工程包](hardware/si3/r9g-v11/R9G/SI3-R9G-PROTO-native.epro2) · [Gerber](hardware/si3/r9g-v11/R9G/gerber.zip) · [BOM](hardware/si3/r9g-v11/R9G/SMT-BOM.csv) · [贴片坐标](hardware/si3/r9g-v11/R9G/SMT-CPL.csv)
+
+使用嘉立创 EDA 专业版打开文件夹工程时，请保留整个 [PCB 目录](hardware/si3/r9g-v11/PCB/)，再打开其中的 `si3-r9g-proto.eprj3`。六层板顶面共 280 个贴装位号，BOM 共 92 行。交付包保留了 [DRC 记录](hardware/si3/r9g-v11/R9G/pcb-check.json) 和 [ERC 记录](hardware/si3/r9g-v11/R9G/erc.json)，其中 ERC 有 2 组共 10 项警告。供电时序、USB 浪涌、反灌和温升仍待首板实测。
+
+下文的 SI2 硬件和 SI3 R9B 采集记录对应较早版本。仓库中的 FPGA 位流与固件尚未在 R9G v11 实板上验证。
+
+## SI2 项目概览
+
 一块卡片大小、单面贴装的 Proxmark3 硬件移植板。SI2 采用 nRF52840 和 Spartan-7，把 LF、HF 线圈与读写电路放在同一块 85.60 × 54.00 mm 的六层 PCB 上。
 
 **当前阶段为投板前验证。** 仓库包含 SI2 硬件、FPGA 采集逻辑和 nRF 固件。PM3 命令握手和采样回读已通过无板回归。五频 LF 的实际场强、读距、真实 USB 枚举和连续运行温升待首板测量。

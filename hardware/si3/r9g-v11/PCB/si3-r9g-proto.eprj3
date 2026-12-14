@@ -1,0 +1,270 @@
+{
+  "name": "SI3-R9G-PROTO",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-14 10:17:45",
+  "updated_at": "2026-12-14 10:17:45",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "5c875cd37a7bc81b",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "config": {
+    "defaultSheet": "5c875cd37a7bc81b",
+    "settings": {}
+  },
+  "profile": {
+    "boards": {
+      "d76ca8d396dfa8c8": {
+        "uuid": "d76ca8d396dfa8c8",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "c8ed692f3188686c": {
+        "uuid": "c8ed692f3188686c",
+        "name": "Schematic1",
+        "board": "d76ca8d396dfa8c8",
+        "source": "",
+        "version": "1796362819515",
+        "updateTime": 1796362819515
+      }
+    },
+    "sheets": {
+      "20185a58f0c586ec": {
+        "uuid": "20185a58f0c586ec",
+        "title": "P1",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796362819515",
+        "updateTime": 1796362819515
+      },
+      "56511bb77b76ac01": {
+        "uuid": "56511bb77b76ac01",
+        "title": "P10",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 10,
+        "source": "",
+        "version": "1796317031177",
+        "updateTime": 1796317031177
+      },
+      "6862f4fa4cbd5023": {
+        "uuid": "6862f4fa4cbd5023",
+        "title": "P11",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 11,
+        "source": "",
+        "version": "1796362642504",
+        "updateTime": 1796362642504
+      },
+      "8d8bcf9d60d5d9ae": {
+        "uuid": "8d8bcf9d60d5d9ae",
+        "title": "P12",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 12,
+        "source": "",
+        "version": "1796362644850",
+        "updateTime": 1796362644850
+      },
+      "50967d35e8f24cfd": {
+        "uuid": "50967d35e8f24cfd",
+        "title": "P13",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 13,
+        "source": "",
+        "version": "1796362649478",
+        "updateTime": 1796362649478
+      },
+      "c670147d41657729": {
+        "uuid": "c670147d41657729",
+        "title": "P14",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 14,
+        "source": "",
+        "version": "1796362653884",
+        "updateTime": 1796362653884
+      },
+      "254f641783e11d58": {
+        "uuid": "254f641783e11d58",
+        "title": "P15",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 15,
+        "source": "",
+        "version": "1796314868448",
+        "updateTime": 1796314868448
+      },
+      "0c6ec59c49b36e46": {
+        "uuid": "0c6ec59c49b36e46",
+        "title": "P16",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 16,
+        "source": "",
+        "version": "1796361922284",
+        "updateTime": 1796361922284
+      },
+      "88fa64f5cb841acd": {
+        "uuid": "88fa64f5cb841acd",
+        "title": "P17",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 17,
+        "source": "",
+        "version": "1796314868448",
+        "updateTime": 1796314868448
+      },
+      "184ab0a34bc08616": {
+        "uuid": "184ab0a34bc08616",
+        "title": "P18 ADC reference and input buffer",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 18,
+        "source": "",
+        "version": "1796314868448",
+        "updateTime": 1796314868448
+      },
+      "947fc91ec824bf50": {
+        "uuid": "947fc91ec824bf50",
+        "title": "P19 Driver power interlock",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 19,
+        "source": "",
+        "version": "1796314868448",
+        "updateTime": 1796314868448
+      },
+      "e3ad61836dbc96cb": {
+        "uuid": "e3ad61836dbc96cb",
+        "title": "P2",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 2,
+        "source": "",
+        "version": "1796362627549",
+        "updateTime": 1796362627549
+      },
+      "cd3597bd54483831": {
+        "uuid": "cd3597bd54483831",
+        "title": "P20 Comparator power domains",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 20,
+        "source": "",
+        "version": "1796314868448",
+        "updateTime": 1796314868448
+      },
+      "d02cc72fd1430a5d": {
+        "uuid": "d02cc72fd1430a5d",
+        "title": "P21 Driver request isolation",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 21,
+        "source": "",
+        "version": "1796314868448",
+        "updateTime": 1796314868448
+      },
+      "15a289558000f7bc": {
+        "uuid": "15a289558000f7bc",
+        "title": "P22 ADC 80 MHz reference and local clock",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 22,
+        "source": "",
+        "version": "1796314868448",
+        "updateTime": 1796314868448
+      },
+      "2cd57e352ba70ac4": {
+        "uuid": "2cd57e352ba70ac4",
+        "title": "P23 Analog rail shutdown",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 23,
+        "source": "",
+        "version": "1796314868448",
+        "updateTime": 1796314868448
+      },
+      "f2cca93dec7579a8": {
+        "uuid": "f2cca93dec7579a8",
+        "title": "P3",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 3,
+        "source": "",
+        "version": "1796362630130",
+        "updateTime": 1796362630130
+      },
+      "dc9db139a7d07305": {
+        "uuid": "dc9db139a7d07305",
+        "title": "P4",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 4,
+        "source": "",
+        "version": "1796317509004",
+        "updateTime": 1796317509004
+      },
+      "07fa6cadaf529627": {
+        "uuid": "07fa6cadaf529627",
+        "title": "P5",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 5,
+        "source": "",
+        "version": "1796362633899",
+        "updateTime": 1796362633899
+      },
+      "1d56c6a8f17f4521": {
+        "uuid": "1d56c6a8f17f4521",
+        "title": "P6",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 6,
+        "source": "",
+        "version": "1796362636074",
+        "updateTime": 1796362636074
+      },
+      "8a23a7506ab41eb3": {
+        "uuid": "8a23a7506ab41eb3",
+        "title": "P7",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 7,
+        "source": "",
+        "version": "1796317518158",
+        "updateTime": 1796317518158
+      },
+      "6097a1349b32cb94": {
+        "uuid": "6097a1349b32cb94",
+        "title": "P8",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 8,
+        "source": "",
+        "version": "1796320744100",
+        "updateTime": 1796320744100
+      },
+      "f55cdc8f86fc453c": {
+        "uuid": "f55cdc8f86fc453c",
+        "title": "P9",
+        "schematic_uuid": "c8ed692f3188686c",
+        "zIndex": 9,
+        "source": "",
+        "version": "1796362638566",
+        "updateTime": 1796362638566
+      }
+    },
+    "pcbs": {
+      "441d6c82223780df": {
+        "uuid": "441d6c82223780df",
+        "title": "SI3 R9E ADC08100 NO FAB",
+        "board": "d76ca8d396dfa8c8",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797214712660",
+        "updateTime": 1797214712660
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  }
+}

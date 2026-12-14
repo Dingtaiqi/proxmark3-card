@@ -10,3 +10,6 @@ firmware/pm3-port/pm3-tests.patch text eol=lf
 *.bit binary
 *.png binary
 hardware/si2/fabrication/*.csv -text whitespace=cr-at-eol
+# Preserve the original EDA exports and their SHA256 manifest byte for byte.
+hardware/si3/r9g-v11/** -text whitespace=cr-at-eol
+hardware/si3/r9g-v11/PCB/eprj3-intro.md -whitespace

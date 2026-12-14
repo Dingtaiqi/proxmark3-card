@@ -1,0 +1,15 @@
+{
+  "sync": true,
+  "drc": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1797214728203
+  },
+  "rats": {
+    "items": [],
+    "hasMore": false,
+    "total": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "cell_mm": 0.018,
+  "named_nets": 202,
+  "sampled_component_pad_keys": 1158,
+  "opens": {},
+  "shorts": [],
+  "missing_centers": [],
+  "NC_faults": [],
+  "copper_mm2": [
+    2029.7,
+    1860.7,
+    1502.4,
+    1492.0,
+    1785.1,
+    2004.9
+  ],
+  "holes_and_slot_sample_locations": 971,
+  "split_pad_keys": [],
+  "gerber_sha256": "2f631adc3ab7731287572e6c7d1082341dc9fc574c8cbd18e3c2d793958d75b4",
+  "netlist_sha256": "c1b7b6869ffd4ffb00a3cd0342ab397b499d38c3b090251b71039216da8e8600",
+  "native_archive_sha256": "fc3524e2242bcfe371c33b7882ee5ee6aa6df476b5b3117f66f7c863c4a5b61c",
+  "debug_aliases": 16,
+  "physical_pad_keys": 1142,
+  "schematic_pad_keys": 1126
+}
