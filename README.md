@@ -2,7 +2,11 @@
 
 ## SI3 · R9G v11 硬件样机
 
-[交付说明与首板测试清单](hardware/si3/r9g-v11/) · [原生工程包](hardware/si3/r9g-v11/R9G/SI3-R9G-PROTO-native.epro2) · [Gerber](hardware/si3/r9g-v11/R9G/gerber.zip) · [BOM](hardware/si3/r9g-v11/R9G/SMT-BOM.csv) · [贴片坐标](hardware/si3/r9g-v11/R9G/SMT-CPL.csv)
+[交付说明与首板测试清单](hardware/si3/r9g-v11/) · [原生工程包](hardware/si3/r9g-v11/R9G/SI3-R9G-PROTO-native.epro2) · [Gerber](hardware/si3/r9g-v11/R9G/gerber.zip) · [EDA 原始 BOM](hardware/si3/r9g-v11/R9G/SMT-BOM.csv) · [贴片坐标](hardware/si3/r9g-v11/R9G/SMT-CPL.csv)
+
+**单板 SMT 询价**　[Excel](hardware/si3/r9g-v11/quotation/SMT-BOM.xlsx) · [CSV](hardware/si3/r9g-v11/quotation/SMT-BOM.csv) · [替代料与贴装注意事项](hardware/si3/r9g-v11/quotation/)
+
+询价时任选一种格式，配合上方 v11 贴片坐标使用。两份询价表内容相同，含 9 颗客供和 271 颗厂供。工程导出的原始 BOM 保留设计选型，供追溯使用。
 
 使用嘉立创 EDA 专业版打开文件夹工程时，请保留整个 [PCB 目录](hardware/si3/r9g-v11/PCB/)，再打开其中的 `si3-r9g-proto.eprj3`。六层板顶面共 280 个贴装位号，BOM 共 92 行。交付包保留了 [DRC 记录](hardware/si3/r9g-v11/R9G/pcb-check.json) 和 [ERC 记录](hardware/si3/r9g-v11/R9G/erc.json)，其中 ERC 有 2 组共 10 项警告。供电时序、USB 浪涌、反灌和温升仍待首板实测。
 
