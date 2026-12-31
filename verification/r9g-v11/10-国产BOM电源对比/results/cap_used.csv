@@ -1,0 +1,2561 @@
+ref,rail,scenario,mode,nom_uF,assumed_uF,ESR_mohm,evidence
+C124,SYS_5V,nomA,charge,10.0,10.0,10.0,nominal control
+C49,SYS_5V,nomA,charge,10.0,10.0,10.0,nominal control
+C53,SYS_5V,nomA,charge,10.0,10.0,10.0,nominal control
+C101,SYS_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C102,SYS_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C51,SYS_5V,nomA,charge,22.0,22.0,10.0,nominal control
+C57,SYS_5V,nomA,charge,22.0,22.0,10.0,nominal control
+C56,SYS_5V,nomA,charge,10.0,10.0,10.0,nominal control
+C124,SYS_5V,nomA,step,10.0,10.0,10.0,nominal control
+C49,SYS_5V,nomA,step,10.0,10.0,10.0,nominal control
+C53,SYS_5V,nomA,step,10.0,10.0,10.0,nominal control
+C101,SYS_5V,nomA,step,0.1,0.1,10.0,nominal control
+C102,SYS_5V,nomA,step,0.1,0.1,10.0,nominal control
+C51,SYS_5V,nomA,step,22.0,22.0,10.0,nominal control
+C57,SYS_5V,nomA,step,22.0,22.0,10.0,nominal control
+C56,SYS_5V,nomA,step,10.0,10.0,10.0,nominal control
+C124,SYS_5V,nomB,charge,10.0,10.0,10.0,nominal control
+C49,SYS_5V,nomB,charge,10.0,10.0,10.0,nominal control
+C53,SYS_5V,nomB,charge,10.0,10.0,10.0,nominal control
+C101,SYS_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C102,SYS_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C51,SYS_5V,nomB,charge,22.0,22.0,10.0,nominal control
+C57,SYS_5V,nomB,charge,22.0,22.0,10.0,nominal control
+C56,SYS_5V,nomB,charge,10.0,10.0,10.0,nominal control
+C124,SYS_5V,nomB,step,10.0,10.0,10.0,nominal control
+C49,SYS_5V,nomB,step,10.0,10.0,10.0,nominal control
+C53,SYS_5V,nomB,step,10.0,10.0,10.0,nominal control
+C101,SYS_5V,nomB,step,0.1,0.1,10.0,nominal control
+C102,SYS_5V,nomB,step,0.1,0.1,10.0,nominal control
+C51,SYS_5V,nomB,step,22.0,22.0,10.0,nominal control
+C57,SYS_5V,nomB,step,22.0,22.0,10.0,nominal control
+C56,SYS_5V,nomB,step,10.0,10.0,10.0,nominal control
+C124,SYS_5V,Aref,charge,10.0,6.0,10.0,common proxy
+C49,SYS_5V,Aref,charge,10.0,6.0,10.0,common proxy
+C53,SYS_5V,Aref,charge,10.0,6.0,10.0,common proxy
+C101,SYS_5V,Aref,charge,0.1,0.08870407257628665,184.04313165214185,Murata_LT_25C_100k
+C102,SYS_5V,Aref,charge,0.1,0.08870407257628665,184.04313165214185,Murata_LT_25C_100k
+C51,SYS_5V,Aref,charge,22.0,13.2,10.0,common proxy
+C57,SYS_5V,Aref,charge,22.0,13.2,10.0,common proxy
+C56,SYS_5V,Aref,charge,10.0,6.0,10.0,common proxy
+C124,SYS_5V,Aref,step,10.0,6.0,10.0,common proxy
+C49,SYS_5V,Aref,step,10.0,6.0,10.0,common proxy
+C53,SYS_5V,Aref,step,10.0,6.0,10.0,common proxy
+C101,SYS_5V,Aref,step,0.1,0.08604206628032049,184.04313165214185,Murata_LT_25C_100k
+C102,SYS_5V,Aref,step,0.1,0.08604206628032049,184.04313165214185,Murata_LT_25C_100k
+C51,SYS_5V,Aref,step,22.0,13.2,10.0,common proxy
+C57,SYS_5V,Aref,step,22.0,13.2,10.0,common proxy
+C56,SYS_5V,Aref,step,10.0,6.0,10.0,common proxy
+C124,SYS_5V,Bfit,charge,10.0,6.0,10.0,paired-identical proxy
+C49,SYS_5V,Bfit,charge,10.0,6.0,10.0,paired-identical proxy
+C53,SYS_5V,Bfit,charge,10.0,6.0,10.0,paired-identical proxy
+C101,SYS_5V,Bfit,charge,0.1,0.08870407257628665,184.04313165214185,paired-identical proxy
+C102,SYS_5V,Bfit,charge,0.1,0.08870407257628665,184.04313165214185,paired-identical proxy
+C51,SYS_5V,Bfit,charge,22.0,13.2,10.0,paired-identical proxy
+C57,SYS_5V,Bfit,charge,22.0,13.2,10.0,paired-identical proxy
+C56,SYS_5V,Bfit,charge,10.0,6.0,10.0,paired-identical proxy
+C124,SYS_5V,Bfit,step,10.0,6.0,10.0,paired-identical proxy
+C49,SYS_5V,Bfit,step,10.0,6.0,10.0,paired-identical proxy
+C53,SYS_5V,Bfit,step,10.0,6.0,10.0,paired-identical proxy
+C101,SYS_5V,Bfit,step,0.1,0.08604206628032049,184.04313165214185,paired-identical proxy
+C102,SYS_5V,Bfit,step,0.1,0.08604206628032049,184.04313165214185,paired-identical proxy
+C51,SYS_5V,Bfit,step,22.0,13.2,10.0,paired-identical proxy
+C57,SYS_5V,Bfit,step,22.0,13.2,10.0,paired-identical proxy
+C56,SYS_5V,Bfit,step,10.0,6.0,10.0,paired-identical proxy
+C124,SYS_5V,B0.35_2,charge,10.0,3.5,2.0,sensitivity
+C49,SYS_5V,B0.35_2,charge,10.0,3.5,2.0,sensitivity
+C53,SYS_5V,B0.35_2,charge,10.0,3.5,2.0,sensitivity
+C101,SYS_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C102,SYS_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C51,SYS_5V,B0.35_2,charge,22.0,7.699999999999999,2.0,sensitivity
+C57,SYS_5V,B0.35_2,charge,22.0,7.699999999999999,2.0,sensitivity
+C56,SYS_5V,B0.35_2,charge,10.0,3.5,2.0,sensitivity
+C124,SYS_5V,B0.35_2,step,10.0,3.5,2.0,sensitivity
+C49,SYS_5V,B0.35_2,step,10.0,3.5,2.0,sensitivity
+C53,SYS_5V,B0.35_2,step,10.0,3.5,2.0,sensitivity
+C101,SYS_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C102,SYS_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C51,SYS_5V,B0.35_2,step,22.0,7.699999999999999,2.0,sensitivity
+C57,SYS_5V,B0.35_2,step,22.0,7.699999999999999,2.0,sensitivity
+C56,SYS_5V,B0.35_2,step,10.0,3.5,2.0,sensitivity
+C124,SYS_5V,B0.35_10,charge,10.0,3.5,10.0,sensitivity
+C49,SYS_5V,B0.35_10,charge,10.0,3.5,10.0,sensitivity
+C53,SYS_5V,B0.35_10,charge,10.0,3.5,10.0,sensitivity
+C101,SYS_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C102,SYS_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C51,SYS_5V,B0.35_10,charge,22.0,7.699999999999999,10.0,sensitivity
+C57,SYS_5V,B0.35_10,charge,22.0,7.699999999999999,10.0,sensitivity
+C56,SYS_5V,B0.35_10,charge,10.0,3.5,10.0,sensitivity
+C124,SYS_5V,B0.35_10,step,10.0,3.5,10.0,sensitivity
+C49,SYS_5V,B0.35_10,step,10.0,3.5,10.0,sensitivity
+C53,SYS_5V,B0.35_10,step,10.0,3.5,10.0,sensitivity
+C101,SYS_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C102,SYS_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C51,SYS_5V,B0.35_10,step,22.0,7.699999999999999,10.0,sensitivity
+C57,SYS_5V,B0.35_10,step,22.0,7.699999999999999,10.0,sensitivity
+C56,SYS_5V,B0.35_10,step,10.0,3.5,10.0,sensitivity
+C124,SYS_5V,B0.35_35,charge,10.0,3.5,35.0,sensitivity
+C49,SYS_5V,B0.35_35,charge,10.0,3.5,35.0,sensitivity
+C53,SYS_5V,B0.35_35,charge,10.0,3.5,35.0,sensitivity
+C101,SYS_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C102,SYS_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C51,SYS_5V,B0.35_35,charge,22.0,7.699999999999999,35.0,sensitivity
+C57,SYS_5V,B0.35_35,charge,22.0,7.699999999999999,35.0,sensitivity
+C56,SYS_5V,B0.35_35,charge,10.0,3.5,35.0,sensitivity
+C124,SYS_5V,B0.35_35,step,10.0,3.5,35.0,sensitivity
+C49,SYS_5V,B0.35_35,step,10.0,3.5,35.0,sensitivity
+C53,SYS_5V,B0.35_35,step,10.0,3.5,35.0,sensitivity
+C101,SYS_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C102,SYS_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C51,SYS_5V,B0.35_35,step,22.0,7.699999999999999,35.0,sensitivity
+C57,SYS_5V,B0.35_35,step,22.0,7.699999999999999,35.0,sensitivity
+C56,SYS_5V,B0.35_35,step,10.0,3.5,35.0,sensitivity
+C124,SYS_5V,B0.6_2,charge,10.0,6.0,2.0,sensitivity
+C49,SYS_5V,B0.6_2,charge,10.0,6.0,2.0,sensitivity
+C53,SYS_5V,B0.6_2,charge,10.0,6.0,2.0,sensitivity
+C101,SYS_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C102,SYS_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C51,SYS_5V,B0.6_2,charge,22.0,13.2,2.0,sensitivity
+C57,SYS_5V,B0.6_2,charge,22.0,13.2,2.0,sensitivity
+C56,SYS_5V,B0.6_2,charge,10.0,6.0,2.0,sensitivity
+C124,SYS_5V,B0.6_2,step,10.0,6.0,2.0,sensitivity
+C49,SYS_5V,B0.6_2,step,10.0,6.0,2.0,sensitivity
+C53,SYS_5V,B0.6_2,step,10.0,6.0,2.0,sensitivity
+C101,SYS_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C102,SYS_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C51,SYS_5V,B0.6_2,step,22.0,13.2,2.0,sensitivity
+C57,SYS_5V,B0.6_2,step,22.0,13.2,2.0,sensitivity
+C56,SYS_5V,B0.6_2,step,10.0,6.0,2.0,sensitivity
+C124,SYS_5V,B0.6_10,charge,10.0,6.0,10.0,sensitivity
+C49,SYS_5V,B0.6_10,charge,10.0,6.0,10.0,sensitivity
+C53,SYS_5V,B0.6_10,charge,10.0,6.0,10.0,sensitivity
+C101,SYS_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C102,SYS_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C51,SYS_5V,B0.6_10,charge,22.0,13.2,10.0,sensitivity
+C57,SYS_5V,B0.6_10,charge,22.0,13.2,10.0,sensitivity
+C56,SYS_5V,B0.6_10,charge,10.0,6.0,10.0,sensitivity
+C124,SYS_5V,B0.6_10,step,10.0,6.0,10.0,sensitivity
+C49,SYS_5V,B0.6_10,step,10.0,6.0,10.0,sensitivity
+C53,SYS_5V,B0.6_10,step,10.0,6.0,10.0,sensitivity
+C101,SYS_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C102,SYS_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C51,SYS_5V,B0.6_10,step,22.0,13.2,10.0,sensitivity
+C57,SYS_5V,B0.6_10,step,22.0,13.2,10.0,sensitivity
+C56,SYS_5V,B0.6_10,step,10.0,6.0,10.0,sensitivity
+C124,SYS_5V,B0.6_35,charge,10.0,6.0,35.0,sensitivity
+C49,SYS_5V,B0.6_35,charge,10.0,6.0,35.0,sensitivity
+C53,SYS_5V,B0.6_35,charge,10.0,6.0,35.0,sensitivity
+C101,SYS_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C102,SYS_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C51,SYS_5V,B0.6_35,charge,22.0,13.2,35.0,sensitivity
+C57,SYS_5V,B0.6_35,charge,22.0,13.2,35.0,sensitivity
+C56,SYS_5V,B0.6_35,charge,10.0,6.0,35.0,sensitivity
+C124,SYS_5V,B0.6_35,step,10.0,6.0,35.0,sensitivity
+C49,SYS_5V,B0.6_35,step,10.0,6.0,35.0,sensitivity
+C53,SYS_5V,B0.6_35,step,10.0,6.0,35.0,sensitivity
+C101,SYS_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C102,SYS_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C51,SYS_5V,B0.6_35,step,22.0,13.2,35.0,sensitivity
+C57,SYS_5V,B0.6_35,step,22.0,13.2,35.0,sensitivity
+C56,SYS_5V,B0.6_35,step,10.0,6.0,35.0,sensitivity
+C124,SYS_5V,B0.85_2,charge,10.0,8.5,2.0,sensitivity
+C49,SYS_5V,B0.85_2,charge,10.0,8.5,2.0,sensitivity
+C53,SYS_5V,B0.85_2,charge,10.0,8.5,2.0,sensitivity
+C101,SYS_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C102,SYS_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C51,SYS_5V,B0.85_2,charge,22.0,18.7,2.0,sensitivity
+C57,SYS_5V,B0.85_2,charge,22.0,18.7,2.0,sensitivity
+C56,SYS_5V,B0.85_2,charge,10.0,8.5,2.0,sensitivity
+C124,SYS_5V,B0.85_2,step,10.0,8.5,2.0,sensitivity
+C49,SYS_5V,B0.85_2,step,10.0,8.5,2.0,sensitivity
+C53,SYS_5V,B0.85_2,step,10.0,8.5,2.0,sensitivity
+C101,SYS_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C102,SYS_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C51,SYS_5V,B0.85_2,step,22.0,18.7,2.0,sensitivity
+C57,SYS_5V,B0.85_2,step,22.0,18.7,2.0,sensitivity
+C56,SYS_5V,B0.85_2,step,10.0,8.5,2.0,sensitivity
+C124,SYS_5V,B0.85_10,charge,10.0,8.5,10.0,sensitivity
+C49,SYS_5V,B0.85_10,charge,10.0,8.5,10.0,sensitivity
+C53,SYS_5V,B0.85_10,charge,10.0,8.5,10.0,sensitivity
+C101,SYS_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C102,SYS_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C51,SYS_5V,B0.85_10,charge,22.0,18.7,10.0,sensitivity
+C57,SYS_5V,B0.85_10,charge,22.0,18.7,10.0,sensitivity
+C56,SYS_5V,B0.85_10,charge,10.0,8.5,10.0,sensitivity
+C124,SYS_5V,B0.85_10,step,10.0,8.5,10.0,sensitivity
+C49,SYS_5V,B0.85_10,step,10.0,8.5,10.0,sensitivity
+C53,SYS_5V,B0.85_10,step,10.0,8.5,10.0,sensitivity
+C101,SYS_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C102,SYS_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C51,SYS_5V,B0.85_10,step,22.0,18.7,10.0,sensitivity
+C57,SYS_5V,B0.85_10,step,22.0,18.7,10.0,sensitivity
+C56,SYS_5V,B0.85_10,step,10.0,8.5,10.0,sensitivity
+C124,SYS_5V,B0.85_35,charge,10.0,8.5,35.0,sensitivity
+C49,SYS_5V,B0.85_35,charge,10.0,8.5,35.0,sensitivity
+C53,SYS_5V,B0.85_35,charge,10.0,8.5,35.0,sensitivity
+C101,SYS_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C102,SYS_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C51,SYS_5V,B0.85_35,charge,22.0,18.7,35.0,sensitivity
+C57,SYS_5V,B0.85_35,charge,22.0,18.7,35.0,sensitivity
+C56,SYS_5V,B0.85_35,charge,10.0,8.5,35.0,sensitivity
+C124,SYS_5V,B0.85_35,step,10.0,8.5,35.0,sensitivity
+C49,SYS_5V,B0.85_35,step,10.0,8.5,35.0,sensitivity
+C53,SYS_5V,B0.85_35,step,10.0,8.5,35.0,sensitivity
+C101,SYS_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C102,SYS_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C51,SYS_5V,B0.85_35,step,22.0,18.7,35.0,sensitivity
+C57,SYS_5V,B0.85_35,step,22.0,18.7,35.0,sensitivity
+C56,SYS_5V,B0.85_35,step,10.0,8.5,35.0,sensitivity
+C124,SYS_5V,B1.0_2,charge,10.0,10.0,2.0,sensitivity
+C49,SYS_5V,B1.0_2,charge,10.0,10.0,2.0,sensitivity
+C53,SYS_5V,B1.0_2,charge,10.0,10.0,2.0,sensitivity
+C101,SYS_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C102,SYS_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C51,SYS_5V,B1.0_2,charge,22.0,22.0,2.0,sensitivity
+C57,SYS_5V,B1.0_2,charge,22.0,22.0,2.0,sensitivity
+C56,SYS_5V,B1.0_2,charge,10.0,10.0,2.0,sensitivity
+C124,SYS_5V,B1.0_2,step,10.0,10.0,2.0,sensitivity
+C49,SYS_5V,B1.0_2,step,10.0,10.0,2.0,sensitivity
+C53,SYS_5V,B1.0_2,step,10.0,10.0,2.0,sensitivity
+C101,SYS_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C102,SYS_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C51,SYS_5V,B1.0_2,step,22.0,22.0,2.0,sensitivity
+C57,SYS_5V,B1.0_2,step,22.0,22.0,2.0,sensitivity
+C56,SYS_5V,B1.0_2,step,10.0,10.0,2.0,sensitivity
+C124,SYS_5V,B1.0_10,charge,10.0,10.0,10.0,sensitivity
+C49,SYS_5V,B1.0_10,charge,10.0,10.0,10.0,sensitivity
+C53,SYS_5V,B1.0_10,charge,10.0,10.0,10.0,sensitivity
+C101,SYS_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C102,SYS_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C51,SYS_5V,B1.0_10,charge,22.0,22.0,10.0,sensitivity
+C57,SYS_5V,B1.0_10,charge,22.0,22.0,10.0,sensitivity
+C56,SYS_5V,B1.0_10,charge,10.0,10.0,10.0,sensitivity
+C124,SYS_5V,B1.0_10,step,10.0,10.0,10.0,sensitivity
+C49,SYS_5V,B1.0_10,step,10.0,10.0,10.0,sensitivity
+C53,SYS_5V,B1.0_10,step,10.0,10.0,10.0,sensitivity
+C101,SYS_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C102,SYS_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C51,SYS_5V,B1.0_10,step,22.0,22.0,10.0,sensitivity
+C57,SYS_5V,B1.0_10,step,22.0,22.0,10.0,sensitivity
+C56,SYS_5V,B1.0_10,step,10.0,10.0,10.0,sensitivity
+C124,SYS_5V,B1.0_35,charge,10.0,10.0,35.0,sensitivity
+C49,SYS_5V,B1.0_35,charge,10.0,10.0,35.0,sensitivity
+C53,SYS_5V,B1.0_35,charge,10.0,10.0,35.0,sensitivity
+C101,SYS_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C102,SYS_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C51,SYS_5V,B1.0_35,charge,22.0,22.0,35.0,sensitivity
+C57,SYS_5V,B1.0_35,charge,22.0,22.0,35.0,sensitivity
+C56,SYS_5V,B1.0_35,charge,10.0,10.0,35.0,sensitivity
+C124,SYS_5V,B1.0_35,step,10.0,10.0,35.0,sensitivity
+C49,SYS_5V,B1.0_35,step,10.0,10.0,35.0,sensitivity
+C53,SYS_5V,B1.0_35,step,10.0,10.0,35.0,sensitivity
+C101,SYS_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C102,SYS_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C51,SYS_5V,B1.0_35,step,22.0,22.0,35.0,sensitivity
+C57,SYS_5V,B1.0_35,step,22.0,22.0,35.0,sensitivity
+C56,SYS_5V,B1.0_35,step,10.0,10.0,35.0,sensitivity
+C16,AUX_1V8,nomA,charge,47.0,47.0,10.0,nominal control
+C17,AUX_1V8,nomA,charge,4.7,4.7,10.0,nominal control
+C18,AUX_1V8,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C19,AUX_1V8,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C52,AUX_1V8,nomA,charge,22.0,22.0,10.0,nominal control
+C16,AUX_1V8,nomA,step,47.0,47.0,10.0,nominal control
+C17,AUX_1V8,nomA,step,4.7,4.7,10.0,nominal control
+C18,AUX_1V8,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C19,AUX_1V8,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C52,AUX_1V8,nomA,step,22.0,22.0,10.0,nominal control
+C16,AUX_1V8,nomB,charge,47.0,47.0,10.0,nominal control
+C17,AUX_1V8,nomB,charge,4.7,4.7,10.0,nominal control
+C18,AUX_1V8,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C19,AUX_1V8,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C52,AUX_1V8,nomB,charge,22.0,22.0,10.0,nominal control
+C16,AUX_1V8,nomB,step,47.0,47.0,10.0,nominal control
+C17,AUX_1V8,nomB,step,4.7,4.7,10.0,nominal control
+C18,AUX_1V8,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C19,AUX_1V8,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C52,AUX_1V8,nomB,step,22.0,22.0,10.0,nominal control
+C16,AUX_1V8,Aref,charge,47.0,34.09248975296992,2.5170886505486987,Murata_LT_25C_100k
+C17,AUX_1V8,Aref,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C19,AUX_1V8,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C52,AUX_1V8,Aref,charge,22.0,13.2,10.0,common proxy
+C16,AUX_1V8,Aref,step,47.0,29.704169660308466,2.5170886505486987,Murata_LT_25C_100k
+C17,AUX_1V8,Aref,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C19,AUX_1V8,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C52,AUX_1V8,Aref,step,22.0,13.2,10.0,common proxy
+C16,AUX_1V8,Bfit,charge,47.0,34.09248975296992,2.5170886505486987,paired-identical proxy
+C17,AUX_1V8,Bfit,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C19,AUX_1V8,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C52,AUX_1V8,Bfit,charge,22.0,13.2,10.0,paired-identical proxy
+C16,AUX_1V8,Bfit,step,47.0,29.704169660308466,2.5170886505486987,paired-identical proxy
+C17,AUX_1V8,Bfit,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C19,AUX_1V8,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C52,AUX_1V8,Bfit,step,22.0,13.2,10.0,paired-identical proxy
+C16,AUX_1V8,B0.35_2,charge,47.0,16.45,2.0,sensitivity
+C17,AUX_1V8,B0.35_2,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C19,AUX_1V8,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C52,AUX_1V8,B0.35_2,charge,22.0,7.699999999999999,2.0,sensitivity
+C16,AUX_1V8,B0.35_2,step,47.0,16.45,2.0,sensitivity
+C17,AUX_1V8,B0.35_2,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C19,AUX_1V8,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C52,AUX_1V8,B0.35_2,step,22.0,7.699999999999999,2.0,sensitivity
+C16,AUX_1V8,B0.35_10,charge,47.0,16.45,10.0,sensitivity
+C17,AUX_1V8,B0.35_10,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C19,AUX_1V8,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C52,AUX_1V8,B0.35_10,charge,22.0,7.699999999999999,10.0,sensitivity
+C16,AUX_1V8,B0.35_10,step,47.0,16.45,10.0,sensitivity
+C17,AUX_1V8,B0.35_10,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C19,AUX_1V8,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C52,AUX_1V8,B0.35_10,step,22.0,7.699999999999999,10.0,sensitivity
+C16,AUX_1V8,B0.35_35,charge,47.0,16.45,35.0,sensitivity
+C17,AUX_1V8,B0.35_35,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C19,AUX_1V8,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C52,AUX_1V8,B0.35_35,charge,22.0,7.699999999999999,35.0,sensitivity
+C16,AUX_1V8,B0.35_35,step,47.0,16.45,35.0,sensitivity
+C17,AUX_1V8,B0.35_35,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C19,AUX_1V8,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C52,AUX_1V8,B0.35_35,step,22.0,7.699999999999999,35.0,sensitivity
+C16,AUX_1V8,B0.6_2,charge,47.0,28.2,2.0,sensitivity
+C17,AUX_1V8,B0.6_2,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C19,AUX_1V8,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C52,AUX_1V8,B0.6_2,charge,22.0,13.2,2.0,sensitivity
+C16,AUX_1V8,B0.6_2,step,47.0,28.2,2.0,sensitivity
+C17,AUX_1V8,B0.6_2,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C19,AUX_1V8,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C52,AUX_1V8,B0.6_2,step,22.0,13.2,2.0,sensitivity
+C16,AUX_1V8,B0.6_10,charge,47.0,28.2,10.0,sensitivity
+C17,AUX_1V8,B0.6_10,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C19,AUX_1V8,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C52,AUX_1V8,B0.6_10,charge,22.0,13.2,10.0,sensitivity
+C16,AUX_1V8,B0.6_10,step,47.0,28.2,10.0,sensitivity
+C17,AUX_1V8,B0.6_10,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C19,AUX_1V8,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C52,AUX_1V8,B0.6_10,step,22.0,13.2,10.0,sensitivity
+C16,AUX_1V8,B0.6_35,charge,47.0,28.2,35.0,sensitivity
+C17,AUX_1V8,B0.6_35,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C19,AUX_1V8,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C52,AUX_1V8,B0.6_35,charge,22.0,13.2,35.0,sensitivity
+C16,AUX_1V8,B0.6_35,step,47.0,28.2,35.0,sensitivity
+C17,AUX_1V8,B0.6_35,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C19,AUX_1V8,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C52,AUX_1V8,B0.6_35,step,22.0,13.2,35.0,sensitivity
+C16,AUX_1V8,B0.85_2,charge,47.0,39.949999999999996,2.0,sensitivity
+C17,AUX_1V8,B0.85_2,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C19,AUX_1V8,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C52,AUX_1V8,B0.85_2,charge,22.0,18.7,2.0,sensitivity
+C16,AUX_1V8,B0.85_2,step,47.0,39.949999999999996,2.0,sensitivity
+C17,AUX_1V8,B0.85_2,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C19,AUX_1V8,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C52,AUX_1V8,B0.85_2,step,22.0,18.7,2.0,sensitivity
+C16,AUX_1V8,B0.85_10,charge,47.0,39.949999999999996,10.0,sensitivity
+C17,AUX_1V8,B0.85_10,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C19,AUX_1V8,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C52,AUX_1V8,B0.85_10,charge,22.0,18.7,10.0,sensitivity
+C16,AUX_1V8,B0.85_10,step,47.0,39.949999999999996,10.0,sensitivity
+C17,AUX_1V8,B0.85_10,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C19,AUX_1V8,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C52,AUX_1V8,B0.85_10,step,22.0,18.7,10.0,sensitivity
+C16,AUX_1V8,B0.85_35,charge,47.0,39.949999999999996,35.0,sensitivity
+C17,AUX_1V8,B0.85_35,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C19,AUX_1V8,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C52,AUX_1V8,B0.85_35,charge,22.0,18.7,35.0,sensitivity
+C16,AUX_1V8,B0.85_35,step,47.0,39.949999999999996,35.0,sensitivity
+C17,AUX_1V8,B0.85_35,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C19,AUX_1V8,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C52,AUX_1V8,B0.85_35,step,22.0,18.7,35.0,sensitivity
+C16,AUX_1V8,B1.0_2,charge,47.0,47.0,2.0,sensitivity
+C17,AUX_1V8,B1.0_2,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C19,AUX_1V8,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C52,AUX_1V8,B1.0_2,charge,22.0,22.0,2.0,sensitivity
+C16,AUX_1V8,B1.0_2,step,47.0,47.0,2.0,sensitivity
+C17,AUX_1V8,B1.0_2,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C19,AUX_1V8,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C52,AUX_1V8,B1.0_2,step,22.0,22.0,2.0,sensitivity
+C16,AUX_1V8,B1.0_10,charge,47.0,47.0,10.0,sensitivity
+C17,AUX_1V8,B1.0_10,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C19,AUX_1V8,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C52,AUX_1V8,B1.0_10,charge,22.0,22.0,10.0,sensitivity
+C16,AUX_1V8,B1.0_10,step,47.0,47.0,10.0,sensitivity
+C17,AUX_1V8,B1.0_10,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C19,AUX_1V8,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C52,AUX_1V8,B1.0_10,step,22.0,22.0,10.0,sensitivity
+C16,AUX_1V8,B1.0_35,charge,47.0,47.0,35.0,sensitivity
+C17,AUX_1V8,B1.0_35,charge,4.7,3.1791628795882665,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C19,AUX_1V8,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C52,AUX_1V8,B1.0_35,charge,22.0,22.0,35.0,sensitivity
+C16,AUX_1V8,B1.0_35,step,47.0,47.0,35.0,sensitivity
+C17,AUX_1V8,B1.0_35,step,4.7,2.8828138980463804,10.163712257173733,Murata_LT_25C_100k
+C18,AUX_1V8,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C19,AUX_1V8,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C52,AUX_1V8,B1.0_35,step,22.0,22.0,35.0,sensitivity
+C10,CORE_1V0,nomA,charge,100.0,100.0,10.0,nominal control
+C11,CORE_1V0,nomA,charge,4.7,4.7,10.0,nominal control
+C12,CORE_1V0,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C13,CORE_1V0,nomA,charge,47.0,47.0,10.0,nominal control
+C14,CORE_1V0,nomA,charge,4.7,4.7,10.0,nominal control
+C15,CORE_1V0,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C50,CORE_1V0,nomA,charge,22.0,22.0,10.0,nominal control
+C27,CORE_1V0,nomA,charge,4.7,4.7,10.0,nominal control
+C28,CORE_1V0,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C10,CORE_1V0,nomA,step,100.0,100.0,10.0,nominal control
+C11,CORE_1V0,nomA,step,4.7,4.7,10.0,nominal control
+C12,CORE_1V0,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C13,CORE_1V0,nomA,step,47.0,47.0,10.0,nominal control
+C14,CORE_1V0,nomA,step,4.7,4.7,10.0,nominal control
+C15,CORE_1V0,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C50,CORE_1V0,nomA,step,22.0,22.0,10.0,nominal control
+C27,CORE_1V0,nomA,step,4.7,4.7,10.0,nominal control
+C28,CORE_1V0,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C10,CORE_1V0,nomB,charge,100.0,100.0,10.0,nominal control
+C11,CORE_1V0,nomB,charge,4.7,4.7,10.0,nominal control
+C12,CORE_1V0,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C13,CORE_1V0,nomB,charge,47.0,47.0,10.0,nominal control
+C14,CORE_1V0,nomB,charge,4.7,4.7,10.0,nominal control
+C15,CORE_1V0,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C50,CORE_1V0,nomB,charge,22.0,22.0,10.0,nominal control
+C27,CORE_1V0,nomB,charge,4.7,4.7,10.0,nominal control
+C28,CORE_1V0,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C10,CORE_1V0,nomB,step,100.0,100.0,10.0,nominal control
+C11,CORE_1V0,nomB,step,4.7,4.7,10.0,nominal control
+C12,CORE_1V0,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C13,CORE_1V0,nomB,step,47.0,47.0,10.0,nominal control
+C14,CORE_1V0,nomB,step,4.7,4.7,10.0,nominal control
+C15,CORE_1V0,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C50,CORE_1V0,nomB,step,22.0,22.0,10.0,nominal control
+C27,CORE_1V0,nomB,step,4.7,4.7,10.0,nominal control
+C28,CORE_1V0,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C10,CORE_1V0,Aref,charge,100.0,60.0,10.0,common proxy
+C11,CORE_1V0,Aref,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C13,CORE_1V0,Aref,charge,47.0,35.76891528017975,2.5059948440485478,Murata_LT_25C_100k
+C14,CORE_1V0,Aref,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C50,CORE_1V0,Aref,charge,22.0,13.2,10.0,common proxy
+C27,CORE_1V0,Aref,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C10,CORE_1V0,Aref,step,100.0,60.0,10.0,common proxy
+C11,CORE_1V0,Aref,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C13,CORE_1V0,Aref,step,47.0,34.14859002230736,2.5059948440485478,Murata_LT_25C_100k
+C14,CORE_1V0,Aref,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C50,CORE_1V0,Aref,step,22.0,13.2,10.0,common proxy
+C27,CORE_1V0,Aref,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C10,CORE_1V0,Bfit,charge,100.0,60.0,10.0,paired-identical proxy
+C11,CORE_1V0,Bfit,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C13,CORE_1V0,Bfit,charge,47.0,35.76891528017975,2.5059948440485478,paired-identical proxy
+C14,CORE_1V0,Bfit,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C50,CORE_1V0,Bfit,charge,22.0,13.2,10.0,paired-identical proxy
+C27,CORE_1V0,Bfit,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C10,CORE_1V0,Bfit,step,100.0,60.0,10.0,paired-identical proxy
+C11,CORE_1V0,Bfit,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C13,CORE_1V0,Bfit,step,47.0,34.14859002230736,2.5059948440485478,paired-identical proxy
+C14,CORE_1V0,Bfit,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C50,CORE_1V0,Bfit,step,22.0,13.2,10.0,paired-identical proxy
+C27,CORE_1V0,Bfit,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C10,CORE_1V0,B0.35_2,charge,100.0,35.0,2.0,sensitivity
+C11,CORE_1V0,B0.35_2,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C13,CORE_1V0,B0.35_2,charge,47.0,16.45,2.0,sensitivity
+C14,CORE_1V0,B0.35_2,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C50,CORE_1V0,B0.35_2,charge,22.0,7.699999999999999,2.0,sensitivity
+C27,CORE_1V0,B0.35_2,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C10,CORE_1V0,B0.35_2,step,100.0,35.0,2.0,sensitivity
+C11,CORE_1V0,B0.35_2,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C13,CORE_1V0,B0.35_2,step,47.0,16.45,2.0,sensitivity
+C14,CORE_1V0,B0.35_2,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C50,CORE_1V0,B0.35_2,step,22.0,7.699999999999999,2.0,sensitivity
+C27,CORE_1V0,B0.35_2,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C10,CORE_1V0,B0.35_10,charge,100.0,35.0,10.0,sensitivity
+C11,CORE_1V0,B0.35_10,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C13,CORE_1V0,B0.35_10,charge,47.0,16.45,10.0,sensitivity
+C14,CORE_1V0,B0.35_10,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C50,CORE_1V0,B0.35_10,charge,22.0,7.699999999999999,10.0,sensitivity
+C27,CORE_1V0,B0.35_10,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C10,CORE_1V0,B0.35_10,step,100.0,35.0,10.0,sensitivity
+C11,CORE_1V0,B0.35_10,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C13,CORE_1V0,B0.35_10,step,47.0,16.45,10.0,sensitivity
+C14,CORE_1V0,B0.35_10,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C50,CORE_1V0,B0.35_10,step,22.0,7.699999999999999,10.0,sensitivity
+C27,CORE_1V0,B0.35_10,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C10,CORE_1V0,B0.35_35,charge,100.0,35.0,35.0,sensitivity
+C11,CORE_1V0,B0.35_35,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C13,CORE_1V0,B0.35_35,charge,47.0,16.45,35.0,sensitivity
+C14,CORE_1V0,B0.35_35,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C50,CORE_1V0,B0.35_35,charge,22.0,7.699999999999999,35.0,sensitivity
+C27,CORE_1V0,B0.35_35,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C10,CORE_1V0,B0.35_35,step,100.0,35.0,35.0,sensitivity
+C11,CORE_1V0,B0.35_35,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C13,CORE_1V0,B0.35_35,step,47.0,16.45,35.0,sensitivity
+C14,CORE_1V0,B0.35_35,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C50,CORE_1V0,B0.35_35,step,22.0,7.699999999999999,35.0,sensitivity
+C27,CORE_1V0,B0.35_35,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C10,CORE_1V0,B0.6_2,charge,100.0,60.0,2.0,sensitivity
+C11,CORE_1V0,B0.6_2,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C13,CORE_1V0,B0.6_2,charge,47.0,28.2,2.0,sensitivity
+C14,CORE_1V0,B0.6_2,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C50,CORE_1V0,B0.6_2,charge,22.0,13.2,2.0,sensitivity
+C27,CORE_1V0,B0.6_2,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C10,CORE_1V0,B0.6_2,step,100.0,60.0,2.0,sensitivity
+C11,CORE_1V0,B0.6_2,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C13,CORE_1V0,B0.6_2,step,47.0,28.2,2.0,sensitivity
+C14,CORE_1V0,B0.6_2,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C50,CORE_1V0,B0.6_2,step,22.0,13.2,2.0,sensitivity
+C27,CORE_1V0,B0.6_2,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C10,CORE_1V0,B0.6_10,charge,100.0,60.0,10.0,sensitivity
+C11,CORE_1V0,B0.6_10,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C13,CORE_1V0,B0.6_10,charge,47.0,28.2,10.0,sensitivity
+C14,CORE_1V0,B0.6_10,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C50,CORE_1V0,B0.6_10,charge,22.0,13.2,10.0,sensitivity
+C27,CORE_1V0,B0.6_10,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C10,CORE_1V0,B0.6_10,step,100.0,60.0,10.0,sensitivity
+C11,CORE_1V0,B0.6_10,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C13,CORE_1V0,B0.6_10,step,47.0,28.2,10.0,sensitivity
+C14,CORE_1V0,B0.6_10,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C50,CORE_1V0,B0.6_10,step,22.0,13.2,10.0,sensitivity
+C27,CORE_1V0,B0.6_10,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C10,CORE_1V0,B0.6_35,charge,100.0,60.0,35.0,sensitivity
+C11,CORE_1V0,B0.6_35,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C13,CORE_1V0,B0.6_35,charge,47.0,28.2,35.0,sensitivity
+C14,CORE_1V0,B0.6_35,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C50,CORE_1V0,B0.6_35,charge,22.0,13.2,35.0,sensitivity
+C27,CORE_1V0,B0.6_35,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C10,CORE_1V0,B0.6_35,step,100.0,60.0,35.0,sensitivity
+C11,CORE_1V0,B0.6_35,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C13,CORE_1V0,B0.6_35,step,47.0,28.2,35.0,sensitivity
+C14,CORE_1V0,B0.6_35,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C50,CORE_1V0,B0.6_35,step,22.0,13.2,35.0,sensitivity
+C27,CORE_1V0,B0.6_35,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C10,CORE_1V0,B0.85_2,charge,100.0,85.0,2.0,sensitivity
+C11,CORE_1V0,B0.85_2,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C13,CORE_1V0,B0.85_2,charge,47.0,39.949999999999996,2.0,sensitivity
+C14,CORE_1V0,B0.85_2,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C50,CORE_1V0,B0.85_2,charge,22.0,18.7,2.0,sensitivity
+C27,CORE_1V0,B0.85_2,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C10,CORE_1V0,B0.85_2,step,100.0,85.0,2.0,sensitivity
+C11,CORE_1V0,B0.85_2,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C13,CORE_1V0,B0.85_2,step,47.0,39.949999999999996,2.0,sensitivity
+C14,CORE_1V0,B0.85_2,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C50,CORE_1V0,B0.85_2,step,22.0,18.7,2.0,sensitivity
+C27,CORE_1V0,B0.85_2,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C10,CORE_1V0,B0.85_10,charge,100.0,85.0,10.0,sensitivity
+C11,CORE_1V0,B0.85_10,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C13,CORE_1V0,B0.85_10,charge,47.0,39.949999999999996,10.0,sensitivity
+C14,CORE_1V0,B0.85_10,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C50,CORE_1V0,B0.85_10,charge,22.0,18.7,10.0,sensitivity
+C27,CORE_1V0,B0.85_10,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C10,CORE_1V0,B0.85_10,step,100.0,85.0,10.0,sensitivity
+C11,CORE_1V0,B0.85_10,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C13,CORE_1V0,B0.85_10,step,47.0,39.949999999999996,10.0,sensitivity
+C14,CORE_1V0,B0.85_10,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C50,CORE_1V0,B0.85_10,step,22.0,18.7,10.0,sensitivity
+C27,CORE_1V0,B0.85_10,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C10,CORE_1V0,B0.85_35,charge,100.0,85.0,35.0,sensitivity
+C11,CORE_1V0,B0.85_35,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C13,CORE_1V0,B0.85_35,charge,47.0,39.949999999999996,35.0,sensitivity
+C14,CORE_1V0,B0.85_35,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C50,CORE_1V0,B0.85_35,charge,22.0,18.7,35.0,sensitivity
+C27,CORE_1V0,B0.85_35,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C10,CORE_1V0,B0.85_35,step,100.0,85.0,35.0,sensitivity
+C11,CORE_1V0,B0.85_35,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C13,CORE_1V0,B0.85_35,step,47.0,39.949999999999996,35.0,sensitivity
+C14,CORE_1V0,B0.85_35,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C50,CORE_1V0,B0.85_35,step,22.0,18.7,35.0,sensitivity
+C27,CORE_1V0,B0.85_35,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C10,CORE_1V0,B1.0_2,charge,100.0,100.0,2.0,sensitivity
+C11,CORE_1V0,B1.0_2,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C13,CORE_1V0,B1.0_2,charge,47.0,47.0,2.0,sensitivity
+C14,CORE_1V0,B1.0_2,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C50,CORE_1V0,B1.0_2,charge,22.0,22.0,2.0,sensitivity
+C27,CORE_1V0,B1.0_2,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C10,CORE_1V0,B1.0_2,step,100.0,100.0,2.0,sensitivity
+C11,CORE_1V0,B1.0_2,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C13,CORE_1V0,B1.0_2,step,47.0,47.0,2.0,sensitivity
+C14,CORE_1V0,B1.0_2,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C50,CORE_1V0,B1.0_2,step,22.0,22.0,2.0,sensitivity
+C27,CORE_1V0,B1.0_2,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C10,CORE_1V0,B1.0_10,charge,100.0,100.0,10.0,sensitivity
+C11,CORE_1V0,B1.0_10,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C13,CORE_1V0,B1.0_10,charge,47.0,47.0,10.0,sensitivity
+C14,CORE_1V0,B1.0_10,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C50,CORE_1V0,B1.0_10,charge,22.0,22.0,10.0,sensitivity
+C27,CORE_1V0,B1.0_10,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C10,CORE_1V0,B1.0_10,step,100.0,100.0,10.0,sensitivity
+C11,CORE_1V0,B1.0_10,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C13,CORE_1V0,B1.0_10,step,47.0,47.0,10.0,sensitivity
+C14,CORE_1V0,B1.0_10,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C50,CORE_1V0,B1.0_10,step,22.0,22.0,10.0,sensitivity
+C27,CORE_1V0,B1.0_10,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C10,CORE_1V0,B1.0_35,charge,100.0,100.0,35.0,sensitivity
+C11,CORE_1V0,B1.0_35,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C13,CORE_1V0,B1.0_35,charge,47.0,47.0,35.0,sensitivity
+C14,CORE_1V0,B1.0_35,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C50,CORE_1V0,B1.0_35,charge,22.0,22.0,35.0,sensitivity
+C27,CORE_1V0,B1.0_35,charge,4.7,3.2917567797299094,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C10,CORE_1V0,B1.0_35,step,100.0,100.0,35.0,sensitivity
+C11,CORE_1V0,B1.0_35,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C12,CORE_1V0,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C13,CORE_1V0,B1.0_35,step,47.0,47.0,35.0,sensitivity
+C14,CORE_1V0,B1.0_35,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C15,CORE_1V0,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C50,CORE_1V0,B1.0_35,step,22.0,22.0,35.0,sensitivity
+C27,CORE_1V0,B1.0_35,step,4.7,3.183058693649959,9.438319963284998,Murata_LT_25C_100k
+C28,CORE_1V0,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C2,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C3,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C5,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C8,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C20,IO_3V3,nomA,charge,47.0,47.0,10.0,nominal control
+C21,IO_3V3,nomA,charge,4.7,4.7,10.0,nominal control
+C22,IO_3V3,nomA,charge,4.7,4.7,10.0,nominal control
+C23,IO_3V3,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C24,IO_3V3,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C25,IO_3V3,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C26,IO_3V3,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C54,IO_3V3,nomA,charge,22.0,22.0,10.0,nominal control
+C61,IO_3V3,nomA,charge,4.7,4.7,10.0,nominal control
+C62,IO_3V3,nomA,charge,4.7,4.7,10.0,nominal control
+C63,IO_3V3,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C64,IO_3V3,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C65,IO_3V3,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C66,IO_3V3,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C67,IO_3V3,nomA,charge,4.7,4.7,10.0,nominal control
+C68,IO_3V3,nomA,charge,4.7,4.7,10.0,nominal control
+C69,IO_3V3,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C70,IO_3V3,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C71,IO_3V3,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C72,IO_3V3,nomA,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C126,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C98,IO_3V3,nomA,charge,1.0,1.0,10.0,nominal control
+C113,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C111,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C105,IO_3V3,nomA,charge,10.0,10.0,10.0,nominal control
+C121,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C114,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C115,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C116,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C117,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C120,IO_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C2,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C3,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C5,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C8,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C20,IO_3V3,nomA,step,47.0,47.0,10.0,nominal control
+C21,IO_3V3,nomA,step,4.7,4.7,10.0,nominal control
+C22,IO_3V3,nomA,step,4.7,4.7,10.0,nominal control
+C23,IO_3V3,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C24,IO_3V3,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C25,IO_3V3,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C26,IO_3V3,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C54,IO_3V3,nomA,step,22.0,22.0,10.0,nominal control
+C61,IO_3V3,nomA,step,4.7,4.7,10.0,nominal control
+C62,IO_3V3,nomA,step,4.7,4.7,10.0,nominal control
+C63,IO_3V3,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C64,IO_3V3,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C65,IO_3V3,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C66,IO_3V3,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C67,IO_3V3,nomA,step,4.7,4.7,10.0,nominal control
+C68,IO_3V3,nomA,step,4.7,4.7,10.0,nominal control
+C69,IO_3V3,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C70,IO_3V3,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C71,IO_3V3,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C72,IO_3V3,nomA,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C126,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C98,IO_3V3,nomA,step,1.0,1.0,10.0,nominal control
+C113,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C111,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C105,IO_3V3,nomA,step,10.0,10.0,10.0,nominal control
+C121,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C114,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C115,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C116,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C117,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C120,IO_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C2,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C3,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C5,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C8,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C20,IO_3V3,nomB,charge,47.0,47.0,10.0,nominal control
+C21,IO_3V3,nomB,charge,4.7,4.7,10.0,nominal control
+C22,IO_3V3,nomB,charge,4.7,4.7,10.0,nominal control
+C23,IO_3V3,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C24,IO_3V3,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C25,IO_3V3,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C26,IO_3V3,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C54,IO_3V3,nomB,charge,22.0,22.0,10.0,nominal control
+C61,IO_3V3,nomB,charge,4.7,4.7,10.0,nominal control
+C62,IO_3V3,nomB,charge,4.7,4.7,10.0,nominal control
+C63,IO_3V3,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C64,IO_3V3,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C65,IO_3V3,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C66,IO_3V3,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C67,IO_3V3,nomB,charge,4.7,4.7,10.0,nominal control
+C68,IO_3V3,nomB,charge,4.7,4.7,10.0,nominal control
+C69,IO_3V3,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C70,IO_3V3,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C71,IO_3V3,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C72,IO_3V3,nomB,charge,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C126,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C98,IO_3V3,nomB,charge,1.0,1.0,10.0,nominal control
+C113,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C111,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C105,IO_3V3,nomB,charge,10.0,10.0,10.0,nominal control
+C121,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C114,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C115,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C116,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C117,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C120,IO_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C2,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C3,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C5,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C8,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C20,IO_3V3,nomB,step,47.0,47.0,10.0,nominal control
+C21,IO_3V3,nomB,step,4.7,4.7,10.0,nominal control
+C22,IO_3V3,nomB,step,4.7,4.7,10.0,nominal control
+C23,IO_3V3,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C24,IO_3V3,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C25,IO_3V3,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C26,IO_3V3,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C54,IO_3V3,nomB,step,22.0,22.0,10.0,nominal control
+C61,IO_3V3,nomB,step,4.7,4.7,10.0,nominal control
+C62,IO_3V3,nomB,step,4.7,4.7,10.0,nominal control
+C63,IO_3V3,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C64,IO_3V3,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C65,IO_3V3,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C66,IO_3V3,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C67,IO_3V3,nomB,step,4.7,4.7,10.0,nominal control
+C68,IO_3V3,nomB,step,4.7,4.7,10.0,nominal control
+C69,IO_3V3,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C70,IO_3V3,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C71,IO_3V3,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C72,IO_3V3,nomB,step,0.47000000000000003,0.47000000000000003,10.0,nominal control
+C126,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C98,IO_3V3,nomB,step,1.0,1.0,10.0,nominal control
+C113,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C111,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C105,IO_3V3,nomB,step,10.0,10.0,10.0,nominal control
+C121,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C114,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C115,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C116,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C117,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C120,IO_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C2,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C3,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C5,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C8,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C20,IO_3V3,Aref,charge,47.0,30.11625333779099,2.5281113313799937,Murata_LT_25C_100k
+C21,IO_3V3,Aref,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,Aref,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C24,IO_3V3,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C25,IO_3V3,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C26,IO_3V3,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C54,IO_3V3,Aref,charge,22.0,13.2,10.0,common proxy
+C61,IO_3V3,Aref,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,Aref,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C64,IO_3V3,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C65,IO_3V3,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C66,IO_3V3,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C67,IO_3V3,Aref,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,Aref,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C70,IO_3V3,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C71,IO_3V3,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C72,IO_3V3,Aref,charge,0.47000000000000003,0.3995,10.0,common proxy
+C126,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C98,IO_3V3,Aref,charge,1.0,0.85,10.0,common proxy
+C113,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C111,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C105,IO_3V3,Aref,charge,10.0,6.0,10.0,common proxy
+C121,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C114,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C115,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C116,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C117,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C120,IO_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C2,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C3,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C5,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C8,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C20,IO_3V3,Aref,step,47.0,21.258828146223184,2.5281113313799937,Murata_LT_25C_100k
+C21,IO_3V3,Aref,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,Aref,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C24,IO_3V3,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C25,IO_3V3,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C26,IO_3V3,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C54,IO_3V3,Aref,step,22.0,13.2,10.0,common proxy
+C61,IO_3V3,Aref,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,Aref,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C64,IO_3V3,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C65,IO_3V3,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C66,IO_3V3,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C67,IO_3V3,Aref,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,Aref,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C70,IO_3V3,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C71,IO_3V3,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C72,IO_3V3,Aref,step,0.47000000000000003,0.3995,10.0,common proxy
+C126,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C98,IO_3V3,Aref,step,1.0,0.85,10.0,common proxy
+C113,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C111,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C105,IO_3V3,Aref,step,10.0,6.0,10.0,common proxy
+C121,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C114,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C115,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C116,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C117,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C120,IO_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C2,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C3,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C5,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C8,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C20,IO_3V3,Bfit,charge,47.0,30.11625333779099,2.5281113313799937,paired-identical proxy
+C21,IO_3V3,Bfit,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,Bfit,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C24,IO_3V3,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C25,IO_3V3,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C26,IO_3V3,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C54,IO_3V3,Bfit,charge,22.0,13.2,10.0,paired-identical proxy
+C61,IO_3V3,Bfit,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,Bfit,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C64,IO_3V3,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C65,IO_3V3,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C66,IO_3V3,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C67,IO_3V3,Bfit,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,Bfit,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C70,IO_3V3,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C71,IO_3V3,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C72,IO_3V3,Bfit,charge,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C126,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C98,IO_3V3,Bfit,charge,1.0,0.85,10.0,paired-identical proxy
+C113,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C111,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C105,IO_3V3,Bfit,charge,10.0,6.0,10.0,paired-identical proxy
+C121,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C114,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C115,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C116,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C117,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C120,IO_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C2,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C3,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C5,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C8,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C20,IO_3V3,Bfit,step,47.0,21.258828146223184,2.5281113313799937,paired-identical proxy
+C21,IO_3V3,Bfit,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,Bfit,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C24,IO_3V3,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C25,IO_3V3,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C26,IO_3V3,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C54,IO_3V3,Bfit,step,22.0,13.2,10.0,paired-identical proxy
+C61,IO_3V3,Bfit,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,Bfit,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C64,IO_3V3,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C65,IO_3V3,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C66,IO_3V3,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C67,IO_3V3,Bfit,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,Bfit,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C70,IO_3V3,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C71,IO_3V3,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C72,IO_3V3,Bfit,step,0.47000000000000003,0.3995,10.0,paired-identical proxy
+C126,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C98,IO_3V3,Bfit,step,1.0,0.85,10.0,paired-identical proxy
+C113,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C111,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C105,IO_3V3,Bfit,step,10.0,6.0,10.0,paired-identical proxy
+C121,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C114,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C115,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C116,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C117,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C120,IO_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C2,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C3,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C5,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C8,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C20,IO_3V3,B0.35_2,charge,47.0,16.45,2.0,sensitivity
+C21,IO_3V3,B0.35_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.35_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C24,IO_3V3,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C25,IO_3V3,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C26,IO_3V3,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C54,IO_3V3,B0.35_2,charge,22.0,7.699999999999999,2.0,sensitivity
+C61,IO_3V3,B0.35_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.35_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C64,IO_3V3,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C65,IO_3V3,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C66,IO_3V3,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C67,IO_3V3,B0.35_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.35_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C70,IO_3V3,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C71,IO_3V3,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C72,IO_3V3,B0.35_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C126,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C98,IO_3V3,B0.35_2,charge,1.0,0.85,2.0,sensitivity
+C113,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C111,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C105,IO_3V3,B0.35_2,charge,10.0,3.5,2.0,sensitivity
+C121,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C114,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C115,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C116,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C117,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C120,IO_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C2,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C3,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C5,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C8,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C20,IO_3V3,B0.35_2,step,47.0,16.45,2.0,sensitivity
+C21,IO_3V3,B0.35_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.35_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C24,IO_3V3,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C25,IO_3V3,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C26,IO_3V3,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C54,IO_3V3,B0.35_2,step,22.0,7.699999999999999,2.0,sensitivity
+C61,IO_3V3,B0.35_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.35_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C64,IO_3V3,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C65,IO_3V3,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C66,IO_3V3,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C67,IO_3V3,B0.35_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.35_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C70,IO_3V3,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C71,IO_3V3,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C72,IO_3V3,B0.35_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C126,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C98,IO_3V3,B0.35_2,step,1.0,0.85,2.0,sensitivity
+C113,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C111,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C105,IO_3V3,B0.35_2,step,10.0,3.5,2.0,sensitivity
+C121,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C114,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C115,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C116,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C117,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C120,IO_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C2,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C3,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C5,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C8,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C20,IO_3V3,B0.35_10,charge,47.0,16.45,10.0,sensitivity
+C21,IO_3V3,B0.35_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.35_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C24,IO_3V3,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C25,IO_3V3,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C26,IO_3V3,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C54,IO_3V3,B0.35_10,charge,22.0,7.699999999999999,10.0,sensitivity
+C61,IO_3V3,B0.35_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.35_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C64,IO_3V3,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C65,IO_3V3,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C66,IO_3V3,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C67,IO_3V3,B0.35_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.35_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C70,IO_3V3,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C71,IO_3V3,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C72,IO_3V3,B0.35_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C126,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C98,IO_3V3,B0.35_10,charge,1.0,0.85,10.0,sensitivity
+C113,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C111,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C105,IO_3V3,B0.35_10,charge,10.0,3.5,10.0,sensitivity
+C121,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C114,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C115,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C116,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C117,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C120,IO_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C2,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C3,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C5,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C8,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C20,IO_3V3,B0.35_10,step,47.0,16.45,10.0,sensitivity
+C21,IO_3V3,B0.35_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.35_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C24,IO_3V3,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C25,IO_3V3,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C26,IO_3V3,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C54,IO_3V3,B0.35_10,step,22.0,7.699999999999999,10.0,sensitivity
+C61,IO_3V3,B0.35_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.35_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C64,IO_3V3,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C65,IO_3V3,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C66,IO_3V3,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C67,IO_3V3,B0.35_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.35_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C70,IO_3V3,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C71,IO_3V3,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C72,IO_3V3,B0.35_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C126,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C98,IO_3V3,B0.35_10,step,1.0,0.85,10.0,sensitivity
+C113,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C111,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C105,IO_3V3,B0.35_10,step,10.0,3.5,10.0,sensitivity
+C121,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C114,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C115,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C116,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C117,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C120,IO_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C2,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C3,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C5,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C8,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C20,IO_3V3,B0.35_35,charge,47.0,16.45,35.0,sensitivity
+C21,IO_3V3,B0.35_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.35_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C24,IO_3V3,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C25,IO_3V3,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C26,IO_3V3,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C54,IO_3V3,B0.35_35,charge,22.0,7.699999999999999,35.0,sensitivity
+C61,IO_3V3,B0.35_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.35_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C64,IO_3V3,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C65,IO_3V3,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C66,IO_3V3,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C67,IO_3V3,B0.35_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.35_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C70,IO_3V3,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C71,IO_3V3,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C72,IO_3V3,B0.35_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C126,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C98,IO_3V3,B0.35_35,charge,1.0,0.85,35.0,sensitivity
+C113,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C111,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C105,IO_3V3,B0.35_35,charge,10.0,3.5,35.0,sensitivity
+C121,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C114,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C115,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C116,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C117,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C120,IO_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C2,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C3,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C5,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C8,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C20,IO_3V3,B0.35_35,step,47.0,16.45,35.0,sensitivity
+C21,IO_3V3,B0.35_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.35_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C24,IO_3V3,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C25,IO_3V3,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C26,IO_3V3,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C54,IO_3V3,B0.35_35,step,22.0,7.699999999999999,35.0,sensitivity
+C61,IO_3V3,B0.35_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.35_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C64,IO_3V3,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C65,IO_3V3,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C66,IO_3V3,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C67,IO_3V3,B0.35_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.35_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C70,IO_3V3,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C71,IO_3V3,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C72,IO_3V3,B0.35_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C126,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C98,IO_3V3,B0.35_35,step,1.0,0.85,35.0,sensitivity
+C113,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C111,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C105,IO_3V3,B0.35_35,step,10.0,3.5,35.0,sensitivity
+C121,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C114,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C115,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C116,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C117,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C120,IO_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C2,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C3,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C5,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C8,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C20,IO_3V3,B0.6_2,charge,47.0,28.2,2.0,sensitivity
+C21,IO_3V3,B0.6_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.6_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C24,IO_3V3,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C25,IO_3V3,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C26,IO_3V3,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C54,IO_3V3,B0.6_2,charge,22.0,13.2,2.0,sensitivity
+C61,IO_3V3,B0.6_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.6_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C64,IO_3V3,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C65,IO_3V3,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C66,IO_3V3,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C67,IO_3V3,B0.6_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.6_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C70,IO_3V3,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C71,IO_3V3,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C72,IO_3V3,B0.6_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C126,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C98,IO_3V3,B0.6_2,charge,1.0,0.85,2.0,sensitivity
+C113,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C111,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C105,IO_3V3,B0.6_2,charge,10.0,6.0,2.0,sensitivity
+C121,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C114,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C115,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C116,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C117,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C120,IO_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C2,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C3,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C5,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C8,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C20,IO_3V3,B0.6_2,step,47.0,28.2,2.0,sensitivity
+C21,IO_3V3,B0.6_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.6_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C24,IO_3V3,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C25,IO_3V3,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C26,IO_3V3,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C54,IO_3V3,B0.6_2,step,22.0,13.2,2.0,sensitivity
+C61,IO_3V3,B0.6_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.6_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C64,IO_3V3,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C65,IO_3V3,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C66,IO_3V3,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C67,IO_3V3,B0.6_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.6_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C70,IO_3V3,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C71,IO_3V3,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C72,IO_3V3,B0.6_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C126,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C98,IO_3V3,B0.6_2,step,1.0,0.85,2.0,sensitivity
+C113,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C111,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C105,IO_3V3,B0.6_2,step,10.0,6.0,2.0,sensitivity
+C121,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C114,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C115,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C116,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C117,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C120,IO_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C2,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C3,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C5,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C8,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C20,IO_3V3,B0.6_10,charge,47.0,28.2,10.0,sensitivity
+C21,IO_3V3,B0.6_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.6_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C24,IO_3V3,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C25,IO_3V3,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C26,IO_3V3,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C54,IO_3V3,B0.6_10,charge,22.0,13.2,10.0,sensitivity
+C61,IO_3V3,B0.6_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.6_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C64,IO_3V3,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C65,IO_3V3,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C66,IO_3V3,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C67,IO_3V3,B0.6_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.6_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C70,IO_3V3,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C71,IO_3V3,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C72,IO_3V3,B0.6_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C126,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C98,IO_3V3,B0.6_10,charge,1.0,0.85,10.0,sensitivity
+C113,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C111,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C105,IO_3V3,B0.6_10,charge,10.0,6.0,10.0,sensitivity
+C121,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C114,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C115,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C116,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C117,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C120,IO_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C2,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C3,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C5,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C8,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C20,IO_3V3,B0.6_10,step,47.0,28.2,10.0,sensitivity
+C21,IO_3V3,B0.6_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.6_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C24,IO_3V3,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C25,IO_3V3,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C26,IO_3V3,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C54,IO_3V3,B0.6_10,step,22.0,13.2,10.0,sensitivity
+C61,IO_3V3,B0.6_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.6_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C64,IO_3V3,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C65,IO_3V3,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C66,IO_3V3,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C67,IO_3V3,B0.6_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.6_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C70,IO_3V3,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C71,IO_3V3,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C72,IO_3V3,B0.6_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C126,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C98,IO_3V3,B0.6_10,step,1.0,0.85,10.0,sensitivity
+C113,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C111,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C105,IO_3V3,B0.6_10,step,10.0,6.0,10.0,sensitivity
+C121,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C114,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C115,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C116,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C117,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C120,IO_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C2,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C3,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C5,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C8,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C20,IO_3V3,B0.6_35,charge,47.0,28.2,35.0,sensitivity
+C21,IO_3V3,B0.6_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.6_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C24,IO_3V3,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C25,IO_3V3,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C26,IO_3V3,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C54,IO_3V3,B0.6_35,charge,22.0,13.2,35.0,sensitivity
+C61,IO_3V3,B0.6_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.6_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C64,IO_3V3,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C65,IO_3V3,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C66,IO_3V3,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C67,IO_3V3,B0.6_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.6_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C70,IO_3V3,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C71,IO_3V3,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C72,IO_3V3,B0.6_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C126,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C98,IO_3V3,B0.6_35,charge,1.0,0.85,35.0,sensitivity
+C113,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C111,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C105,IO_3V3,B0.6_35,charge,10.0,6.0,35.0,sensitivity
+C121,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C114,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C115,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C116,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C117,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C120,IO_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C2,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C3,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C5,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C8,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C20,IO_3V3,B0.6_35,step,47.0,28.2,35.0,sensitivity
+C21,IO_3V3,B0.6_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.6_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C24,IO_3V3,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C25,IO_3V3,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C26,IO_3V3,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C54,IO_3V3,B0.6_35,step,22.0,13.2,35.0,sensitivity
+C61,IO_3V3,B0.6_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.6_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C64,IO_3V3,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C65,IO_3V3,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C66,IO_3V3,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C67,IO_3V3,B0.6_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.6_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C70,IO_3V3,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C71,IO_3V3,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C72,IO_3V3,B0.6_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C126,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C98,IO_3V3,B0.6_35,step,1.0,0.85,35.0,sensitivity
+C113,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C111,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C105,IO_3V3,B0.6_35,step,10.0,6.0,35.0,sensitivity
+C121,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C114,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C115,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C116,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C117,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C120,IO_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C2,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C3,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C5,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C8,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C20,IO_3V3,B0.85_2,charge,47.0,39.949999999999996,2.0,sensitivity
+C21,IO_3V3,B0.85_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.85_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C24,IO_3V3,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C25,IO_3V3,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C26,IO_3V3,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C54,IO_3V3,B0.85_2,charge,22.0,18.7,2.0,sensitivity
+C61,IO_3V3,B0.85_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.85_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C64,IO_3V3,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C65,IO_3V3,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C66,IO_3V3,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C67,IO_3V3,B0.85_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.85_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C70,IO_3V3,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C71,IO_3V3,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C72,IO_3V3,B0.85_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C126,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C98,IO_3V3,B0.85_2,charge,1.0,0.85,2.0,sensitivity
+C113,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C111,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C105,IO_3V3,B0.85_2,charge,10.0,8.5,2.0,sensitivity
+C121,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C114,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C115,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C116,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C117,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C120,IO_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C2,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C3,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C5,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C8,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C20,IO_3V3,B0.85_2,step,47.0,39.949999999999996,2.0,sensitivity
+C21,IO_3V3,B0.85_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.85_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C24,IO_3V3,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C25,IO_3V3,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C26,IO_3V3,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C54,IO_3V3,B0.85_2,step,22.0,18.7,2.0,sensitivity
+C61,IO_3V3,B0.85_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.85_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C64,IO_3V3,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C65,IO_3V3,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C66,IO_3V3,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C67,IO_3V3,B0.85_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.85_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C70,IO_3V3,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C71,IO_3V3,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C72,IO_3V3,B0.85_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C126,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C98,IO_3V3,B0.85_2,step,1.0,0.85,2.0,sensitivity
+C113,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C111,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C105,IO_3V3,B0.85_2,step,10.0,8.5,2.0,sensitivity
+C121,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C114,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C115,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C116,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C117,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C120,IO_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C2,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C3,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C5,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C8,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C20,IO_3V3,B0.85_10,charge,47.0,39.949999999999996,10.0,sensitivity
+C21,IO_3V3,B0.85_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.85_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C24,IO_3V3,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C25,IO_3V3,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C26,IO_3V3,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C54,IO_3V3,B0.85_10,charge,22.0,18.7,10.0,sensitivity
+C61,IO_3V3,B0.85_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.85_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C64,IO_3V3,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C65,IO_3V3,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C66,IO_3V3,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C67,IO_3V3,B0.85_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.85_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C70,IO_3V3,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C71,IO_3V3,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C72,IO_3V3,B0.85_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C126,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C98,IO_3V3,B0.85_10,charge,1.0,0.85,10.0,sensitivity
+C113,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C111,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C105,IO_3V3,B0.85_10,charge,10.0,8.5,10.0,sensitivity
+C121,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C114,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C115,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C116,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C117,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C120,IO_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C2,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C3,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C5,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C8,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C20,IO_3V3,B0.85_10,step,47.0,39.949999999999996,10.0,sensitivity
+C21,IO_3V3,B0.85_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.85_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C24,IO_3V3,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C25,IO_3V3,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C26,IO_3V3,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C54,IO_3V3,B0.85_10,step,22.0,18.7,10.0,sensitivity
+C61,IO_3V3,B0.85_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.85_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C64,IO_3V3,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C65,IO_3V3,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C66,IO_3V3,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C67,IO_3V3,B0.85_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.85_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C70,IO_3V3,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C71,IO_3V3,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C72,IO_3V3,B0.85_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C126,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C98,IO_3V3,B0.85_10,step,1.0,0.85,10.0,sensitivity
+C113,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C111,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C105,IO_3V3,B0.85_10,step,10.0,8.5,10.0,sensitivity
+C121,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C114,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C115,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C116,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C117,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C120,IO_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C2,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C3,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C5,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C8,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C20,IO_3V3,B0.85_35,charge,47.0,39.949999999999996,35.0,sensitivity
+C21,IO_3V3,B0.85_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.85_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C24,IO_3V3,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C25,IO_3V3,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C26,IO_3V3,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C54,IO_3V3,B0.85_35,charge,22.0,18.7,35.0,sensitivity
+C61,IO_3V3,B0.85_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.85_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C64,IO_3V3,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C65,IO_3V3,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C66,IO_3V3,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C67,IO_3V3,B0.85_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.85_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C70,IO_3V3,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C71,IO_3V3,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C72,IO_3V3,B0.85_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C126,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C98,IO_3V3,B0.85_35,charge,1.0,0.85,35.0,sensitivity
+C113,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C111,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C105,IO_3V3,B0.85_35,charge,10.0,8.5,35.0,sensitivity
+C121,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C114,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C115,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C116,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C117,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C120,IO_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C2,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C3,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C5,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C8,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C20,IO_3V3,B0.85_35,step,47.0,39.949999999999996,35.0,sensitivity
+C21,IO_3V3,B0.85_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B0.85_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C24,IO_3V3,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C25,IO_3V3,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C26,IO_3V3,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C54,IO_3V3,B0.85_35,step,22.0,18.7,35.0,sensitivity
+C61,IO_3V3,B0.85_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B0.85_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C64,IO_3V3,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C65,IO_3V3,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C66,IO_3V3,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C67,IO_3V3,B0.85_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B0.85_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C70,IO_3V3,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C71,IO_3V3,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C72,IO_3V3,B0.85_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C126,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C98,IO_3V3,B0.85_35,step,1.0,0.85,35.0,sensitivity
+C113,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C111,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C105,IO_3V3,B0.85_35,step,10.0,8.5,35.0,sensitivity
+C121,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C114,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C115,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C116,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C117,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C120,IO_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C2,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C3,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C5,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C8,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C20,IO_3V3,B1.0_2,charge,47.0,47.0,2.0,sensitivity
+C21,IO_3V3,B1.0_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B1.0_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C24,IO_3V3,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C25,IO_3V3,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C26,IO_3V3,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C54,IO_3V3,B1.0_2,charge,22.0,22.0,2.0,sensitivity
+C61,IO_3V3,B1.0_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B1.0_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C64,IO_3V3,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C65,IO_3V3,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C66,IO_3V3,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C67,IO_3V3,B1.0_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B1.0_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C70,IO_3V3,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C71,IO_3V3,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C72,IO_3V3,B1.0_2,charge,0.47000000000000003,0.3995,2.0,sensitivity
+C126,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C98,IO_3V3,B1.0_2,charge,1.0,0.85,2.0,sensitivity
+C113,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C111,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C105,IO_3V3,B1.0_2,charge,10.0,10.0,2.0,sensitivity
+C121,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C114,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C115,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C116,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C117,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C120,IO_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C2,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C3,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C5,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C8,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C20,IO_3V3,B1.0_2,step,47.0,47.0,2.0,sensitivity
+C21,IO_3V3,B1.0_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B1.0_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C24,IO_3V3,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C25,IO_3V3,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C26,IO_3V3,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C54,IO_3V3,B1.0_2,step,22.0,22.0,2.0,sensitivity
+C61,IO_3V3,B1.0_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B1.0_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C64,IO_3V3,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C65,IO_3V3,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C66,IO_3V3,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C67,IO_3V3,B1.0_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B1.0_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C70,IO_3V3,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C71,IO_3V3,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C72,IO_3V3,B1.0_2,step,0.47000000000000003,0.3995,2.0,sensitivity
+C126,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C98,IO_3V3,B1.0_2,step,1.0,0.85,2.0,sensitivity
+C113,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C111,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C105,IO_3V3,B1.0_2,step,10.0,10.0,2.0,sensitivity
+C121,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C114,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C115,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C116,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C117,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C120,IO_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C2,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C3,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C5,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C8,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C20,IO_3V3,B1.0_10,charge,47.0,47.0,10.0,sensitivity
+C21,IO_3V3,B1.0_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B1.0_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C24,IO_3V3,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C25,IO_3V3,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C26,IO_3V3,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C54,IO_3V3,B1.0_10,charge,22.0,22.0,10.0,sensitivity
+C61,IO_3V3,B1.0_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B1.0_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C64,IO_3V3,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C65,IO_3V3,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C66,IO_3V3,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C67,IO_3V3,B1.0_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B1.0_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C70,IO_3V3,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C71,IO_3V3,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C72,IO_3V3,B1.0_10,charge,0.47000000000000003,0.3995,10.0,sensitivity
+C126,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C98,IO_3V3,B1.0_10,charge,1.0,0.85,10.0,sensitivity
+C113,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C111,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C105,IO_3V3,B1.0_10,charge,10.0,10.0,10.0,sensitivity
+C121,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C114,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C115,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C116,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C117,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C120,IO_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C2,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C3,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C5,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C8,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C20,IO_3V3,B1.0_10,step,47.0,47.0,10.0,sensitivity
+C21,IO_3V3,B1.0_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B1.0_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C24,IO_3V3,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C25,IO_3V3,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C26,IO_3V3,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C54,IO_3V3,B1.0_10,step,22.0,22.0,10.0,sensitivity
+C61,IO_3V3,B1.0_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B1.0_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C64,IO_3V3,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C65,IO_3V3,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C66,IO_3V3,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C67,IO_3V3,B1.0_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B1.0_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C70,IO_3V3,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C71,IO_3V3,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C72,IO_3V3,B1.0_10,step,0.47000000000000003,0.3995,10.0,sensitivity
+C126,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C98,IO_3V3,B1.0_10,step,1.0,0.85,10.0,sensitivity
+C113,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C111,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C105,IO_3V3,B1.0_10,step,10.0,10.0,10.0,sensitivity
+C121,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C114,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C115,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C116,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C117,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C120,IO_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C2,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C3,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C5,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C8,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C20,IO_3V3,B1.0_35,charge,47.0,47.0,35.0,sensitivity
+C21,IO_3V3,B1.0_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B1.0_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C24,IO_3V3,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C25,IO_3V3,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C26,IO_3V3,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C54,IO_3V3,B1.0_35,charge,22.0,22.0,35.0,sensitivity
+C61,IO_3V3,B1.0_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B1.0_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C64,IO_3V3,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C65,IO_3V3,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C66,IO_3V3,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C67,IO_3V3,B1.0_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B1.0_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C70,IO_3V3,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C71,IO_3V3,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C72,IO_3V3,B1.0_35,charge,0.47000000000000003,0.3995,35.0,sensitivity
+C126,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C98,IO_3V3,B1.0_35,charge,1.0,0.85,35.0,sensitivity
+C113,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C111,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C105,IO_3V3,B1.0_35,charge,10.0,10.0,35.0,sensitivity
+C121,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C114,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C115,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C116,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C117,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C120,IO_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C2,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C3,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C5,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C8,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C20,IO_3V3,B1.0_35,step,47.0,47.0,35.0,sensitivity
+C21,IO_3V3,B1.0_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C22,IO_3V3,B1.0_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C23,IO_3V3,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C24,IO_3V3,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C25,IO_3V3,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C26,IO_3V3,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C54,IO_3V3,B1.0_35,step,22.0,22.0,35.0,sensitivity
+C61,IO_3V3,B1.0_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C62,IO_3V3,B1.0_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C63,IO_3V3,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C64,IO_3V3,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C65,IO_3V3,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C66,IO_3V3,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C67,IO_3V3,B1.0_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C68,IO_3V3,B1.0_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C69,IO_3V3,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C70,IO_3V3,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C71,IO_3V3,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C72,IO_3V3,B1.0_35,step,0.47000000000000003,0.3995,35.0,sensitivity
+C126,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C98,IO_3V3,B1.0_35,step,1.0,0.85,35.0,sensitivity
+C113,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C111,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C105,IO_3V3,B1.0_35,step,10.0,10.0,35.0,sensitivity
+C121,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C114,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C115,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C116,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C117,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C120,IO_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C1,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C4,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C59,AFE_5V,nomA,charge,47.0,47.0,10.0,nominal control
+C58,AFE_5V,nomA,charge,22.0,22.0,10.0,nominal control
+C77,AFE_5V,nomA,charge,1.0,1.0,10.0,nominal control
+C74,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C75,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C76,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C82,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C127,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C83,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C128,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C109,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C110,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C118,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C119,AFE_5V,nomA,charge,0.1,0.1,10.0,nominal control
+C1,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C4,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C59,AFE_5V,nomA,step,47.0,47.0,10.0,nominal control
+C58,AFE_5V,nomA,step,22.0,22.0,10.0,nominal control
+C77,AFE_5V,nomA,step,1.0,1.0,10.0,nominal control
+C74,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C75,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C76,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C82,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C127,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C83,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C128,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C109,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C110,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C118,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C119,AFE_5V,nomA,step,0.1,0.1,10.0,nominal control
+C1,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C4,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C59,AFE_5V,nomB,charge,47.0,47.0,10.0,nominal control
+C58,AFE_5V,nomB,charge,22.0,22.0,10.0,nominal control
+C77,AFE_5V,nomB,charge,1.0,1.0,10.0,nominal control
+C74,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C75,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C76,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C82,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C127,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C83,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C128,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C109,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C110,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C118,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C119,AFE_5V,nomB,charge,0.1,0.1,10.0,nominal control
+C1,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C4,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C59,AFE_5V,nomB,step,47.0,47.0,10.0,nominal control
+C58,AFE_5V,nomB,step,22.0,22.0,10.0,nominal control
+C77,AFE_5V,nomB,step,1.0,1.0,10.0,nominal control
+C74,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C75,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C76,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C82,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C127,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C83,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C128,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C109,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C110,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C118,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C119,AFE_5V,nomB,step,0.1,0.1,10.0,nominal control
+C1,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C4,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C59,AFE_5V,Aref,charge,47.0,28.2,10.0,common proxy
+C58,AFE_5V,Aref,charge,22.0,13.2,10.0,common proxy
+C77,AFE_5V,Aref,charge,1.0,0.85,10.0,common proxy
+C74,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C75,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C76,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C82,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C127,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C83,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C128,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C109,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C110,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C118,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C119,AFE_5V,Aref,charge,0.1,0.08865810045011774,184.4076987342909,Murata_LT_25C_100k
+C1,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C4,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C59,AFE_5V,Aref,step,47.0,28.2,10.0,common proxy
+C58,AFE_5V,Aref,step,22.0,13.2,10.0,common proxy
+C77,AFE_5V,Aref,step,1.0,0.85,10.0,common proxy
+C74,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C75,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C76,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C82,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C127,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C83,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C128,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C109,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C110,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C118,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C119,AFE_5V,Aref,step,0.1,0.08591071990020939,184.4076987342909,Murata_LT_25C_100k
+C1,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C4,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C59,AFE_5V,Bfit,charge,47.0,28.2,10.0,paired-identical proxy
+C58,AFE_5V,Bfit,charge,22.0,13.2,10.0,paired-identical proxy
+C77,AFE_5V,Bfit,charge,1.0,0.85,10.0,paired-identical proxy
+C74,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C75,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C76,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C82,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C127,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C83,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C128,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C109,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C110,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C118,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C119,AFE_5V,Bfit,charge,0.1,0.08865810045011774,184.4076987342909,paired-identical proxy
+C1,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C4,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C59,AFE_5V,Bfit,step,47.0,28.2,10.0,paired-identical proxy
+C58,AFE_5V,Bfit,step,22.0,13.2,10.0,paired-identical proxy
+C77,AFE_5V,Bfit,step,1.0,0.85,10.0,paired-identical proxy
+C74,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C75,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C76,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C82,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C127,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C83,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C128,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C109,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C110,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C118,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C119,AFE_5V,Bfit,step,0.1,0.08591071990020939,184.4076987342909,paired-identical proxy
+C1,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C4,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C59,AFE_5V,B0.35_2,charge,47.0,16.45,2.0,sensitivity
+C58,AFE_5V,B0.35_2,charge,22.0,7.699999999999999,2.0,sensitivity
+C77,AFE_5V,B0.35_2,charge,1.0,0.85,2.0,sensitivity
+C74,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C75,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C76,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C82,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C127,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C83,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C128,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C109,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C110,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C118,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C119,AFE_5V,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C1,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C4,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C59,AFE_5V,B0.35_2,step,47.0,16.45,2.0,sensitivity
+C58,AFE_5V,B0.35_2,step,22.0,7.699999999999999,2.0,sensitivity
+C77,AFE_5V,B0.35_2,step,1.0,0.85,2.0,sensitivity
+C74,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C75,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C76,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C82,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C127,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C83,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C128,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C109,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C110,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C118,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C119,AFE_5V,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C1,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C4,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C59,AFE_5V,B0.35_10,charge,47.0,16.45,10.0,sensitivity
+C58,AFE_5V,B0.35_10,charge,22.0,7.699999999999999,10.0,sensitivity
+C77,AFE_5V,B0.35_10,charge,1.0,0.85,10.0,sensitivity
+C74,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C75,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C76,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C82,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C127,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C83,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C128,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C109,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C110,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C118,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C119,AFE_5V,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C1,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C4,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C59,AFE_5V,B0.35_10,step,47.0,16.45,10.0,sensitivity
+C58,AFE_5V,B0.35_10,step,22.0,7.699999999999999,10.0,sensitivity
+C77,AFE_5V,B0.35_10,step,1.0,0.85,10.0,sensitivity
+C74,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C75,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C76,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C82,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C127,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C83,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C128,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C109,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C110,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C118,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C119,AFE_5V,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C1,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C4,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C59,AFE_5V,B0.35_35,charge,47.0,16.45,35.0,sensitivity
+C58,AFE_5V,B0.35_35,charge,22.0,7.699999999999999,35.0,sensitivity
+C77,AFE_5V,B0.35_35,charge,1.0,0.85,35.0,sensitivity
+C74,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C75,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C76,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C82,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C127,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C83,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C128,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C109,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C110,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C118,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C119,AFE_5V,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C1,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C4,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C59,AFE_5V,B0.35_35,step,47.0,16.45,35.0,sensitivity
+C58,AFE_5V,B0.35_35,step,22.0,7.699999999999999,35.0,sensitivity
+C77,AFE_5V,B0.35_35,step,1.0,0.85,35.0,sensitivity
+C74,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C75,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C76,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C82,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C127,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C83,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C128,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C109,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C110,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C118,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C119,AFE_5V,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C1,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C4,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C59,AFE_5V,B0.6_2,charge,47.0,28.2,2.0,sensitivity
+C58,AFE_5V,B0.6_2,charge,22.0,13.2,2.0,sensitivity
+C77,AFE_5V,B0.6_2,charge,1.0,0.85,2.0,sensitivity
+C74,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C75,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C76,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C82,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C127,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C83,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C128,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C109,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C110,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C118,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C119,AFE_5V,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C1,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C4,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C59,AFE_5V,B0.6_2,step,47.0,28.2,2.0,sensitivity
+C58,AFE_5V,B0.6_2,step,22.0,13.2,2.0,sensitivity
+C77,AFE_5V,B0.6_2,step,1.0,0.85,2.0,sensitivity
+C74,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C75,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C76,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C82,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C127,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C83,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C128,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C109,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C110,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C118,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C119,AFE_5V,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C1,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C4,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C59,AFE_5V,B0.6_10,charge,47.0,28.2,10.0,sensitivity
+C58,AFE_5V,B0.6_10,charge,22.0,13.2,10.0,sensitivity
+C77,AFE_5V,B0.6_10,charge,1.0,0.85,10.0,sensitivity
+C74,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C75,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C76,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C82,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C127,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C83,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C128,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C109,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C110,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C118,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C119,AFE_5V,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C1,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C4,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C59,AFE_5V,B0.6_10,step,47.0,28.2,10.0,sensitivity
+C58,AFE_5V,B0.6_10,step,22.0,13.2,10.0,sensitivity
+C77,AFE_5V,B0.6_10,step,1.0,0.85,10.0,sensitivity
+C74,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C75,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C76,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C82,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C127,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C83,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C128,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C109,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C110,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C118,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C119,AFE_5V,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C1,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C4,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C59,AFE_5V,B0.6_35,charge,47.0,28.2,35.0,sensitivity
+C58,AFE_5V,B0.6_35,charge,22.0,13.2,35.0,sensitivity
+C77,AFE_5V,B0.6_35,charge,1.0,0.85,35.0,sensitivity
+C74,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C75,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C76,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C82,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C127,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C83,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C128,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C109,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C110,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C118,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C119,AFE_5V,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C1,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C4,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C59,AFE_5V,B0.6_35,step,47.0,28.2,35.0,sensitivity
+C58,AFE_5V,B0.6_35,step,22.0,13.2,35.0,sensitivity
+C77,AFE_5V,B0.6_35,step,1.0,0.85,35.0,sensitivity
+C74,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C75,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C76,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C82,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C127,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C83,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C128,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C109,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C110,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C118,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C119,AFE_5V,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C1,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C4,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C59,AFE_5V,B0.85_2,charge,47.0,39.949999999999996,2.0,sensitivity
+C58,AFE_5V,B0.85_2,charge,22.0,18.7,2.0,sensitivity
+C77,AFE_5V,B0.85_2,charge,1.0,0.85,2.0,sensitivity
+C74,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C75,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C76,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C82,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C127,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C83,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C128,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C109,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C110,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C118,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C119,AFE_5V,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C1,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C4,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C59,AFE_5V,B0.85_2,step,47.0,39.949999999999996,2.0,sensitivity
+C58,AFE_5V,B0.85_2,step,22.0,18.7,2.0,sensitivity
+C77,AFE_5V,B0.85_2,step,1.0,0.85,2.0,sensitivity
+C74,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C75,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C76,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C82,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C127,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C83,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C128,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C109,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C110,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C118,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C119,AFE_5V,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C1,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C4,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C59,AFE_5V,B0.85_10,charge,47.0,39.949999999999996,10.0,sensitivity
+C58,AFE_5V,B0.85_10,charge,22.0,18.7,10.0,sensitivity
+C77,AFE_5V,B0.85_10,charge,1.0,0.85,10.0,sensitivity
+C74,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C75,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C76,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C82,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C127,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C83,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C128,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C109,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C110,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C118,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C119,AFE_5V,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C1,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C4,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C59,AFE_5V,B0.85_10,step,47.0,39.949999999999996,10.0,sensitivity
+C58,AFE_5V,B0.85_10,step,22.0,18.7,10.0,sensitivity
+C77,AFE_5V,B0.85_10,step,1.0,0.85,10.0,sensitivity
+C74,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C75,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C76,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C82,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C127,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C83,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C128,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C109,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C110,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C118,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C119,AFE_5V,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C1,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C4,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C59,AFE_5V,B0.85_35,charge,47.0,39.949999999999996,35.0,sensitivity
+C58,AFE_5V,B0.85_35,charge,22.0,18.7,35.0,sensitivity
+C77,AFE_5V,B0.85_35,charge,1.0,0.85,35.0,sensitivity
+C74,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C75,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C76,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C82,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C127,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C83,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C128,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C109,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C110,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C118,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C119,AFE_5V,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C1,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C4,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C59,AFE_5V,B0.85_35,step,47.0,39.949999999999996,35.0,sensitivity
+C58,AFE_5V,B0.85_35,step,22.0,18.7,35.0,sensitivity
+C77,AFE_5V,B0.85_35,step,1.0,0.85,35.0,sensitivity
+C74,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C75,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C76,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C82,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C127,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C83,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C128,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C109,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C110,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C118,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C119,AFE_5V,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C1,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C4,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C59,AFE_5V,B1.0_2,charge,47.0,47.0,2.0,sensitivity
+C58,AFE_5V,B1.0_2,charge,22.0,22.0,2.0,sensitivity
+C77,AFE_5V,B1.0_2,charge,1.0,0.85,2.0,sensitivity
+C74,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C75,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C76,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C82,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C127,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C83,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C128,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C109,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C110,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C118,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C119,AFE_5V,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C1,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C4,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C59,AFE_5V,B1.0_2,step,47.0,47.0,2.0,sensitivity
+C58,AFE_5V,B1.0_2,step,22.0,22.0,2.0,sensitivity
+C77,AFE_5V,B1.0_2,step,1.0,0.85,2.0,sensitivity
+C74,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C75,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C76,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C82,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C127,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C83,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C128,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C109,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C110,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C118,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C119,AFE_5V,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C1,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C4,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C59,AFE_5V,B1.0_10,charge,47.0,47.0,10.0,sensitivity
+C58,AFE_5V,B1.0_10,charge,22.0,22.0,10.0,sensitivity
+C77,AFE_5V,B1.0_10,charge,1.0,0.85,10.0,sensitivity
+C74,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C75,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C76,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C82,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C127,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C83,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C128,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C109,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C110,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C118,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C119,AFE_5V,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C1,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C4,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C59,AFE_5V,B1.0_10,step,47.0,47.0,10.0,sensitivity
+C58,AFE_5V,B1.0_10,step,22.0,22.0,10.0,sensitivity
+C77,AFE_5V,B1.0_10,step,1.0,0.85,10.0,sensitivity
+C74,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C75,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C76,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C82,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C127,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C83,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C128,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C109,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C110,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C118,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C119,AFE_5V,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C1,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C4,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C59,AFE_5V,B1.0_35,charge,47.0,47.0,35.0,sensitivity
+C58,AFE_5V,B1.0_35,charge,22.0,22.0,35.0,sensitivity
+C77,AFE_5V,B1.0_35,charge,1.0,0.85,35.0,sensitivity
+C74,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C75,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C76,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C82,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C127,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C83,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C128,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C109,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C110,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C118,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C119,AFE_5V,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C1,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C4,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C59,AFE_5V,B1.0_35,step,47.0,47.0,35.0,sensitivity
+C58,AFE_5V,B1.0_35,step,22.0,22.0,35.0,sensitivity
+C77,AFE_5V,B1.0_35,step,1.0,0.85,35.0,sensitivity
+C74,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C75,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C76,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C82,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C127,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C83,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C128,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C109,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C110,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C118,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C119,AFE_5V,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C37,NRF_3V3,nomA,charge,4.7,4.7,10.0,nominal control
+C41,NRF_3V3,nomA,charge,1.0,1.0,10.0,nominal control
+C38,NRF_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C39,NRF_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C40,NRF_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C45,NRF_3V3,nomA,charge,0.1,0.1,10.0,nominal control
+C47,NRF_3V3,nomA,charge,1.0,1.0,10.0,nominal control
+C37,NRF_3V3,nomA,step,4.7,4.7,10.0,nominal control
+C41,NRF_3V3,nomA,step,1.0,1.0,10.0,nominal control
+C38,NRF_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C39,NRF_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C40,NRF_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C45,NRF_3V3,nomA,step,0.1,0.1,10.0,nominal control
+C47,NRF_3V3,nomA,step,1.0,1.0,10.0,nominal control
+C37,NRF_3V3,nomB,charge,4.7,4.7,10.0,nominal control
+C41,NRF_3V3,nomB,charge,1.0,1.0,10.0,nominal control
+C38,NRF_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C39,NRF_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C40,NRF_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C45,NRF_3V3,nomB,charge,0.1,0.1,10.0,nominal control
+C47,NRF_3V3,nomB,charge,1.0,1.0,10.0,nominal control
+C37,NRF_3V3,nomB,step,4.7,4.7,10.0,nominal control
+C41,NRF_3V3,nomB,step,1.0,1.0,10.0,nominal control
+C38,NRF_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C39,NRF_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C40,NRF_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C45,NRF_3V3,nomB,step,0.1,0.1,10.0,nominal control
+C47,NRF_3V3,nomB,step,1.0,1.0,10.0,nominal control
+C37,NRF_3V3,Aref,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,Aref,charge,1.0,0.85,10.0,common proxy
+C38,NRF_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C39,NRF_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C40,NRF_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C45,NRF_3V3,Aref,charge,0.1,0.08944756101184828,178.3042902008352,Murata_LT_25C_100k
+C47,NRF_3V3,Aref,charge,1.0,0.85,10.0,common proxy
+C37,NRF_3V3,Aref,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,Aref,step,1.0,0.85,10.0,common proxy
+C38,NRF_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C39,NRF_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C40,NRF_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C45,NRF_3V3,Aref,step,0.1,0.08817202075075606,178.3042902008352,Murata_LT_25C_100k
+C47,NRF_3V3,Aref,step,1.0,0.85,10.0,common proxy
+C37,NRF_3V3,Bfit,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,Bfit,charge,1.0,0.85,10.0,paired-identical proxy
+C38,NRF_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C39,NRF_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C40,NRF_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C45,NRF_3V3,Bfit,charge,0.1,0.08944756101184828,178.3042902008352,paired-identical proxy
+C47,NRF_3V3,Bfit,charge,1.0,0.85,10.0,paired-identical proxy
+C37,NRF_3V3,Bfit,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,Bfit,step,1.0,0.85,10.0,paired-identical proxy
+C38,NRF_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C39,NRF_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C40,NRF_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C45,NRF_3V3,Bfit,step,0.1,0.08817202075075606,178.3042902008352,paired-identical proxy
+C47,NRF_3V3,Bfit,step,1.0,0.85,10.0,paired-identical proxy
+C37,NRF_3V3,B0.35_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.35_2,charge,1.0,0.85,2.0,sensitivity
+C38,NRF_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C39,NRF_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C40,NRF_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C45,NRF_3V3,B0.35_2,charge,0.1,0.085,2.0,sensitivity
+C47,NRF_3V3,B0.35_2,charge,1.0,0.85,2.0,sensitivity
+C37,NRF_3V3,B0.35_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.35_2,step,1.0,0.85,2.0,sensitivity
+C38,NRF_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C39,NRF_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C40,NRF_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C45,NRF_3V3,B0.35_2,step,0.1,0.085,2.0,sensitivity
+C47,NRF_3V3,B0.35_2,step,1.0,0.85,2.0,sensitivity
+C37,NRF_3V3,B0.35_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.35_10,charge,1.0,0.85,10.0,sensitivity
+C38,NRF_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C39,NRF_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C40,NRF_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C45,NRF_3V3,B0.35_10,charge,0.1,0.085,10.0,sensitivity
+C47,NRF_3V3,B0.35_10,charge,1.0,0.85,10.0,sensitivity
+C37,NRF_3V3,B0.35_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.35_10,step,1.0,0.85,10.0,sensitivity
+C38,NRF_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C39,NRF_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C40,NRF_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C45,NRF_3V3,B0.35_10,step,0.1,0.085,10.0,sensitivity
+C47,NRF_3V3,B0.35_10,step,1.0,0.85,10.0,sensitivity
+C37,NRF_3V3,B0.35_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.35_35,charge,1.0,0.85,35.0,sensitivity
+C38,NRF_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C39,NRF_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C40,NRF_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C45,NRF_3V3,B0.35_35,charge,0.1,0.085,35.0,sensitivity
+C47,NRF_3V3,B0.35_35,charge,1.0,0.85,35.0,sensitivity
+C37,NRF_3V3,B0.35_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.35_35,step,1.0,0.85,35.0,sensitivity
+C38,NRF_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C39,NRF_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C40,NRF_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C45,NRF_3V3,B0.35_35,step,0.1,0.085,35.0,sensitivity
+C47,NRF_3V3,B0.35_35,step,1.0,0.85,35.0,sensitivity
+C37,NRF_3V3,B0.6_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.6_2,charge,1.0,0.85,2.0,sensitivity
+C38,NRF_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C39,NRF_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C40,NRF_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C45,NRF_3V3,B0.6_2,charge,0.1,0.085,2.0,sensitivity
+C47,NRF_3V3,B0.6_2,charge,1.0,0.85,2.0,sensitivity
+C37,NRF_3V3,B0.6_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.6_2,step,1.0,0.85,2.0,sensitivity
+C38,NRF_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C39,NRF_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C40,NRF_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C45,NRF_3V3,B0.6_2,step,0.1,0.085,2.0,sensitivity
+C47,NRF_3V3,B0.6_2,step,1.0,0.85,2.0,sensitivity
+C37,NRF_3V3,B0.6_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.6_10,charge,1.0,0.85,10.0,sensitivity
+C38,NRF_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C39,NRF_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C40,NRF_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C45,NRF_3V3,B0.6_10,charge,0.1,0.085,10.0,sensitivity
+C47,NRF_3V3,B0.6_10,charge,1.0,0.85,10.0,sensitivity
+C37,NRF_3V3,B0.6_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.6_10,step,1.0,0.85,10.0,sensitivity
+C38,NRF_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C39,NRF_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C40,NRF_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C45,NRF_3V3,B0.6_10,step,0.1,0.085,10.0,sensitivity
+C47,NRF_3V3,B0.6_10,step,1.0,0.85,10.0,sensitivity
+C37,NRF_3V3,B0.6_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.6_35,charge,1.0,0.85,35.0,sensitivity
+C38,NRF_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C39,NRF_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C40,NRF_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C45,NRF_3V3,B0.6_35,charge,0.1,0.085,35.0,sensitivity
+C47,NRF_3V3,B0.6_35,charge,1.0,0.85,35.0,sensitivity
+C37,NRF_3V3,B0.6_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.6_35,step,1.0,0.85,35.0,sensitivity
+C38,NRF_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C39,NRF_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C40,NRF_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C45,NRF_3V3,B0.6_35,step,0.1,0.085,35.0,sensitivity
+C47,NRF_3V3,B0.6_35,step,1.0,0.85,35.0,sensitivity
+C37,NRF_3V3,B0.85_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.85_2,charge,1.0,0.85,2.0,sensitivity
+C38,NRF_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C39,NRF_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C40,NRF_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C45,NRF_3V3,B0.85_2,charge,0.1,0.085,2.0,sensitivity
+C47,NRF_3V3,B0.85_2,charge,1.0,0.85,2.0,sensitivity
+C37,NRF_3V3,B0.85_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.85_2,step,1.0,0.85,2.0,sensitivity
+C38,NRF_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C39,NRF_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C40,NRF_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C45,NRF_3V3,B0.85_2,step,0.1,0.085,2.0,sensitivity
+C47,NRF_3V3,B0.85_2,step,1.0,0.85,2.0,sensitivity
+C37,NRF_3V3,B0.85_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.85_10,charge,1.0,0.85,10.0,sensitivity
+C38,NRF_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C39,NRF_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C40,NRF_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C45,NRF_3V3,B0.85_10,charge,0.1,0.085,10.0,sensitivity
+C47,NRF_3V3,B0.85_10,charge,1.0,0.85,10.0,sensitivity
+C37,NRF_3V3,B0.85_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.85_10,step,1.0,0.85,10.0,sensitivity
+C38,NRF_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C39,NRF_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C40,NRF_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C45,NRF_3V3,B0.85_10,step,0.1,0.085,10.0,sensitivity
+C47,NRF_3V3,B0.85_10,step,1.0,0.85,10.0,sensitivity
+C37,NRF_3V3,B0.85_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.85_35,charge,1.0,0.85,35.0,sensitivity
+C38,NRF_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C39,NRF_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C40,NRF_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C45,NRF_3V3,B0.85_35,charge,0.1,0.085,35.0,sensitivity
+C47,NRF_3V3,B0.85_35,charge,1.0,0.85,35.0,sensitivity
+C37,NRF_3V3,B0.85_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B0.85_35,step,1.0,0.85,35.0,sensitivity
+C38,NRF_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C39,NRF_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C40,NRF_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C45,NRF_3V3,B0.85_35,step,0.1,0.085,35.0,sensitivity
+C47,NRF_3V3,B0.85_35,step,1.0,0.85,35.0,sensitivity
+C37,NRF_3V3,B1.0_2,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B1.0_2,charge,1.0,0.85,2.0,sensitivity
+C38,NRF_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C39,NRF_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C40,NRF_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C45,NRF_3V3,B1.0_2,charge,0.1,0.085,2.0,sensitivity
+C47,NRF_3V3,B1.0_2,charge,1.0,0.85,2.0,sensitivity
+C37,NRF_3V3,B1.0_2,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B1.0_2,step,1.0,0.85,2.0,sensitivity
+C38,NRF_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C39,NRF_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C40,NRF_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C45,NRF_3V3,B1.0_2,step,0.1,0.085,2.0,sensitivity
+C47,NRF_3V3,B1.0_2,step,1.0,0.85,2.0,sensitivity
+C37,NRF_3V3,B1.0_10,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B1.0_10,charge,1.0,0.85,10.0,sensitivity
+C38,NRF_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C39,NRF_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C40,NRF_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C45,NRF_3V3,B1.0_10,charge,0.1,0.085,10.0,sensitivity
+C47,NRF_3V3,B1.0_10,charge,1.0,0.85,10.0,sensitivity
+C37,NRF_3V3,B1.0_10,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B1.0_10,step,1.0,0.85,10.0,sensitivity
+C38,NRF_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C39,NRF_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C40,NRF_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C45,NRF_3V3,B1.0_10,step,0.1,0.085,10.0,sensitivity
+C47,NRF_3V3,B1.0_10,step,1.0,0.85,10.0,sensitivity
+C37,NRF_3V3,B1.0_35,charge,4.7,2.9033798566458473,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B1.0_35,charge,1.0,0.85,35.0,sensitivity
+C38,NRF_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C39,NRF_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C40,NRF_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C45,NRF_3V3,B1.0_35,charge,0.1,0.085,35.0,sensitivity
+C47,NRF_3V3,B1.0_35,charge,1.0,0.85,35.0,sensitivity
+C37,NRF_3V3,B1.0_35,step,4.7,2.269986037922505,11.1929221096598,Murata_LT_25C_100k
+C41,NRF_3V3,B1.0_35,step,1.0,0.85,35.0,sensitivity
+C38,NRF_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C39,NRF_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C40,NRF_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C45,NRF_3V3,B1.0_35,step,0.1,0.085,35.0,sensitivity
+C47,NRF_3V3,B1.0_35,step,1.0,0.85,35.0,sensitivity

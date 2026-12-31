@@ -1,0 +1,28 @@
+{
+  "type": "hardware_static_ratings_only",
+  "simulation_jobs_started_this_round": 0,
+  "measured_waveforms": 0,
+  "v11_design_sha256": {
+    "SI3-R9G-PROTO-native.epro2": "fc3524e2242bcfe371c33b7882ee5ee6aa6df476b5b3117f66f7c863c4a5b61c",
+    "schematic-netlist.json": "c1b7b6869ffd4ffb00a3cd0342ab397b499d38c3b090251b71039216da8e8600",
+    "SMT-CPL.csv": "3d87702518ebfd872ad3108ee7ba4804d23b64424203211aa912eb59fde8923e",
+    "SMT-BOM.csv": "7bb1ab0f5be3e6b44af7d94e1f26f72ddcdcbfd64dc4af9859ef851a992458f7",
+    "gerber.zip": "2f631adc3ab7731287572e6c7d1082341dc9fc574c8cbd18e3c2d793958d75b4"
+  },
+  "quote": {
+    "name": "R9G-v11-正确BOM-直接按此重新核价.xlsx",
+    "sha256": "360e950685acae327144dd91905e3552edeb35cf14ed894a085770ece4da166f"
+  },
+  "assembly_refs": 280,
+  "capacitance_same": 12,
+  "non_ground_capacitor_pairs": 12,
+  "supply_reference_checks": 16,
+  "rating_only_rows": 28,
+  "files": {
+    "C84-C95耐压版本核对.csv": "e9cbda965f272309bebe17ba24e3766d8720bd8725083e9bcb368ecffea10094",
+    "器件应力待测记录.csv": "386d4a937c9fb23159abcd1528e9ec06124e8582762adeed1751e679af0823a5",
+    "电源端与裸露焊盘核对.csv": "c4afce8812e27d0b90c51e799628220196d5265fca9da390dd1dae14a495a4c6",
+    "电容应力待测记录.csv": "0b00f77252c51f22f818cbf3f9e6532221292771d461a3fb67aaf3ec8b32b0df"
+  },
+  "unmeasured_capacitor_rows": 12
+}

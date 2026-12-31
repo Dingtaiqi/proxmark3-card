@@ -1,0 +1,168 @@
+{
+  "usb_hotplug_nonlinear": {
+    "normal_10us": {
+      "0_Bare_NoD1_Orig6V3": {
+        "Vpeak_V": 5.306,
+        "Ipeak_A": 1.82,
+        "time_over_5p8V_us": 0.0,
+        "safe_5p8V": true
+      },
+      "1_Real_D1_Dom16V": {
+        "Vpeak_V": 5.32,
+        "Ipeak_A": 3.32,
+        "time_over_5p8V_us": 0.0,
+        "safe_5p8V": true
+      },
+      "2_Real_D1_plus_SMF5V": {
+        "Vpeak_V": 5.32,
+        "Ipeak_A": 3.32,
+        "time_over_5p8V_us": 0.0,
+        "safe_5p8V": true
+      },
+      "3_Real_D1_plus_10uF_Poly": {
+        "Vpeak_V": 5.007,
+        "Ipeak_A": 7.15,
+        "time_over_5p8V_us": 0.0,
+        "safe_5p8V": true
+      }
+    },
+    "fast_1us": {
+      "0_Bare_NoD1_Orig6V3": {
+        "Vpeak_V": 6.684,
+        "Ipeak_A": 6.77,
+        "time_over_5p8V_us": 0.03,
+        "safe_5p8V": false
+      },
+      "1_Real_D1_Dom16V": {
+        "Vpeak_V": 5.987,
+        "Ipeak_A": 8.52,
+        "time_over_5p8V_us": 0.02,
+        "safe_5p8V": false
+      },
+      "2_Real_D1_plus_SMF5V": {
+        "Vpeak_V": 5.987,
+        "Ipeak_A": 8.52,
+        "time_over_5p8V_us": 0.02,
+        "safe_5p8V": false
+      },
+      "3_Real_D1_plus_10uF_Poly": {
+        "Vpeak_V": 5.017,
+        "Ipeak_A": 10.58,
+        "time_over_5p8V_us": 0.0,
+        "safe_5p8V": true
+      }
+    },
+    "stiff_0p5us": {
+      "0_Bare_NoD1_Orig6V3": {
+        "Vpeak_V": 8.576,
+        "Ipeak_A": 7.0,
+        "time_over_5p8V_us": 0.08,
+        "safe_5p8V": false
+      },
+      "1_Real_D1_Dom16V": {
+        "Vpeak_V": 7.557,
+        "Ipeak_A": 9.29,
+        "time_over_5p8V_us": 0.06,
+        "safe_5p8V": false
+      },
+      "2_Real_D1_plus_SMF5V": {
+        "Vpeak_V": 6.876,
+        "Ipeak_A": 9.29,
+        "time_over_5p8V_us": 0.07,
+        "safe_5p8V": false
+      },
+      "3_Real_D1_plus_10uF_Poly": {
+        "Vpeak_V": 6.665,
+        "Ipeak_A": 12.68,
+        "time_over_5p8V_us": 0.09,
+        "safe_5p8V": false
+      }
+    },
+    "extreme_0p1us": {
+      "0_Bare_NoD1_Orig6V3": {
+        "Vpeak_V": 9.189,
+        "Ipeak_A": 6.17,
+        "time_over_5p8V_us": 0.18,
+        "safe_5p8V": false
+      },
+      "1_Real_D1_Dom16V": {
+        "Vpeak_V": 7.976,
+        "Ipeak_A": 8.38,
+        "time_over_5p8V_us": 0.14,
+        "safe_5p8V": false
+      },
+      "2_Real_D1_plus_SMF5V": {
+        "Vpeak_V": 7.002,
+        "Ipeak_A": 8.38,
+        "time_over_5p8V_us": 0.1,
+        "safe_5p8V": false
+      },
+      "3_Real_D1_plus_10uF_Poly": {
+        "Vpeak_V": 7.347,
+        "Ipeak_A": 12.0,
+        "time_over_5p8V_us": 0.13,
+        "safe_5p8V": false
+      }
+    }
+  },
+  "iec_8kV_esd": {
+    "USB_DP_DM_to_U6": {
+      "V_at_D1_peak_V": 133.28,
+      "V_at_U6_peak_V": 16.05,
+      "V_at_U6_30ns_V": 11.73,
+      "I_diverted_D1_peak_A": -0.0,
+      "I_residual_U6_peak_A": -0.0,
+      "E_residual_U6_uJ": 3.42
+    },
+    "VBUS_to_U6_AD2": {
+      "V_at_D1_peak_V": 67.19,
+      "V_at_U6_peak_V": 8.62,
+      "V_at_U6_30ns_V": -0.0,
+      "I_diverted_D1_peak_A": 1.4,
+      "I_residual_U6_peak_A": 0.36,
+      "E_residual_U6_uJ": 0.02
+    }
+  },
+  "ble_2p4GHz_emi": {
+    "X4_80MHz_osc": {
+      "ref_ic": "X4",
+      "dist_to_AE1_mm": 52.4,
+      "harmonic_n": 30,
+      "f_harm_MHz": 2400.0,
+      "V_harm_uV": 6191.85,
+      "P_coupled_AE1_dBm": -93.6,
+      "margin_below_neg95dBm_dB": -1.4,
+      "note": "30th/31st harmonics hit BLE 2400/2480 MHz edges"
+    },
+    "CLK27_27p12MHz": {
+      "ref_ic": "X1",
+      "dist_to_AE1_mm": 42.0,
+      "harmonic_n": 90,
+      "f_harm_MHz": 2440.8,
+      "V_harm_uV": 2029.45,
+      "P_coupled_AE1_dBm": -101.3,
+      "margin_below_neg95dBm_dB": 6.3,
+      "note": "90th harmonic hits 2440.8 MHz mid-band"
+    },
+    "U5_FPGA_core": {
+      "ref_ic": "U5",
+      "dist_to_AE1_mm": 33.2,
+      "harmonic_n": 30,
+      "f_harm_MHz": 2400.0,
+      "V_harm_uV": 2814.48,
+      "P_coupled_AE1_dBm": -96.4,
+      "margin_below_neg95dBm_dB": 1.4,
+      "note": "FPGA 80 MHz switching bus"
+    },
+    "HF_WIND_13p56": {
+      "ref_ic": "U17",
+      "dist_to_AE1_mm": 18.7,
+      "harmonic_n": 180,
+      "f_harm_MHz": 2440.8,
+      "V_harm_uV": 1153.1,
+      "P_coupled_AE1_dBm": -99.2,
+      "margin_below_neg95dBm_dB": 4.2,
+      "note": "180th harmonic of 13.56 MHz TX"
+    }
+  }
+}

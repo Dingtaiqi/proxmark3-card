@@ -1,0 +1,38 @@
+{
+  "aux_independent": 722,
+  "rail_caps": 83,
+  "rail_cap_changes": 72,
+  "power_and_filter_positions": 102,
+  "old_peak_over": 455,
+  "paired_equal_delta": 0,
+  "usb_runs": 13356,
+  "inductor_runs": 6480,
+  "aux_tests": 384,
+  "cap_bank_tests": 96,
+  "peak_ripple_diff_A": 0.0010438082509838242,
+  "power_balance_mW": 3.788352414060836e-05,
+  "baseline_exact": true,
+  "source_sha256": {
+    "design": {
+      "SI3-R9G-PROTO-native.epro2": "fc3524e2242bcfe371c33b7882ee5ee6aa6df476b5b3117f66f7c863c4a5b61c",
+      "schematic-netlist.json": "c1b7b6869ffd4ffb00a3cd0342ab397b499d38c3b090251b71039216da8e8600",
+      "SMT-CPL.csv": "3d87702518ebfd872ad3108ee7ba4804d23b64424203211aa912eb59fde8923e",
+      "SMT-BOM.csv": "7bb1ab0f5be3e6b44af7d94e1f26f72ddcdcbfd64dc4af9859ef851a992458f7",
+      "gerber.zip": "2f631adc3ab7731287572e6c7d1082341dc9fc574c8cbd18e3c2d793958d75b4"
+    },
+    "quote": "360e950685acae327144dd91905e3552edeb35cf14ed894a085770ece4da166f",
+    "quote_matches_old_record": true,
+    "sheet": "正确BOM",
+    "rows": 92,
+    "placements": 280,
+    "cap_totals_uF": {
+      "VBUS": 6.7,
+      "SYS_5V": 84.2,
+      "CORE_1V0": 184.51,
+      "AUX_1V8": 74.64,
+      "IO_3V3": 115.14,
+      "AFE_5V": 71.3,
+      "NRF_3V3": 7.1
+    }
+  }
+}

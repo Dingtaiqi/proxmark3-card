@@ -1,0 +1,19 @@
+{
+  "plate_holes": 971,
+  "via_count": 951,
+  "copper_islands": [
+    992,
+    740,
+    754,
+    762,
+    737,
+    699
+  ],
+  "named_nets": 202,
+  "pad_keys": 1142,
+  "split_pads": [],
+  "missing": [],
+  "shorts": [],
+  "opens": [],
+  "via_mismatch": []
+}

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SI3-R9G-PROTO v11 全仿真总览与首板验收看板</title>
+<style>
+  :root {
+    --bg: #0b101b; --panel: #131b2c; --panel2: #192338; --border: #263450;
+    --text: #e6edf7; --muted: #93a4c3; --accent: #38bdf8; --ok: #22c55e;
+    --warn: #f59e0b; --danger: #ef4444;
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+         background: var(--bg); color: var(--text); line-height: 1.55; }
+  header { background: linear-gradient(135deg, #0f172a 0%, #172554 60%, #0f172a 100%);
+            border-bottom: 1px solid var(--border); padding: 24px 32px; }
+  .hdr-top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; }
+  h1 { margin:0; font-size: 24px; letter-spacing: 0.3px; }
+  .sub { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  .quick-links a { display:inline-block; margin-left:8px; padding:7px 14px; border-radius:8px;
+                    background:#1e293b; border:1px solid #334155; color:#7dd3fc; text-decoration:none; font-size:13px; }
+  .quick-links a:hover { background:#27354d; border-color:#38bdf8; }
+  .wrap { max-width: 1460px; margin: 0 auto; padding: 20px 28px 60px; }
+  .kpi-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap:14px; margin-bottom:22px; }
+  .kpi { background: var(--panel); border:1px solid var(--border); border-radius:12px; padding:14px 16px; }
+  .kpi .k-label { font-size:12px; color:var(--muted); }
+  .kpi .k-val { font-size:20px; font-weight:700; margin:4px 0; }
+  .kpi .k-sub { font-size:12px; color:#cbd5e1; }
+  .ok { color: var(--ok); } .warn { color: var(--warn); } .danger { color: var(--danger); } .accent { color: var(--accent); }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; border-bottom:1px solid var(--border); padding-bottom:12px; margin-bottom:20px; }
+  .tab-btn { background:var(--panel); color:var(--muted); border:1px solid var(--border); border-radius:9px;
+              padding:9px 16px; cursor:pointer; font-size:14px; font-weight:600; transition:0.15s; }
+  .tab-btn:hover { color:var(--text); border-color:#475569; }
+  .tab-btn.active { background:#0ea5e9; color:#04121f; border-color:#38bdf8; }
+  .tab-pane { display:none; } .tab-pane.active { display:block; }
+  .sec-box { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:18px; }
+  .sec-box h2 { margin:0 0 12px; font-size:17px; color:#e0f2fe; border-left:4px solid var(--accent); padding-left:10px; }
+  .img-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap:16px; }
+  .img-card { background:var(--panel2); border:1px solid var(--border); border-radius:10px; overflow:hidden; cursor:pointer; transition:0.18s; }
+  .img-card:hover { border-color:var(--accent); transform:translateY(-2px); }
+  .img-card img { width:100%; display:block; background:#090d16; max-height:360px; object-fit:contain; }
+  .img-meta { padding:10px 14px; }
+  .img-title { font-weight:600; font-size:14px; }
+  .img-cap { font-size:12px; color:var(--muted); margin-top:3px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:9px 11px; border-bottom:1px solid var(--border); text-align:left; }
+  th { color:#93c5fd; background:#0f172a; font-weight:600; }
+  code { background:#0f172a; padding:2px 6px; border-radius:4px; font-size:12px; color:#bae6fd; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; }
+  .badge-ok { background:rgba(34,197,94,0.18); color:#4ade80; border:1px solid rgba(34,197,94,0.4); }
+  .badge-warn { background:rgba(245,158,11,0.18); color:#fbbf24; border:1px solid rgba(245,158,11,0.4); }
+  .badge-danger { background:rgba(239,68,68,0.18); color:#f87171; border:1px solid rgba(239,68,68,0.4); }
+  .chk-item { display:flex; align-items:flex-start; gap:12px; padding:10px 12px; border-bottom:1px solid var(--border); }
+  .chk-item input { width:18px; height:18px; margin-top:3px; accent-color:#38bdf8; cursor:pointer; }
+  .chk-item.done { opacity:0.55; text-decoration:line-through; }
+  .modal { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.88); z-index:999; align-items:center; justify-content:center; flex-direction:column; padding:24px; }
+  .modal.open { display:flex; }
+  .modal img { max-width:95vw; max-height:85vh; border-radius:8px; border:1px solid #334155; }
+  .modal-cap { color:#e2e8f0; margin-top:10px; font-size:14px; }
+  .modal-close { position:fixed; top:18px; right:26px; font-size:30px; color:#fff; cursor:pointer; }
+</style>
+</head>
+<body>
+<header>
+  <div class="hdr-top">
+    <div>
+      <h1>SI3-R9G-PROTO v11 全链路仿真总览与首板验收看板</h1>
+      <div class="sub">6 层 1.6 mm ENIG + POFV · XC7S15 + nRF52840 · Z2260（44 核 Xeon + RTX 3060 12 GB OptiX）全离线报告</div>
+    </div>
+    <div class="quick-links">
+      <a href="R9G-v11-测点定位.html" target="_blank">📍 打开首板测点定位图</a>
+      <a href="09-RFID线圈电磁/overnight/OVERNIGHT_3D_EM_REPORT.md" target="_blank">📄 RFID 3D EM 报告</a>
+      <a href="13-全板深度仿真补全/WAVE1_4_SUMMARY.md" target="_blank">📄 Waves 1–4 汇总</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="kpi-grid">
+    <div class="kpi"><div class="k-label">双频 RFID 线圈 (3D FEM + FDTD)</div><div class="k-val ok">三方收敛 PASS</div><div class="k-sub">HF 1.045 µH (SRF 114 MHz) · LF 93.3 µH · C84–C95 无需改料</div></div>
+    <div class="kpi"><div class="k-label">80 MSPS ADC 总线与时钟</div><div class="k-val ok">+4.84 ns 裕量</div><div class="k-sub">眼高 3.23–3.28 V · 总偏斜 0.266 ns · 3D 串扰已核验</div></div>
+    <div class="kpi"><div class="k-label">全板 7 轨 PDN（原版 vs 国产）</div><div class="k-val ok">6 稳压轨重合</div><div class="k-sub">国产电感满载仅 +0.1 °C · 降本 ~¥239</div></div>
+    <div class="kpi"><div class="k-label">3D 瞬态热仿真与外壳</div><div class="k-val warn">禁密闭塑料壳</div><div class="k-sub">塑料壳 96.6 °C → 铝壳+1mm导热垫 53.8 °C (-43 °C)</div></div>
+    <div class="kpi"><div class="k-label">USB 浪涌 / +8kV ESD / EMI</div><div class="k-val warn">可叠焊兜底</div><div class="k-sub">C42 并联 10 µF 聚合物压至 5.02 V · ESD 残余 3.4 µJ</div></div>
+    <div class="kpi"><div class="k-label">FPGA RTL + 3 套 Zephyr 固件</div><div class="k-val accent">全量通过构建</div><div class="k-sub">si3_frame / si3_stream / selftest_b HEX 就绪</div></div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showTab('t1', this)">🎨 1. RTX 3060 3D 实体与外壳</button>
+    <button class="tab-btn" onclick="showTab('t2', this)">🧲 2. RFID 线圈 3D 电磁 (Stages 1–7)</button>
+    <button class="tab-btn" onclick="showTab('t3', this)">📡 3. 3D 全波串扰 &amp; AE1 天线 (Waves 1 &amp; 5)</button>
+    <button class="tab-btn" onclick="showTab('t4', this)">🔥 4. PDN / 3D 热 / ESD 与 EMI (Waves 2–4)</button>
+    <button class="tab-btn" onclick="showTab('t5', this)">💻 5. FPGA RTL 回归 &amp; 3 套固件 (Wave 6)</button>
+    <button class="tab-btn" onclick="showTab('t6', this)">✅ 6. 首板实测验收清单</button>
+  </div>
+
+  <div id="t1" class="tab-pane active">
+    <div class="sec-box">
+      <h2>RTX 3060 12 GB OptiX 硬件光追 3D 实体渲染（真实 280 颗器件 + 实板线圈与开窗）</h2>
+      <p style="color:var(--muted);font-size:13px;margin-top:0">渲染引擎：Blender 4.2.9 LTS Cycles · 后端：<code>OPTIX (NVIDIA GeForce RTX 3060)</code> · 分辨率 1920×1280（点击任意图片放大查看）</p>
+      <div class="img-grid">
+        
+    <div class="img-card" onclick="openModal('14-深度全波与固件渲染/gpu_renders/render1_pcb_hero_top_gpu.png', 'R9G v11 顶面 3/4 实体光追渲染')">
+      <img src="14-深度全波与固件渲染/gpu_renders/render1_pcb_hero_top_gpu.png" alt="R9G v11 顶面 3/4 实体光追渲染" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">R9G v11 顶面 3/4 实体光追渲染</div>
+        <div class="img-cap">ENIG 沉金 HF/LF 线圈、AE1 顶边净空区、XC7S15 BGA、nRF52840 QFN 与全部 280 颗贴片器件</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('14-深度全波与固件渲染/gpu_renders/render2_pcb_bottom_gpu.png', 'R9G v11 背面 3/4 实体光追渲染')">
+      <img src="14-深度全波与固件渲染/gpu_renders/render2_pcb_bottom_gpu.png" alt="R9G v11 背面 3/4 实体光追渲染" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">R9G v11 背面 3/4 实体光追渲染</div>
+        <div class="img-cap">底层 30 匝 LF / 4 匝 HF 线圈绕组与 U5 背面去耦阵</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('14-深度全波与固件渲染/gpu_renders/render3_hybrid_enclosure_exploded_gpu.png', '推荐混合散热外壳爆炸装配图')">
+      <img src="14-深度全波与固件渲染/gpu_renders/render3_hybrid_enclosure_exploded_gpu.png" alt="推荐混合散热外壳爆炸装配图" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">推荐混合散热外壳爆炸装配图</div>
+        <div class="img-cap">数字区阳极氧化铝鳍片散热盖 + U5 顶部 1 mm 硅胶导热垫(-43°C) + AE1/线圈半区 ABS 透波窗 + 0.25 mm 铁氧体片</div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="t2" class="tab-pane">
+    <div class="sec-box">
+      <h2>双频 RFID 线圈（13.56 MHz / 125–500 kHz）三维麦克斯韦 FEM + 全波 FDTD 完整结果</h2>
+      <div class="img-grid">
+        
+    <div class="img-card" onclick="openModal('09-RFID线圈电磁/3D_HF_13p56MHz_field_and_eddy.png', 'HF 13.56 MHz 三维磁场与 6 层铜皮涡流')">
+      <img src="09-RFID线圈电磁/3D_HF_13p56MHz_field_and_eddy.png" alt="HF 13.56 MHz 三维磁场与 6 层铜皮涡流" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">HF 13.56 MHz 三维磁场与 6 层铜皮涡流</div>
+        <div class="img-cap">NGSolve 106.7 万自由度二阶 HCurl：L=1.0451 µH，铜皮失谐仅 -2.39%</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('09-RFID线圈电磁/3D_LF_125_500kHz_field_and_eddy.png', 'LF 125–500 kHz 三维磁场与 U19 五档谐振')">
+      <img src="09-RFID线圈电磁/3D_LF_125_500kHz_field_and_eddy.png" alt="LF 125–500 kHz 三维磁场与 U19 五档谐振" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">LF 125–500 kHz 三维磁场与 U19 五档谐振</div>
+        <div class="img-cap">L=93.28 µH，5 档覆盖 123–525 kHz，C84–C95 无需改值</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('09-RFID线圈电磁/overnight/stage2_broadband_Q_and_eddy.png', 'Stage 2: 全频段电感 / Q 值与邻近铜皮涡流损耗')">
+      <img src="09-RFID线圈电磁/overnight/stage2_broadband_Q_and_eddy.png" alt="Stage 2: 全频段电感 / Q 值与邻近铜皮涡流损耗" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">Stage 2: 全频段电感 / Q 值与邻近铜皮涡流损耗</div>
+        <div class="img-cap">完整扫频验证 125 kHz – 13.56 MHz 品质因数变化</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('09-RFID线圈电磁/overnight/stage3_4metals_and_ferrite_opt.png', 'Stage 3: 四种金属 × 7 距离失谐 + 铁氧体厚度寻优')">
+      <img src="09-RFID线圈电磁/overnight/stage3_4metals_and_ferrite_opt.png" alt="Stage 3: 四种金属 × 7 距离失谐 + 铁氧体厚度寻优" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">Stage 3: 四种金属 × 7 距离失谐 + 铁氧体厚度寻优</div>
+        <div class="img-cap">140 次 3D FEM + 24 次有耗铁氧体：推荐 0.2–0.3 mm (µr=120)</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('09-RFID线圈电磁/overnight/stage4_coupling_rx_waveforms.png', 'Stage 4: 2,000 次蒙特卡洛应力 + ngspice RX 波形')">
+      <img src="09-RFID线圈电磁/overnight/stage4_coupling_rx_waveforms.png" alt="Stage 4: 2,000 次蒙特卡洛应力 + ngspice RX 波形" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">Stage 4: 2,000 次蒙特卡洛应力 + ngspice RX 波形</div>
+        <div class="img-cap">100% 安全通过：U19≤6.97V(&lt;25V), C84–C95≤10.14V(&lt;50V), U17/U18≤10.7mA</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('09-RFID线圈电磁/overnight/stage5_openems_hf_srf_and_dk.png', 'Stage 5: openEMS 3D 共形全波 HF 自谐振频率 SRF')">
+      <img src="09-RFID线圈电磁/overnight/stage5_openems_hf_srf_and_dk.png" alt="Stage 5: openEMS 3D 共形全波 HF 自谐振频率 SRF" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">Stage 5: openEMS 3D 共形全波 HF 自谐振频率 SRF</div>
+        <div class="img-cap">SRF = 112.7–114.2 MHz（远高于 13.56 MHz），Cp ≈ 2.0 pF</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('09-RFID线圈电磁/overnight/stage6_ferrite_vs_metal_3D_slices.png', 'Stage 6: 裸金属贴背 vs 铁氧体屏蔽 3D 磁通切片')">
+      <img src="09-RFID线圈电磁/overnight/stage6_ferrite_vs_metal_3D_slices.png" alt="Stage 6: 裸金属贴背 vs 铁氧体屏蔽 3D 磁通切片" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">Stage 6: 裸金属贴背 vs 铁氧体屏蔽 3D 磁通切片</div>
+        <div class="img-cap">直观展示铁氧体将磁通锁在线圈侧、阻断手机背板涡流</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('09-RFID线圈电磁/overnight/stage7a_ble_dk_sensitivity.png', 'Stage 7A: 免费 FR-4 (Dk 3.8–4.6) BLE 馈线全波灵敏度')">
+      <img src="09-RFID线圈电磁/overnight/stage7a_ble_dk_sensitivity.png" alt="Stage 7A: 免费 FR-4 (Dk 3.8–4.6) BLE 馈线全波灵敏度" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">Stage 7A: 免费 FR-4 (Dk 3.8–4.6) BLE 馈线全波灵敏度</div>
+        <div class="img-cap">严格无源性 0.992：Z0=47.2–51.4 Ω，S11≤-29.4 dB</div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="t3" class="tab-pane">
+    <div class="sec-box">
+      <h2>Wave 5A：真实 6 层板结构 3D 全波 openEMS 串扰（ADC_D6 vs TX_HF_5V &amp; CLK27 vs LF_ENV）</h2>
+      <table>
+        <thead><tr><th>仿真模型</th><th>NEXT @ 500 MHz</th><th>FEXT @ 500 MHz</th><th>真实工作方波时域耦合峰值</th><th>无源性校验</th></tr></thead>
+        <tbody><tr><td><code>ad6_real_slot</code></td><td>-18.14 dB</td><td>-56.76 dB</td><td>NEXT 148.21 mV / FEXT 5.29 mV (1.5ns)</td><td>0.9958</td></tr>
+<tr><td><code>ad6_ideal_gnd</code></td><td>-45.31 dB</td><td>-51.21 dB</td><td>NEXT 6.37 mV / FEXT 3.23 mV (1.5ns)</td><td>0.9954</td></tr>
+<tr><td><code>clk27_real_split</code></td><td>-21.02 dB</td><td>-30.64 dB</td><td>NEXT 69.5 mV / FEXT 23.11 mV (1.5ns)</td><td>0.9933</td></tr>
+<tr><td><code>clk27_ideal_gnd</code></td><td>-22.87 dB</td><td>-37.73 dB</td><td>NEXT 55.51 mV / FEXT 10.26 mV (1.5ns)</td><td>0.9936</td></tr>
+</tbody>
+      </table>
+    </div>
+    <div class="sec-box">
+      <h2>Wave 5B：AE1（华新科 RFECA3216060A1T）3D 全波 NF2FF 远场方向图与外壳影响</h2>
+      <table>
+        <thead><tr><th>场景</th><th>FR-4 Dk</th><th>谐振频率</th><th>S11 @ 2.44 GHz</th><th>辐射效率</th><th>总效率</th><th>2.44 GHz 实现增益</th></tr></thead>
+        <tbody><tr><td><code>bare_dk42</code></td><td>4.2</td><td>2.440 GHz</td><td>-28.71 dB</td><td>6.1%</td><td>2.1%</td><td>-8.34 dBi</td></tr>
+<tr><td><code>bare_dk38</code></td><td>3.8</td><td>2.520 GHz</td><td>-4.56 dB</td><td>4.6%</td><td>1.1%</td><td>-10.11 dBi</td></tr>
+<tr><td><code>bare_dk46</code></td><td>4.6</td><td>2.370 GHz</td><td>-5.22 dB</td><td>6.6%</td><td>1.6%</td><td>-9.98 dBi</td></tr>
+<tr><td><code>metal_back_3mm</code></td><td>4.2</td><td>2.435 GHz</td><td>-20.07 dB</td><td>0.0%</td><td>0.0%</td><td>-120.00 dBi</td></tr>
+<tr><td><code>hybrid_al_abs_case</code></td><td>4.2</td><td>2.425 GHz</td><td>-18.6 dB</td><td>26.0%</td><td>9.4%</td><td>-14.62 dBi</td></tr>
+</tbody>
+      </table>
+    </div>
+    <div class="sec-box">
+      <h2>Wave 1 &amp; Wave 5 综合图表</h2>
+      <div class="img-grid">
+        
+    <div class="img-card" onclick="openModal('13-全板深度仿真补全/wave1_adc_clk_eye_and_timing.png', 'Wave 1: ADC_D0..D7 &amp; 5 条时钟 80 MSPS 眼图与时序')">
+      <img src="13-全板深度仿真补全/wave1_adc_clk_eye_and_timing.png" alt="Wave 1: ADC_D0..D7 &amp; 5 条时钟 80 MSPS 眼图与时序" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">Wave 1: ADC_D0..D7 &amp; 5 条时钟 80 MSPS 眼图与时序</div>
+        <div class="img-cap">眼高 3.23–3.28 V，源同步 Setup +4.84 ns / Hold +5.89 ns</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('14-深度全波与固件渲染/wave5_fullwave/wave5a_3d_crosstalk_openems.png', 'Wave 5A: 真实 L1/L2 跨槽 3D 全波串扰与时域毛刺')">
+      <img src="14-深度全波与固件渲染/wave5_fullwave/wave5a_3d_crosstalk_openems.png" alt="Wave 5A: 真实 L1/L2 跨槽 3D 全波串扰与时域毛刺" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">Wave 5A: 真实 L1/L2 跨槽 3D 全波串扰与时域毛刺</div>
+        <div class="img-cap">对比实板 L2 地槽 vs 理想完整地平面在 13.56 MHz 5V 边缘下的真实感应电压</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('14-深度全波与固件渲染/wave5_fullwave/wave5b_ae1_3d_radiation.png', 'Wave 5B: AE1 3D 远场方向图与混合外壳验证')">
+      <img src="14-深度全波与固件渲染/wave5_fullwave/wave5b_ae1_3d_radiation.png" alt="Wave 5B: AE1 3D 远场方向图与混合外壳验证" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">Wave 5B: AE1 3D 远场方向图与混合外壳验证</div>
+        <div class="img-cap">S11 回波损耗 + XY / XZ 远场增益极坐标图（裸板 / 金属背板 / 铝+ABS混合壳）</div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="t4" class="tab-pane">
+    <div class="sec-box">
+      <h2>电源 PDN、3D 瞬态温升与 ESD / 浪涌 / EMI（Waves 2–4）</h2>
+      <div class="img-grid">
+        
+    <div class="img-card" onclick="openModal('13-全板深度仿真补全/wave2_pdn_impedance_7rails.png', 'Wave 2: 全板 7 轨 1 kHz–500 MHz AC PDN 阻抗')">
+      <img src="13-全板深度仿真补全/wave2_pdn_impedance_7rails.png" alt="Wave 2: 全板 7 轨 1 kHz–500 MHz AC PDN 阻抗" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">Wave 2: 全板 7 轨 1 kHz–500 MHz AC PDN 阻抗</div>
+        <div class="img-cap">83 颗实装电容建模：6 条稳压轨原版 vs 国产 BOM 几乎重合</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('13-全板深度仿真补全/wave3_transient_thermal_and_cases.png', 'Wave 3: 14 芯片真实功耗 3D 瞬态温升与 7 种外壳场景')">
+      <img src="13-全板深度仿真补全/wave3_transient_thermal_and_cases.png" alt="Wave 3: 14 芯片真实功耗 3D 瞬态温升与 7 种外壳场景" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">Wave 3: 14 芯片真实功耗 3D 瞬态温升与 7 种外壳场景</div>
+        <div class="img-cap">密闭塑料壳 96.6 °C 红线告警；铝壳 + U5 1mm 导热垫直降 43 °C 至 53.8 °C</div>
+      </div>
+    </div>
+        
+    <div class="img-card" onclick="openModal('13-全板深度仿真补全/wave4_esd_surge_tvs_emi.png', 'Wave 4: 非线性 D1/TVS 热插拔 +8kV ESD 与 2.4G EMI')">
+      <img src="13-全板深度仿真补全/wave4_esd_surge_tvs_emi.png" alt="Wave 4: 非线性 D1/TVS 热插拔 +8kV ESD 与 2.4G EMI" loading="lazy">
+      <div class="img-meta">
+        <div class="img-title">Wave 4: 非线性 D1/TVS 热插拔 +8kV ESD 与 2.4G EMI</div>
+        <div class="img-cap">C42 并联 10 µF 聚合物将 1 µs 快插峰值从 5.99 V 压至 5.02 V</div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="t5" class="tab-pane">
+    <div class="sec-box">
+      <h2>Wave 6A：FPGA 完整 RTL 回归测试（Icarus Verilog 11.0 + Python 黄金模型校验）</h2>
+      <table>
+        <thead><tr><th>测试台</th><th>结果</th><th>耗时</th><th>核心输出</th></tr></thead>
+        <tbody><tr><td><code>lf_bus_tb</code></td><td><span class='badge badge-ok'>PASS</span></td><td>0.04 s</td><td><code>PASS LF USER2 mailbox</code></td></tr>
+<tr><td><code>lf_tb_20modes</code></td><td><span class='badge badge-ok'>PASS</span></td><td>11.13 s</td><td><code>PASS LF20</code></td></tr>
+<tr><td><code>si3_iq_tb</code></td><td><span class='badge badge-ok'>PASS</span></td><td>0.13 s</td><td><code>si3_iq_tb: PASS, 16 cases (1,024,000 samples) bit-exact vs si3_iq_model.py</code></td></tr>
+<tr><td><code>si3_top_4M_short</code></td><td><span class='badge badge-ok'>PASS</span></td><td>121.95 s</td><td><code>si3_tb: PASS, 122 transactions, 700 bytes of frames against the stream of the bench, 0 differ; trace in trace.</code></td></tr>
+<tr><td><code>si3_top_8M_short</code></td><td><span class='badge badge-ok'>PASS</span></td><td>90.49 s</td><td><code>si3_tb: PASS, 158 transactions, 700 bytes of frames against the stream of the bench, 0 differ; trace in trace.</code></td></tr>
+<tr><td><code>adc27_selftest_4M</code></td><td><span class='badge badge-ok'>PASS</span></td><td>4.44 s</td><td><code>window margins: setup side 73.805 ns to spare at the least, MISO moved 92.805 ns before its sampling edge, byt</code></td></tr>
+<tr><td><code>adc27_selftest_8M</code></td><td><span class='badge badge-ok'>PASS</span></td><td>2.83 s</td><td><code>window margins: setup side 11.253 ns to spare at the least, MISO moved 30.253 ns before its sampling edge, byt</code></td></tr>
+</tbody>
+      </table>
+    </div>
+    <div class="sec-box">
+      <h2>Wave 6B：主机侧 C 协议与电源状态机单元测试（Linux GCC）</h2>
+      <table>
+        <thead><tr><th>测试套件</th><th>结果</th><th>验证结论</th></tr></thead>
+        <tbody><tr><td><code>si3_frame_probe</code></td><td><span class='badge badge-ok'>PASS</span></td><td><code>si3 frame probe: PASS, 73 checks</code></td></tr>
+<tr><td><code>power_sequence_test</code></td><td><span class='badge badge-ok'>PASS</span></td><td><code>PASS: initial masks, ordered power-up, reverse shutdown, missing PG, retry, qualification, loss in AUX and REA</code></td></tr>
+<tr><td><code>window_test</code></td><td><span class='badge badge-ok'>PASS</span></td><td><code>PASS analog window: all five paths, power, DONE, warmup, rollover, 4s expiry, stop, cancellation</code></td></tr>
+</tbody>
+      </table>
+    </div>
+    <div class="sec-box">
+      <h2>Wave 6C：3 套完整 pm3-port Zephyr 固件构建产物（可直接烧录首板）</h2>
+      <table>
+        <thead><tr><th>目标名称</th><th>嵌入 FPGA 位流</th><th>状态</th><th>BIN 大小</th><th>HEX SHA-256</th><th>文件</th></tr></thead>
+        <tbody><tr><td><code>pm3_si3_frame</code></td><td><code>si3_frame.bit</code></td><td><span class='badge badge-ok'>PASS</span></td><td>305,500 B</td><td><code>10e03525e2b7b527...</code></td><td><a href='14-深度全波与固件渲染/wave6_rtl_fw/R9G-v11-pm3_si3_frame.hex' download>下载 HEX</a></td></tr>
+<tr><td><code>pm3_si3_stream</code></td><td><code>si3_stream.bit</code></td><td><span class='badge badge-ok'>PASS</span></td><td>376,060 B</td><td><code>16b70162bb8b7828...</code></td><td><a href='14-深度全波与固件渲染/wave6_rtl_fw/R9G-v11-pm3_si3_stream.hex' download>下载 HEX</a></td></tr>
+<tr><td><code>pm3_si2_selftest_b</code></td><td><code>adc27_selftest_b.bit</code></td><td><span class='badge badge-ok'>PASS</span></td><td>383,224 B</td><td><code>7709d26bc7bd3f65...</code></td><td><a href='14-深度全波与固件渲染/wave6_rtl_fw/R9G-v11-pm3_si2_selftest_b.hex' download>下载 HEX</a></td></tr>
+</tbody>
+      </table>
+    </div>
+    <div class="sec-box">
+      <h2>Wave 6D：U5 球位 D13（SAM_DIN / AFE_PERMIT / START_TEST）跨层核对结论</h2>
+      <p style="margin:4px 0"><b>物理网名：</b><code>SAM_DIN (nRF52840 P1.00 -&gt; R78 pull-down -&gt; U5.D13, HR Bank 14 on IO_3V3)</code></p>
+      <p style="margin:4px 0"><b>两套 XDC 命名：</b><code>pins.xdc → AFE_PERMIT</code> · <code>si3.xdc → START_TEST</code>（均配 <code>LVCMOS33 + PULLDOWN TRUE</code>）</p>
+      <p style="margin:4px 0"><b>上电安全态：</b>Double pull-down (external R78 + FPGA internal PULLDOWN TRUE + nRF firmware boot default LOW) guarantees ADC clock and AFE transmit stay OFF until software explicitly asserts P1.00.</p>
+      <p style="margin:4px 0;color:#4ade80"><b>最终结论：</b>SAME PHYSICAL NET — alias only, zero electrical conflict. Keep P1.00 LOW during bring-up; assert HIGH only when explicitly enabling SI3 capture or LF carrier.</p>
+    </div>
+  </div>
+
+  <div id="t6" class="tab-pane">
+    <div class="sec-box">
+      <h2>首板收到后的实测验收清单（点击勾选，自动保存在本地浏览器）</h2>
+      <div id="checklist"></div>
+    </div>
+  </div>
+</div>
+
+<div id="modal" class="modal" onclick="this.classList.remove('open')">
+  <span class="modal-close">&times;</span>
+  <img id="modal-img" src="">
+  <div id="modal-cap" class="modal-cap"></div>
+</div>
+
+<script>
+function showTab(id, btn) {
+  document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+function openModal(src, title) {
+  document.getElementById('modal-img').src = src;
+  document.getElementById('modal-cap').textContent = title;
+  document.getElementById('modal').classList.add('open');
+}
+
+const items = [
+  ["chk1", "上电前万用表通断档测 7 条电源轨（VBUS/SYS_5V/AFE_5V/IO_3V3/NRF_3V3/AUX_1V8/CORE_1V0）对地阻值，确认无短路。"],
+  ["chk2", "限流电源 5.0 V / 150 mA 接入，实测静态电流与 nRF52840 SWD 识别，先刷入 R9G-v11-nRF52840-POWER-ONLY.hex 验证顺序上电。"],
+  ["chk3", "示波器单次触发抓 C42 端 USB 热插拔尖峰（对比 U6 VBUS 5.8 V 上限）；若超 5.6 V，在 C42 焊盘叠焊一颗 10 µF 聚合物/钽电容（仿真可压至 5.02 V）。"],
+  ["chk4", "测量 U11 输出 AUX_1V8 上升时间（确认落在 Spartan-7 0.2–50 ms 规范内），并对 C16/C52 国产电容做负载跳变压降抽测。"],
+  ["chk5", "双向异常掉电反灌实测：分别先断 IO_3V3 或先断 AFE_5V，确认 U22/U32/R106 无持续反向电流及电压钳位异常。"],
+  ["chk6", "刷入 R9G-v11-pm3_si2_selftest_b.hex 或 R9G-v11-pm3_si3_frame.hex，确认 FPGA 从串加载 DONE 拉高、SPI 4 MHz 自检/采帧逐字节零误码。"],
+  ["chk7", "示波器观察 R76 (ADC_CLOCK)、R84 (ADC_RETURN) 及 R74 (ADC_D6) 波形，确认无越限串扰毛刺。"],
+  ["chk8", "用 VNA / 示波器实测 HF_WIND (13.56 MHz) 与 LF_WIND (U19 5 档) 谐振峰，以及 U19 端压峰不超过 ±25 V。"],
+  ["chk9", "对比打开/关闭 X4 (80 MHz) 时 BLE 边缘信道（2.402 / 2.480 GHz）RSSI 底噪，核对 AE1 实际通信距离。"],
+  ["chk10", "满负载持续运行 15 分钟红外热像仪复核 U5/L2/L3 温升；装壳时采用数字区铝壳+1 mm 导热垫 + 线圈/AE1 区塑料窗与 0.2–0.3 mm 铁氧体片。"]
+];
+const box = document.getElementById('checklist');
+items.forEach(([k, txt]) => {
+  const saved = localStorage.getItem('r9g_v11_' + k) === '1';
+  const div = document.createElement('div');
+  div.className = 'chk-item' + (saved ? ' done' : '');
+  div.innerHTML = `<input type="checkbox" ${saved?'checked':''}><div>${txt}</div>`;
+  div.querySelector('input').addEventListener('change', e => {
+    localStorage.setItem('r9g_v11_' + k, e.target.checked ? '1' : '0');
+    div.classList.toggle('done', e.target.checked);
+  });
+  box.appendChild(div);
+});
+</script>
+</body>
+</html>

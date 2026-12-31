@@ -37,8 +37,21 @@
 //   * whether more data follows is a flag next to the count of bytes served;
 //   * every register has its own enable, decoded from the slot and the bit
 //     count while the byte is still coming in.
+//
+// The continuous receive path (si3_stream_port.sv) is a second protocol on
+// the same lines. The synchronizers of the three lines and the output
+// register are here and shared: this port sends the status in the first byte
+// of every transaction, whatever the command byte turns out to be, and keeps
+// out of the way from the second byte of one of its transactions on. The
+// commands of the stream are not commands here: they change nothing below.
 module si3_frame_port #(parameter [7:0] VERSION=8'h02)(
     input wire fast,running,sck,mosi,cs_n,output wire miso,
+    // the three lines as synchronized here, for the stream port
+    output wire synced,rise,fall,mosi_synced,
+    // the reply of the stream port to the output register: `stream_own` that
+    // a byte of its transaction is on the line or begins at the coming
+    // falling edge of SCK, `stream_bit` the bit for that edge
+    input wire stream_own,stream_bit,
     output reg want=0,input wire frozen,input wire [7:0] frame_count,
     input wire [7:0] frame_data,output reg [13:0] read_addr=0
 );
@@ -52,9 +65,13 @@ module si3_frame_port #(parameter [7:0] VERSION=8'h02)(
     reg sck_seen=0;
     always @(posedge fast) sck_seen<=sck_sync[2];
     wire sck_rise=sck_sync[2]&~sck_seen,sck_fall=~sck_sync[2]&sck_seen,selected=~cs_sync[2];
+    assign rise=sck_rise;
+    assign fall=sck_fall;
     reg was_selected=0;
     always @(posedge fast) was_selected<=selected;
     wire deselect=was_selected&&!selected; // the cycle CS_N is seen high again
+    assign synced=selected;
+    assign mosi_synced=mosi_sync[2];
 
     reg capture_refused=0;
     wire [7:0] status={want&&!frozen,capture_refused,running,frozen,4'b0000};
@@ -62,7 +79,14 @@ module si3_frame_port #(parameter [7:0] VERSION=8'h02)(
     reg [31:0] status_word=0;
     always @(posedge fast) status_word<={status,24'b0};
 
-    // The output register sits in the IOB: MISO leaves the pad with no logic behind it
+    // The output register sits in the IOB: MISO leaves the pad with no logic
+    // behind it, through one lookup table. In a transaction of the stream
+    // port the bit on the line is the bit the stream port has ready, taken at
+    // the falling edges of SCK and nowhere else, and held in between, so that
+    // the line never moves at a rising edge; otherwise it is the top bit of
+    // the shift register here, every clock, and low with no transaction. The
+    // paths are registers and that one table: the bit of the stream port
+    // comes the length of the port in the clock of the falling edge.
     (* IOB="TRUE" *) reg miso_bit=0;
     assign miso=miso_bit;
 
@@ -196,7 +220,9 @@ module si3_frame_port #(parameter [7:0] VERSION=8'h02)(
         if (loading) begin shifted<=reply;loading<=0;end
         else if (sck_fall&&fall_shift) shifted<={shifted[30:0],1'b0};
         else if (!selected) shifted<=status_word; // the first byte of the next transaction
-        miso_bit<=selected&shifted[31];
+        // The output register: see the comment above it
+        if (!selected) miso_bit<=0;
+        else miso_bit<=stream_own?(sck_fall?stream_bit:miso_bit):shifted[31];
     end
 
     // CAPTURE and CANCEL run at the end of their transaction, and only when the

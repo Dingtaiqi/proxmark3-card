@@ -1,0 +1,39 @@
+{
+  "hand_loading": {
+    "z_2mm": {
+      "HF_13.56MHz": {
+        "dL_pct": -2.392,
+        "dR_tissue_ohm": 0.090109,
+        "dR_total_rec_ohm": 0.1109
+      },
+      "LF_125kHz": {
+        "dL_pct": -0.86,
+        "dR_tissue_ohm": 0.000781,
+        "dR_total_rec_ohm": 0.21233
+      },
+      "LF_500kHz": {
+        "dL_pct": -1.052,
+        "dR_tissue_ohm": 0.012528,
+        "dR_total_rec_ohm": 0.4757
+      }
+    },
+    "z_5mm": {
+      "HF_13.56MHz": {
+        "dL_pct": -2.511,
+        "dR_tissue_ohm": 0.053942,
+        "dR_total_rec_ohm": 0.07589
+      },
+      "LF_125kHz": {
+        "dL_pct": -0.857,
+        "dR_tissue_ohm": 0.000461,
+        "dR_total_rec_ohm": 0.21501
+      },
+      "LF_500kHz": {
+        "dL_pct": -1.052,
+        "dR_tissue_ohm": 0.007395,
+        "dR_total_rec_ohm": 0.47814
+      }
+    }
+  },
+  "mutual_under_metal": {}
+}

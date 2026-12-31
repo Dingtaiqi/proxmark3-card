@@ -1,0 +1,37 @@
+﻿case,region,steps,step_cap,elapsed_s,threads,last_reported_dB,status,mesh_sha256,command_in_independent_folder
+ck3Cut25,时钟区,85000,85000,3844.08,4,-25.11,步数上限，仅作敏感性对照,6f8a6b371c324a752b946b3dc1b941dec5837c72e38ab036c804b897d5320a1f,python3 code/clock_window.py ck3Cut25 gerber 0.025 4 0
+ck3Cut40,时钟区,85000,85000,2342.14,4,-46.57,步数上限，仅作敏感性对照,cdad7d97b7d032811df65e6e63d408cad512e8f395eccd8d68223fa08c2d9a77,python3 code/clock_window.py ck3Cut40 gerber 0.04 4 0
+ck3Plane25,时钟区,85000,85000,3182.27,5,-39.86,步数上限，仅作敏感性对照,805825caa31b979855186392aca76114f8561fa804cad03300717e90766798ab,python3 code/clock_window.py ck3Plane25 plane 0.025 5 0
+ck3Plane40,时钟区,85000,85000,2346.73,4,-55.81,步数上限，仅作敏感性对照,12d28c22acad7be84ea142a60286c0c77f523275a39d821a562568e4b0a87614,python3 code/clock_window.py ck3Plane40 plane 0.04 4 0
+ckBandCut25,时钟区,103630,150000,3300.94,5,-60.01,达到能量条件,6025dbab2ee79fbf1b2070cc47576d931d90b8ed034cf3604335d8f580b9030e,python3 code/clock_window.py ckBandCut25 gerber 0.025 5 2
+ckBandCut40,时钟区,40656,150000,1057.46,4,-60.03,达到能量条件,ec8eb172a088b91cc33457b6ec958f95294f90d3f3daeee3e589d54a58a0f41a,python3 code/clock_window.py ckBandCut40 gerber 0.04 4 2
+ckBandLargeCut,时钟区,42064,99000,1028.49,10,-60.04,达到能量条件,c1bfd3720bfbd1935940f819ae35c9b2509c88045f9820bc96455e5a149acd67,python3 code/window_trial.py ckBandLargeCut gerber 0.04 10 2
+ckBandLargePlane,时钟区,32032,99000,688.19,12,-60.11,达到能量条件,53cdf50aee7f9d68c031b70b2fa5b13762a729a458da3f36720e0ab729e8db2c,python3 code/window_trial.py ckBandLargePlane plane 0.04 12 2
+ckBandPlane25,时钟区,42657,150000,1499.87,5,-60.2,达到能量条件,6a4919002908d50dfaf5799508e6f6340b4c2fce7348704b7534ed1284ca5106,python3 code/clock_window.py ckBandPlane25 plane 0.025 5 2
+ckBandPlane40,时钟区,30096,150000,817.1,4,-60.24,达到能量条件,ad4326dfcbad16267833b6e540c3e02ddb5b29b4d00906ebf9e8d8af5248afb4,python3 code/clock_window.py ckBandPlane40 plane 0.04 4 2
+ckCut25,时钟区,85000,85000,3178.59,5,-39.66,步数上限，仅作敏感性对照,6f8a6b371c324a752b946b3dc1b941dec5837c72e38ab036c804b897d5320a1f,python3 code/clock_window.py ckCut25 gerber 0.025 5 0
+ckCut40,时钟区,85000,85000,2471.96,4,-26.05,步数上限，仅作敏感性对照,cdad7d97b7d032811df65e6e63d408cad512e8f395eccd8d68223fa08c2d9a77,python3 code/clock_window.py ckCut40 gerber 0.04 4 0
+ckPlane25,时钟区,85000,85000,3088.23,5,-56.4,步数上限，仅作敏感性对照,805825caa31b979855186392aca76114f8561fa804cad03300717e90766798ab,python3 code/clock_window.py ckPlane25 plane 0.025 5 0
+ckPlane40,时钟区,58875,85000,1639.16,4,-60.06,达到能量条件,12d28c22acad7be84ea142a60286c0c77f523275a39d821a562568e4b0a87614,python3 code/clock_window.py ckPlane40 plane 0.04 4 0
+ckRcut25,时钟区,85000,85000,2600.28,6,-40.14,步数上限，仅作敏感性对照,6025dbab2ee79fbf1b2070cc47576d931d90b8ed034cf3604335d8f580b9030e,python3 code/clock_window.py ckRcut25 gerber 0.025 6 2
+ckRcut40,时钟区,85000,85000,2355.71,4,-25.71,步数上限，仅作敏感性对照,ec8eb172a088b91cc33457b6ec958f95294f90d3f3daeee3e589d54a58a0f41a,python3 code/clock_window.py ckRcut40 gerber 0.04 4 2
+ckRplane25,时钟区,85000,85000,2975.6,5,-56.42,步数上限，仅作敏感性对照,6a4919002908d50dfaf5799508e6f6340b4c2fce7348704b7534ed1284ca5106,python3 code/clock_window.py ckRplane25 plane 0.025 5 2
+ckRplane40,时钟区,63375,85000,1790.73,4,-60.28,达到能量条件,ad4326dfcbad16267833b6e540c3e02ddb5b29b4d00906ebf9e8d8af5248afb4,python3 code/clock_window.py ckRplane40 plane 0.04 4 2
+cavity05,空腔,9200,9200,12.69,8,-0.1,校验解析频率,3b6a322c65555c18f963f6713c9bf92747bfbdad8b99b28e5ea76f1fc30a2db8,python3 code/cavity.py cavity05 0.5 9200 8
+cavity1,空腔,4600,4600,1.82601,4,,校验解析频率,02dea63a03aa24d4ffc269047f418d0bb5515adbadd8d58147a62e382db3ead0,python3 code/cavity.py cavity1 1.0 4600 4
+device45,器件侧,22000,22000,147.23,16,-15.67,步数上限，仅作敏感性对照,f75ec8709172ff65040109be5bef0a48daae1dd488b8bfa5dced5ab59099c0a2,python3 code/coupon.py device45 device 0.045 4.2 A 2.0 0 16 22000
+feed35,馈线,26000,26000,140.28,14,-5.0,步数上限，仅作敏感性对照,2c97e0e759a6fe6e43f3dfb46d6174fcda878bcd20f2f98a4a58eb33831348df,python3 code/coupon.py feed35 feed 0.035 4.2 0.8 2.0 0 14 26000
+pconA30,连接器侧,27142,45000,1489.63,4,-60.02,达到能量条件,9f8d3efec7456ca0525ce08962bbefc035bc98be28569f756890a1762a23205f,python3 code/coupon.py pconA30 connector 0.03 4.2 A 2.0 0 4 45000
+pconA40,连接器侧,13000,13000,341.92,6,-53.85,步数上限，仅作敏感性对照,c3034bc902eb5c8fcb08c9fc2dda07a4b9de6dc10a976a1226e81fa39184530b,python3 code/coupon.py pconA40 connector 0.04 4.2 A 2.0 0 6 13000
+pconB30,连接器侧,26732,45000,1434.14,4,-60.01,达到能量条件,eae1dcf554ae5f07b2e1456c2b7eab37c631d6ce7af9d26e8608966670274ed8,python3 code/coupon.py pconB30 connector 0.03 4.2 B 2.0 0 4 45000
+pconB40,连接器侧,13000,13000,334.08,6,-55.46,步数上限，仅作敏感性对照,e8b8eb679b52ed55a7ed2f7c807569fd1b7cd39e8493b9c8b2ab5f8b8014669c,python3 code/coupon.py pconB40 connector 0.04 4.2 B 2.0 0 6 13000
+pdev30,器件侧,24190,40000,1157.33,4,-60.05,达到能量条件,31e7e6cde7463e0fc6c76b4dd1fe55dc4e5e015200e5ceadad0047be3ca6cdd0,python3 code/coupon.py pdev30 device 0.03 4.2 A 2.0 0 4 40000
+pdev40,器件侧,13000,13000,334.29,5,-56.54,步数上限，仅作敏感性对照,f4a73eb99a0d5ce7cf6a2dbec1f387dd137500bf495fbd6ab3fd9ffdeac39274,python3 code/coupon.py pdev40 device 0.04 4.2 A 2.0 0 5 13000
+pdevRev,器件侧,20163,35000,647.25,4,-60.01,达到能量条件,cbb7daa8ecd57d029980d13854211f0e8644736c480dac6380ee184f4547b577,python3 code/coupon.py pdevRev device 0.04 4.2 A 2.0 1 4 35000
+pf9cap25,馈线,99384,180000,3165.83,6,-60.02,达到能量条件,530823400abf3302007acdac95dbe46fb82830ee78dd01f87fcde2cf426e5f49,python3 code/coupon.py pf9cap25 feed 0.025 4.2 0.8 2.0 0 6 180000
+pf9cap35,馈线,58692,130000,1124.61,4,-60.01,达到能量条件,31c8d2159ff7bd53402e87ea2c8fc6865195694edd25f661f1af95a16d1ccf55,python3 code/coupon.py pf9cap35 feed 0.035 4.2 0.8 2.0 0 4 130000
+pf9open25,馈线,102090,180000,2413.4,6,-60.02,达到能量条件,ea2beef1755fa1433d431f61d3c1f26205042f666a6fceab4415fff4c403df17,python3 code/coupon.py pf9open25 feed 0.025 4.2 off 2.0 0 6 180000
+pf9open35,馈线,59933,130000,1153.94,4,-60.01,达到能量条件,ca174588fa175d9821515daa8d1fd9899e832122c8f54702f4f26d7c19823bc8,python3 code/coupon.py pf9open35 feed 0.035 4.2 off 2.0 0 4 130000
+pfeed25,馈线,60000,60000,2222.76,3,-59.79,步数上限，仅作敏感性对照,530823400abf3302007acdac95dbe46fb82830ee78dd01f87fcde2cf426e5f49,python3 code/coupon.py pfeed25 feed 0.025 4.2 0.8 2.0 0 3 60000
+pfeed35,馈线,15000,15000,221.13,5,-50.31,步数上限，仅作敏感性对照,31c8d2159ff7bd53402e87ea2c8fc6865195694edd25f661f1af95a16d1ccf55,python3 code/coupon.py pfeed35 feed 0.035 4.2 0.8 2.0 0 5 15000
+pfeedBare,馈线,40000,40000,1452.4,3,-54.09,步数上限，仅作敏感性对照,ea2beef1755fa1433d431f61d3c1f26205042f666a6fceab4415fff4c403df17,python3 code/coupon.py pfeedBare feed 0.025 4.2 off 2.0 0 3 40000

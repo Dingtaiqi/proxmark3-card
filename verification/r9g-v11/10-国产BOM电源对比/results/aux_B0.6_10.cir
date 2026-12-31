@@ -1,0 +1,43 @@
+AUX RC voltage ramp and short hold-up. step B0.6_10
+.options method=gear maxord=2 reltol=1e-6 abstol=1e-10 itl4=500
+Vcmd cmd 0 DC 0 PWL(0 0 1.128m 1.8024048096192384 3m 1.8024048096192384)
+Vsw sw 0 DC 1 PWL(0 1 1999.989u 1 1999.991u 0 3m 0)
+Shold cmd src sw 0 Sx
+.model Sx sw(ron=.0001 roff=1e9 vt=.5 vh=0)
+Iheld 0 src DC 0 PWL(0 0 1.6m 0 1.7m 0.1 3m 0.1)
+Iload n0 0 DC 0 PWL(0 0 1.6m 0 1.7m 0.1 2m 0.1 2001u 0.448 3m 0.448)
+Gr0 src n0 src n0 1.625867317686
+Gr1 src n1 src n1 35.45538565725
+Gt1t0 n1 n0 n1 n0 0.6737939993387
+Gr2 src n2 src n2 2.718389801953
+Gt2t0 n2 n0 n2 n0 11.55538711921
+Gt2t1 n2 n1 n2 n1 0.9912736267093
+Gr3 src n3 src n3 3.428139903476
+Gt3t0 n3 n0 n3 n0 14.58859109914
+Gt3t1 n3 n1 n3 n1 1.237590587993
+Gt3t2 n3 n2 n3 n2 26.83281380634
+Gr4 src n4 src n4 -0.1223393086999
+Gt4t0 n4 n0 n4 n0 17.90011642746
+Gt4t1 n4 n1 n4 n1 -0.06099069731026
+Gt4t2 n4 n2 n4 n2 -0.903815940371
+Gt4t3 n4 n3 n4 n3 -1.14696228695
+Gr5 src n5 src n5 1.504747992214
+Gt5t0 n5 n0 n5 n0 6.544991879581
+Gt5t1 n5 n1 n5 n1 0.5585697837195
+Gt5t2 n5 n2 n5 n2 14.98529668033
+Gt5t3 n5 n3 n5 n3 14.34483612891
+Gt5t4 n5 n4 n5 n4 -0.4892788929581
+C52 n1 0 13.2u
+C16 n2 0 28.2u
+C17 n3 0 2.88281389805u
+C18 n4 0 0.3995u
+C19 n5 0 0.3995u
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=13
+tran .2u 2010u 0 .3u
+wrdata o.dat v(cmd) v(src) v(n0) v(n1) v(n2) v(n4) i(Vcmd)
+quit
+.endc
+.end

@@ -1,0 +1,12 @@
+{
+  "gpu_backend": "OPTIX (NVIDIA GeForce RTX 3060)",
+  "resolution": "1920x1280",
+  "samples": 96,
+  "components_rendered": 280,
+  "total_time_s": 62.1,
+  "renders": [
+    "render1_pcb_hero_top_gpu.png",
+    "render2_pcb_bottom_gpu.png",
+    "render3_hybrid_enclosure_exploded_gpu.png"
+  ]
+}

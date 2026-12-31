@@ -1,0 +1,129 @@
+{
+  "R_AUX_mohm": 97.57135655872368,
+  "V_AUX": [
+    1.764369654253562,
+    1.8024048096192384,
+    1.8590273922620013
+  ],
+  "taux_90": [
+    0.8611071428571428,
+    1.0151999999999999,
+    1.3324500000000001
+  ],
+  "dc_test": [
+    {
+      "test": "equal",
+      "total_A": 0.448,
+      "receiver": "U10",
+      "temperature_C": 20,
+      "assumed_switch_mohm": 28.2,
+      "Vbus_drop_mV": 11.805045198965372,
+      "switch_mV": 12.6336,
+      "system_conductor_mV": 56.65369955479469,
+      "return_mV": 1.0278983904330576,
+      "total_mV": 82.12024314419313,
+      "drop_power_all_mW": 36.84734346786335
+    },
+    {
+      "test": "equal",
+      "total_A": 0.448,
+      "receiver": "U11",
+      "temperature_C": 20,
+      "assumed_switch_mohm": 28.2,
+      "Vbus_drop_mV": 11.805045198965372,
+      "switch_mV": 12.6336,
+      "system_conductor_mV": 65.84169530080148,
+      "return_mV": 1.3684009666630372,
+      "total_mV": 91.64874146642988,
+      "drop_power_all_mW": 36.84734346786335
+    },
+    {
+      "test": "equal",
+      "total_A": 0.448,
+      "receiver": "U12",
+      "temperature_C": 20,
+      "assumed_switch_mohm": 28.2,
+      "Vbus_drop_mV": 11.805045198965372,
+      "switch_mV": 12.6336,
+      "system_conductor_mV": 64.94116257652296,
+      "return_mV": 1.0488888542479362,
+      "total_mV": 90.42869662973627,
+      "drop_power_all_mW": 36.84734346786335
+    },
+    {
+      "test": "equal",
+      "total_A": 0.448,
+      "receiver": "U13",
+      "temperature_C": 20,
+      "assumed_switch_mohm": 28.2,
+      "Vbus_drop_mV": 11.805045198965372,
+      "switch_mV": 12.6336,
+      "system_conductor_mV": 39.45002486099743,
+      "return_mV": 0.9077868056006271,
+      "total_mV": 64.79645686556343,
+      "drop_power_all_mW": 36.84734346786335
+    },
+    {
+      "test": "U10_only",
+      "total_A": 0.448,
+      "receiver": "U10",
+      "temperature_C": 20,
+      "assumed_switch_mohm": 28.2,
+      "Vbus_drop_mV": 11.805045198965372,
+      "switch_mV": 12.6336,
+      "system_conductor_mV": 62.66316225572995,
+      "return_mV": 1.3942245913166538,
+      "total_mV": 88.49603204601198,
+      "drop_power_all_mW": 39.646222356613364
+    },
+    {
+      "test": "U11_only",
+      "total_A": 0.448,
+      "receiver": "U11",
+      "temperature_C": 20,
+      "assumed_switch_mohm": 28.2,
+      "Vbus_drop_mV": 11.805045198965372,
+      "switch_mV": 12.6336,
+      "system_conductor_mV": 83.73829853182232,
+      "return_mV": 2.786730826697398,
+      "total_mV": 110.96367455748509,
+      "drop_power_all_mW": 49.71172620175332
+    },
+    {
+      "test": "U12_only",
+      "total_A": 0.448,
+      "receiver": "U12",
+      "temperature_C": 20,
+      "assumed_switch_mohm": 28.2,
+      "Vbus_drop_mV": 11.805045198965372,
+      "switch_mV": 12.6336,
+      "system_conductor_mV": 80.13616762710141,
+      "return_mV": 1.460378470566671,
+      "total_mV": 106.03519129663347,
+      "drop_power_all_mW": 47.5037657008918
+    },
+    {
+      "test": "U13_only",
+      "total_A": 0.448,
+      "receiver": "U13",
+      "temperature_C": 20,
+      "assumed_switch_mohm": 28.2,
+      "Vbus_drop_mV": 11.805045198965372,
+      "switch_mV": 12.6336,
+      "system_conductor_mV": 39.53281870046767,
+      "return_mV": 1.2795888322449158,
+      "total_mV": 65.25105273167796,
+      "drop_power_all_mW": 29.232471623791724
+    }
+  ],
+  "R_U9_A": 0.6537254901960784,
+  "slew_U9_V_ms": 0.425531914893617,
+  "charge_U9_ms": 11.75,
+  "ilim_only_Rtol_A": [
+    0.6472529605901767,
+    0.6603287779758368
+  ],
+  "u21_threshold_V": 2.94354,
+  "u27_threshold_V": 4.712389380530974,
+  "assumed_dc_thermal_W": 2.24
+}

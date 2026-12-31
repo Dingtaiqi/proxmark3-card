@@ -1,0 +1,16 @@
+USB source, B0
+.options reltol=1e-6 abstol=1e-11 vntol=1e-8 trtol=1
+Vhost h 0 DC 0 PWL(0 0 1.0u 5.0)
+Rcable h l 0.25
+Lcable l bus 0.6u
+Resr bus cap 0.025
+Cvb cap 0 6.7u
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=12
+tran 2n 100.0u 0 35n
+wrdata trace.dat v(bus) v(cap) i(Vhost)
+quit
+.endc
+.end

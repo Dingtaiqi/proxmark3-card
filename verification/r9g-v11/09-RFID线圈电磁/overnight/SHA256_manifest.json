@@ -1,0 +1,66 @@
+{
+  "HF_13.56MHz.cir": {
+    "bytes": 1926,
+    "sha256": "ffb74933cb40bea9bc0850fb2f635803c052fd0ee04b62e4bdbab5e555211deb"
+  },
+  "LF_125kHz.cir": {
+    "bytes": 1507,
+    "sha256": "6dd09508131ecba78047ae339b33c82e805a6a6bb63bf8134fac5bc7dda68120"
+  },
+  "hf_rx_tran.dat": {
+    "bytes": 1723876,
+    "sha256": "6db0fd8ab48e79f1f8881c94bf72274e25901f858557e3ece7e82766a6bfa637"
+  },
+  "lf_rx_tran.dat": {
+    "bytes": 961719,
+    "sha256": "e1afd33830a54fa2605f7aaf9522b8304cf6a7392185ed74dc10f294c2a9b142"
+  },
+  "stage2_broadband_Q_and_eddy.png": {
+    "bytes": 130553,
+    "sha256": "f8340edc53b3db8d03ee3f32850a8aa169f273d1347ad22613aec0698dff7a7a"
+  },
+  "stage2_pcb_ultrafine_broadband.json": {
+    "bytes": 14767,
+    "sha256": "446791c59b8abb320031766237914daedcb037eecf528a936c392b472986364b"
+  },
+  "stage3_4metals_and_ferrite_opt.png": {
+    "bytes": 183731,
+    "sha256": "acf5551781ae379941748c92a0863a4e7763ecd8f110dd0ac945f721816cf85d"
+  },
+  "stage3_metal_and_ferrite_matrix.json": {
+    "bytes": 97383,
+    "sha256": "15e8a485ed022a8ad152050423b178666a5f0234db134e498b96a773dbbca62f"
+  },
+  "stage4_card_coupling_rx_mc.json": {
+    "bytes": 30741,
+    "sha256": "5bfc4ff58b7279f8473c45ef1f99c3577277989937582b7c69ff642a9bc924cc"
+  },
+  "stage4_coupling_rx_waveforms.png": {
+    "bytes": 418771,
+    "sha256": "fcb54bdec86daac70ba3620fc1a68d9a4361f9db013aa591b579138d74bbaf73"
+  },
+  "stage5_openems_hf_fullwave.json": {
+    "bytes": 60105,
+    "sha256": "e66870f387026244b62882e1f22b3f93fc1044bff2639ea4f8d463be22d1a0eb"
+  },
+  "stage5_openems_hf_srf_and_dk.png": {
+    "bytes": 149181,
+    "sha256": "918cf6e92d46a441c4d86f99e28a6f9369fc92550142e927f9da468c4df95df2"
+  },
+  "stage6_ferrite_vs_metal_3D_slices.png": {
+    "bytes": 362766,
+    "sha256": "f271147236a6cb6d535d6b8348ca772c777f6e10c68aa0007d4644d75e3f554e"
+  },
+  "stage7a_ble_dk_sensitivity.png": {
+    "bytes": 173461,
+    "sha256": "6f7da1438eb024efeb765d45f9fe0448176c9d25e08bed9a22b29f064c13e31b"
+  },
+  "stage7a_ble_dk_sweep.json": {
+    "bytes": 191276,
+    "sha256": "dbc395a331e276c3f360b9fa6c1f2173ed17f337a14f5810d54c83b5d741361b"
+  },
+  "stage7b_hand_loading.json": {
+    "bytes": 859,
+    "sha256": "97a3ecd29a5fcca8f99b289562794798dc2163a19ec8b929d54271290eb93e93"
+  }
+}

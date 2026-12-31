@@ -1,0 +1,19 @@
+{
+  "file": "R9G-v11-正确BOM-直接按此重新核价.xlsx",
+  "sha256": "360e950685acae327144dd91905e3552edeb35cf14ed894a085770ece4da166f",
+  "rows": 92,
+  "refs": 280,
+  "customer": [
+    "U2",
+    "U5",
+    "U6",
+    "U12",
+    "U14",
+    "U16",
+    "U19",
+    "U22",
+    "U29"
+  ],
+  "cap_count": 124,
+  "cap_value_changes_uF": []
+}

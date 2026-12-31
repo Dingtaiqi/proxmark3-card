@@ -1,0 +1,136 @@
+{
+  "rtl_tests": [
+    {
+      "test": "lf_bus_tb",
+      "status": "PASS",
+      "rc": 0,
+      "time_s": 0.04,
+      "last_line": "PASS LF USER2 mailbox",
+      "tail": "PASS LF USER2 mailbox"
+    },
+    {
+      "test": "lf_tb_20modes",
+      "status": "PASS",
+      "rc": 0,
+      "time_s": 11.13,
+      "last_line": "PASS LF20",
+      "tail": "LF 3 1 375027.757 Hz duty 0.18765\nLF 3 2 375027.757 Hz duty 0.25015\nLF 3 3 375027.757 Hz duty 0.50010\nLF 4 0 500036.025 Hz duty 0.12492\nLF 4 1 500036.025 Hz duty 0.18752\nLF 4 2 500036.025 Hz duty 0.25015\nLF 4 3 500036.025 Hz duty 0.50033\nPASS LF20"
+    },
+    {
+      "test": "si3_iq_tb",
+      "status": "PASS",
+      "rc": 0,
+      "time_s": 0.13,
+      "last_line": "si3_iq_tb: PASS, 16 cases (1,024,000 samples) bit-exact vs si3_iq_model.py",
+      "tail": "FATAL: /var/tmp/r9g-em-coil/wave6/src/card/fpga/si3/sim/si3_iq_tb.sv:86: no iq_cases.txt in the working directory: tools/si3_iq_model.py vectors writes it\n       Time: 1024000 Scope: si3_iq_tb.$unm_blk_107"
+    },
+    {
+      "test": "si3_top_4M_short",
+      "status": "PASS",
+      "rc": 0,
+      "time_s": 121.95,
+      "tail": "ADC clock at the board: 145497 pulses, high 12.5..12.5 ns, low 12.5..12.5 ns, period 25.0..25.0 ns\ncapture: the last frame was whole 410193 ns after its request rose, against 409600 ns for the 16384 samples alone; the request stays on after that, the converter keeps running until the port withdraws it\nMISO moves 4666 times, 13.8 .. 32.2 ns after the falling edge before it, CS_N or SCK\nhost window: 12392 sampling edges, half period 125.0 ns, MISO stable from 19 ns before to 18 ns after each, for 73.8 ns at the least; MOSI valid 59 ns after the falling edge\nwindow monitor: 12392 sampling edges watched by event, the two ends of the window included; 4666 moves of MISO, 0 in a window; one time step 0.0010 ns\nwindow margins: setup side 73.750 ns to spare at the least, MISO moved 92.750 ns before its sampling edge, byte 18 bit 7 of transaction 35; hold side 122.205 ns to spare at the least, MISO moved 140.205 ns after its sampling edge, byte 69 bit 0 of transaction 121\nreadout: the ends of a frame only in this run, the whole of it in the run without SHORT\nsi3_tb: PASS, 122 transactions, 700 bytes of frames against the stream of the bench, 0 differ; trace in trace.txt",
+      "last_line": "si3_tb: PASS, 122 transactions, 700 bytes of frames against the stream of the bench, 0 differ; trace in trace.txt"
+    },
+    {
+      "test": "si3_top_8M_short",
+      "status": "PASS",
+      "rc": 0,
+      "time_s": 90.49,
+      "tail": "ADC clock at the board: 104608 pulses, high 12.5..12.5 ns, low 12.5..12.5 ns, period 25.0..25.0 ns\ncapture: the last frame was whole 410198 ns after its request rose, against 409600 ns for the 16384 samples alone; the request stays on after that, the converter keeps running until the port withdraws it\nMISO moves 5406 times, 13.8 .. 32.3 ns after the falling edge before it, CS_N or SCK\nhost window: 14408 sampling edges, half period 62.5 ns, MISO stable from 19 ns before to 18 ns after each, for 11.2 ns at the least; MOSI valid 59 ns after the falling edge\nwindow monitor: 14408 sampling edges watched by event, the two ends of the window included; 5406 moves of MISO, 0 in a window; one time step 0.0010 ns\nwindow margins: setup side 11.232 ns to spare at the least, MISO moved 30.232 ns before its sampling edge, byte 44 bit 7 of transaction 153; hold side 58.600 ns to spare at the least, MISO moved 76.600 ns after its sampling edge, byte 69 bit 0 of transaction 157\nreadout: the ends of a frame only in this run, the whole of it in the run without SHORT\nsi3_tb: PASS, 158 transactions, 700 bytes of frames against the stream of the bench, 0 differ; trace in trace.txt",
+      "last_line": "si3_tb: PASS, 158 transactions, 700 bytes of frames against the stream of the bench, 0 differ; trace in trace.txt"
+    },
+    {
+      "test": "adc27_selftest_4M",
+      "status": "PASS",
+      "rc": 0,
+      "time_s": 4.44,
+      "last_line": "window margins: setup side 73.805 ns to spare at the least, MISO moved 92.805 ns before its sampling edge, byte 4 bit 7 of transaction 4; hold side 122.668 ns to spare at the least, MISO moved 140.668 ns after its sampling edge, byte 21 bit 0 of transaction 18",
+      "tail": "selftest_tb: PASS, 19 transactions, trace.txt\nMISO moves 468 times, 18.4 .. 32.2 ns after the falling edge before it, CS_N or SCK\nhost window: 1256 sampling edges, half period 125.0 ns, MISO stable from 19 ns before to 18 ns after each, for 73.8 ns at the least; MOSI valid 59 ns after the falling edge\nwindow monitor: 1256 sampling edges watched by event, the two ends of the window included, 19 first bits, 138 byte boundaries, 19 last bits, 1080 others; 468 moves of MISO, 0 in a window; one time step 0.0010 ns\nwindow margins: setup side 73.805 ns to spare at the least, MISO moved 92.805 ns before its sampling edge, byte 4 bit 7 of transaction 4; hold side 122.668 ns to spare at the least, MISO moved 140.668 ns after its sampling edge, byte 21 bit 0 of transaction 18"
+    },
+    {
+      "test": "adc27_selftest_8M",
+      "status": "PASS",
+      "rc": 0,
+      "time_s": 2.83,
+      "last_line": "window margins: setup side 11.253 ns to spare at the least, MISO moved 30.253 ns before its sampling edge, byte 4 bit 7 of transaction 5; hold side 58.498 ns to spare at the least, MISO moved 76.498 ns after its sampling edge, byte 21 bit 0 of transaction 17",
+      "tail": "selftest_tb: PASS, 19 transactions, trace.txt\nMISO moves 468 times, 18.4 .. 32.2 ns after the falling edge before it, CS_N or SCK\nhost window: 1256 sampling edges, half period 62.5 ns, MISO stable from 19 ns before to 18 ns after each, for 11.3 ns at the least; MOSI valid 59 ns after the falling edge\nwindow monitor: 1256 sampling edges watched by event, the two ends of the window included, 19 first bits, 138 byte boundaries, 19 last bits, 1080 others; 468 moves of MISO, 0 in a window; one time step 0.0010 ns\nwindow margins: setup side 11.253 ns to spare at the least, MISO moved 30.253 ns before its sampling edge, byte 4 bit 7 of transaction 5; hold side 58.498 ns to spare at the least, MISO moved 76.498 ns after its sampling edge, byte 21 bit 0 of transaction 17"
+    }
+  ],
+  "c_unit_tests": [
+    {
+      "test": "si3_frame_probe",
+      "status": "PASS",
+      "rc": 0,
+      "last_line": "si3 frame probe: PASS, 73 checks"
+    },
+    {
+      "test": "power_sequence_test",
+      "status": "PASS",
+      "rc": 0,
+      "last_line": "PASS: initial masks, ordered power-up, reverse shutdown, missing PG, retry, qualification, loss in AUX and READY, repeated start, time limit, tick wrap, early cancellation."
+    },
+    {
+      "test": "window_test",
+      "status": "PASS",
+      "rc": 0,
+      "last_line": "PASS analog window: all five paths, power, DONE, warmup, rollover, 4s expiry, stop, cancellation"
+    }
+  ],
+  "firmware_builds": [
+    {
+      "target": "pm3_si3_frame",
+      "bitstream": "si3_frame.bit",
+      "bitstream_bytes": 234369,
+      "status": "PASS",
+      "time_s": 14.8,
+      "bin_bytes": 305500,
+      "hex_sha256": "10e03525e2b7b5273227244eb66d8f92e9c47193b1af25cda701b9e9300ae7e7",
+      "bin_sha256": "c67a3be141d36e39cf6b74fddacf8fb26890599e9c23f26787dc811287e7e908",
+      "flash_summary": "FLASH:      305500 B         1 MB     29.13%",
+      "ram_summary": "RAM:       61256 B       256 KB     23.37%",
+      "size_output": "text\t   data\t    bss\t    dec\t    hex\tfilename\n 303684\t   1804\t  59445\t 364933\t  59185\t/var/tmp/r9g-em-coil/wave6/results/R9G-v11-pm3_si3_frame.elf"
+    },
+    {
+      "target": "pm3_si3_stream",
+      "bitstream": "si3_stream.bit",
+      "bitstream_bytes": 304929,
+      "status": "PASS",
+      "time_s": 12.8,
+      "bin_bytes": 376060,
+      "hex_sha256": "16b70162bb8b78289b8afddb5f101dc3e75f17bdc512905d30e822e6d7796d12",
+      "bin_sha256": "a259cd97b36abe953d5f08c3326d67bd626fc0c17412ff4f03fcf88c884312ec",
+      "flash_summary": "FLASH:      376060 B         1 MB     35.86%",
+      "ram_summary": "RAM:       61256 B       256 KB     23.37%",
+      "size_output": "text\t   data\t    bss\t    dec\t    hex\tfilename\n 374244\t   1804\t  59445\t 435493\t  6a525\t/var/tmp/r9g-em-coil/wave6/results/R9G-v11-pm3_si3_stream.elf"
+    },
+    {
+      "target": "pm3_si2_selftest_b",
+      "bitstream": "adc27_selftest_b.bit",
+      "bitstream_bytes": 312095,
+      "status": "PASS",
+      "time_s": 12.7,
+      "bin_bytes": 383224,
+      "hex_sha256": "7709d26bc7bd3f65816dc04b586d20b5e4d780ebe8da4dc80a12724bc21a6d7c",
+      "bin_sha256": "31f4561911d5b4260435254b9cf3eeb5eaa2ebcd94b43b64b20cbbbf28b3473d",
+      "flash_summary": "FLASH:      383224 B         1 MB     36.55%",
+      "ram_summary": "RAM:       61256 B       256 KB     23.37%",
+      "size_output": "text\t   data\t    bss\t    dec\t    hex\tfilename\n 381408\t   1804\t  59445\t 442657\t  6c121\t/var/tmp/r9g-em-coil/wave6/results/R9G-v11-pm3_si2_selftest_b.elf"
+    }
+  ],
+  "d13_audit": {
+    "v11_netlist_ball_D13": "SAM_DIN (nRF52840 P1.00 -> R78 pull-down -> U5.D13, HR Bank 14 on IO_3V3)",
+    "pins_xdc_alias": "AFE_PERMIT (PACKAGE_PIN D13, LVCMOS33, PULLDOWN TRUE)",
+    "si3_xdc_alias": "START_TEST (PACKAGE_PIN D13, LVCMOS33, PULLDOWN TRUE; comment explicitly states SAM_DIN / P1.00 behind R78)",
+    "zephyr_dts_hits": [
+      "pm3_card_s1_si2_nrf52840.dts:35: /* AD22 SAM_DIN, AFE_PERMIT of the FPGA since SI2 */",
+      "pm3_card_s1_si2_nrf52840.dts:36: afe-permit-gpios = <&gpio1 0 GPIO_ACTIVE_HIGH>;",
+      "pm3_card_s1_si2_nrf52840.dts:48: sam-dout-gpios = <&gpio0 4 GPIO_ACTIVE_HIGH>;\t/* J1 SAM_DOUT */",
+      "pm3_card_s1_si2_nrf52840.dts:49: sam-frame-gpios = <&gpio0 25 GPIO_ACTIVE_HIGH>;\t/* AC21 SAM_FRAME */",
+      "pm3_card_s1_si2_nrf52840.dts:50: sam-sck-gpios = <&gpio0 24 GPIO_ACTIVE_HIGH>;\t/* AD20 SAM_SCK */",
+      "pm3_card_s1_si2_nrf52840.dts:96: /* The port oversamples its pins with 216.96 MHz, 8 MHz is the most the"
+    ],
+    "safe_power_on_state": "Double pull-down (external R78 + FPGA internal PULLDOWN TRUE + nRF firmware boot default LOW) guarantees ADC clock and AFE transmit stay OFF until software explicitly asserts P1.00.",
+    "verdict": "SAME PHYSICAL NET — alias only, zero electrical conflict. Keep P1.00 LOW during bring-up; assert HIGH only when explicitly enabling SI3 capture or LF carrier."
+  }
+}

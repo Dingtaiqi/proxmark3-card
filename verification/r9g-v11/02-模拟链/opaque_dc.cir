@@ -1,0 +1,18 @@
+DC clamp check - TI macromodel was not qualified below its operating supply
+.include ../../input/OPA354.lib
+.options itl1=4000 itl4=500 abstol=2e-13 reltol=1e-6 gminsteps=0 srcsteps=240 noopiter
+Vio io 0 3.3
+Vsource in 0 1.65
+Rpath in sense 1001.8
+Xopa sense output io 0 output OPA354
+Rtest output 0 10meg
+.nodeset V(sense)=1.65 V(output)=1.65 V(io)=3.3
+.control
+set wr_vecnames
+set wr_singlescale
+set numdgt=12
+dc Vio 3.3 0 -0.01
+wrdata s.dat v(io) v(sense) v(output) i(Vsource) i(Vio)
+quit
+.endc
+.end

@@ -1,0 +1,83 @@
+{
+ "terminal_version": 2,
+ "transfer_mohm": [
+  [
+   58.87090534327064,
+   41.087843138763986
+  ],
+  [
+   41.08784313876399,
+   43.3908547337584
+  ]
+ ],
+ "net": "NRF_3V3",
+ "pitch_mm": 0.025,
+ "barrel_plating_mm": 0.02,
+ "contact_radius_mm": 0.095,
+ "phase": 0.13,
+ "layers": [
+  {
+   "layer": 1,
+   "n": 32819,
+   "area": 20.63345998679992,
+   "discrete_area": 20.511875000000003
+  },
+  {
+   "layer": 2,
+   "n": 6613,
+   "area": 4.1415495656000045,
+   "discrete_area": 4.133125000000001
+  },
+  {
+   "layer": 3,
+   "n": 9109,
+   "area": 5.7346086268000125,
+   "discrete_area": 5.693125000000001
+  },
+  {
+   "layer": 4,
+   "n": 8240,
+   "area": 5.130876337950021,
+   "discrete_area": 5.15
+  },
+  {
+   "layer": 5,
+   "n": 8247,
+   "area": 5.145664160900029,
+   "discrete_area": 5.154375000000001
+  },
+  {
+   "layer": 6,
+   "n": 10541,
+   "area": 6.581202326049999,
+   "discrete_area": 6.588125000000002
+  }
+ ],
+ "contacts": [
+  {
+   "source": "U8_5",
+   "destination": "U6_*",
+   "n_pads": 6,
+   "R_mohm": 58.87090534327065,
+   "pad_min_mohm": 43.04976726653611,
+   "pad_max_mohm": 80.11976987231715,
+   "residual": 3.703622519005683e-10,
+   "I2R_error": 3.0015611637981604e-10
+  },
+  {
+   "source": "U8_5",
+   "destination": "U7_8",
+   "n_pads": 1,
+   "R_mohm": 43.3908547337584,
+   "pad_min_mohm": 43.3908547337584,
+   "pad_max_mohm": 43.3908547337584,
+   "residual": 1.2117003280694242e-10,
+   "I2R_error": 3.0281350578121575e-10
+  }
+ ],
+ "mesh_nodes_before": 75569,
+ "connected": 60483,
+ "disconnected": 0,
+ "elapsed": 1.6749388789999102,
+ "maxrss_MiB": 171.6484375
+}

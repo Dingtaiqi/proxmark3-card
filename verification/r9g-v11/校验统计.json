@@ -1,0 +1,25 @@
+{
+  "USB_simple_count": 576,
+  "USB_reservoir_count": 648,
+  "usb_simple_over_5p8": 239,
+  "usb_reservoir_over_5p8": 216,
+  "DC_model_count": 51,
+  "thermal_cases": 9,
+  "ILM_cases": 13,
+  "FDTD_passed_coupons": [
+    "pconA30",
+    "pconB30",
+    "pdev30",
+    "pdevRev",
+    "pf9cap25",
+    "pf9cap35",
+    "pf9open25",
+    "pf9open35"
+  ],
+  "FDTD_clock_case_count": 18,
+  "FDTD_clock_converged": 8,
+  "AFE_AC_cases": 327,
+  "IO_decay_cases": 194,
+  "AFE_decay_cases": 65,
+  "probe_centres": 52
+}

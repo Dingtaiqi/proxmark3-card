@@ -1,0 +1,38 @@
+{
+  "tag": "fine",
+  "pitch_mm": 0.1,
+  "htop": 10.0,
+  "hbottom": 10.0,
+  "kfr": 0.3,
+  "kcu": 385.0,
+  "barrel_mm": 0.02,
+  "barrels": 967,
+  "area_one_side_m2": 0.00461468,
+  "grid_points": 2773440,
+  "unit_sources": {
+    "uniform": {
+      "max_K_per_W": 11.119346195384923,
+      "top_mean": 10.998075029861978,
+      "bottom_mean": 10.671899919422987,
+      "u5_average": 10.896413486996076,
+      "residual": 6.433353198766694e-10,
+      "energy_err": 1.0337286582284833e-11
+    },
+    "U5": {
+      "max_K_per_W": 35.97980989563645,
+      "top_mean": 10.896413487029049,
+      "bottom_mean": 10.773561462185247,
+      "u5_average": 31.780634762455584,
+      "residual": 9.732261042656711e-10,
+      "energy_err": 1.359767853870153e-11
+    }
+  },
+  "elapsed_s": 107.82159194099995,
+  "peak_MiB": 1501.77734375,
+  "scenario_2p24_W_all_local": {
+    "average_both_surfaces_K_if_symmetric": 24.270371943450037,
+    "uniform_top_peak_K": 24.90733547766223,
+    "half_in_U5_peak_K": 52.535656650950756,
+    "all_in_U5_peak_K": 80.59477416622566
+  }
+}

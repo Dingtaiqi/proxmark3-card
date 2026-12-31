@@ -1,0 +1,261 @@
+{
+  "CORE_1V0": {
+    "V": 1.0,
+    "Z_target_ohm": 0.2,
+    "n_caps": 9,
+    "scenarios": {
+      "orig": {
+        "C_eff_total_uF": 173.93,
+        "Z_peak_sub100MHz_ohm": 0.2089,
+        "f_peak_MHz": 99.178,
+        "Z_at_13p56MHz": 0.022,
+        "Z_at_27p12MHz": 0.0459,
+        "Z_at_40MHz": 0.0689,
+        "Z_at_80MHz": 0.1536,
+        "below_target_sub100MHz": false
+      },
+      "dom_nom": {
+        "C_eff_total_uF": 172.02,
+        "Z_peak_sub100MHz_ohm": 0.2089,
+        "f_peak_MHz": 99.178,
+        "Z_at_13p56MHz": 0.022,
+        "Z_at_27p12MHz": 0.0459,
+        "Z_at_40MHz": 0.0689,
+        "Z_at_80MHz": 0.1536,
+        "below_target_sub100MHz": false
+      },
+      "dom_worst": {
+        "C_eff_total_uF": 126.37,
+        "Z_peak_sub100MHz_ohm": 0.2089,
+        "f_peak_MHz": 99.178,
+        "Z_at_13p56MHz": 0.0217,
+        "Z_at_27p12MHz": 0.0458,
+        "Z_at_40MHz": 0.0688,
+        "Z_at_80MHz": 0.1536,
+        "below_target_sub100MHz": false
+      }
+    }
+  },
+  "AUX_1V8": {
+    "V": 1.8,
+    "Z_target_ohm": 0.6,
+    "n_caps": 5,
+    "scenarios": {
+      "orig": {
+        "C_eff_total_uF": 68.94,
+        "Z_peak_sub100MHz_ohm": 0.4262,
+        "f_peak_MHz": 99.178,
+        "Z_at_13p56MHz": 0.0356,
+        "Z_at_27p12MHz": 0.0773,
+        "Z_at_40MHz": 0.1181,
+        "Z_at_80MHz": 0.2879,
+        "below_target_sub100MHz": true
+      },
+      "dom_nom": {
+        "C_eff_total_uF": 67.99,
+        "Z_peak_sub100MHz_ohm": 0.4262,
+        "f_peak_MHz": 99.178,
+        "Z_at_13p56MHz": 0.0356,
+        "Z_at_27p12MHz": 0.0773,
+        "Z_at_40MHz": 0.1181,
+        "Z_at_80MHz": 0.2879,
+        "below_target_sub100MHz": true
+      },
+      "dom_worst": {
+        "C_eff_total_uF": 49.65,
+        "Z_peak_sub100MHz_ohm": 0.4259,
+        "f_peak_MHz": 99.178,
+        "Z_at_13p56MHz": 0.0348,
+        "Z_at_27p12MHz": 0.0769,
+        "Z_at_40MHz": 0.1178,
+        "Z_at_80MHz": 0.2877,
+        "below_target_sub100MHz": true
+      }
+    }
+  },
+  "IO_3V3": {
+    "V": 3.3,
+    "Z_target_ohm": 0.825,
+    "n_caps": 35,
+    "scenarios": {
+      "orig": {
+        "C_eff_total_uF": 99.64,
+        "Z_peak_sub100MHz_ohm": 0.0839,
+        "f_peak_MHz": 0.001,
+        "Z_at_13p56MHz": 0.0052,
+        "Z_at_27p12MHz": 0.0123,
+        "Z_at_40MHz": 0.0186,
+        "Z_at_80MHz": 0.0388,
+        "below_target_sub100MHz": true
+      },
+      "dom_nom": {
+        "C_eff_total_uF": 97.9,
+        "Z_peak_sub100MHz_ohm": 0.0839,
+        "f_peak_MHz": 0.001,
+        "Z_at_13p56MHz": 0.0052,
+        "Z_at_27p12MHz": 0.0123,
+        "Z_at_40MHz": 0.0186,
+        "Z_at_80MHz": 0.0388,
+        "below_target_sub100MHz": true
+      },
+      "dom_worst": {
+        "C_eff_total_uF": 72.05,
+        "Z_peak_sub100MHz_ohm": 0.084,
+        "f_peak_MHz": 0.001,
+        "Z_at_13p56MHz": 0.0051,
+        "Z_at_27p12MHz": 0.0123,
+        "Z_at_40MHz": 0.0186,
+        "Z_at_80MHz": 0.0388,
+        "below_target_sub100MHz": true
+      }
+    }
+  },
+  "NRF_3V3": {
+    "V": 3.3,
+    "Z_target_ohm": 3.3,
+    "n_caps": 7,
+    "scenarios": {
+      "orig": {
+        "C_eff_total_uF": 6.34,
+        "Z_peak_sub100MHz_ohm": 0.2025,
+        "f_peak_MHz": 0.226,
+        "Z_at_13p56MHz": 0.0126,
+        "Z_at_27p12MHz": 0.0328,
+        "Z_at_40MHz": 0.0531,
+        "Z_at_80MHz": 0.1141,
+        "below_target_sub100MHz": true
+      },
+      "dom_nom": {
+        "C_eff_total_uF": 6.3,
+        "Z_peak_sub100MHz_ohm": 0.2038,
+        "f_peak_MHz": 0.228,
+        "Z_at_13p56MHz": 0.0126,
+        "Z_at_27p12MHz": 0.0328,
+        "Z_at_40MHz": 0.0531,
+        "Z_at_80MHz": 0.1141,
+        "below_target_sub100MHz": true
+      },
+      "dom_worst": {
+        "C_eff_total_uF": 4.99,
+        "Z_peak_sub100MHz_ohm": 0.2531,
+        "f_peak_MHz": 0.257,
+        "Z_at_13p56MHz": 0.0126,
+        "Z_at_27p12MHz": 0.0328,
+        "Z_at_40MHz": 0.0531,
+        "Z_at_80MHz": 0.114,
+        "below_target_sub100MHz": true
+      }
+    }
+  },
+  "AFE_5V": {
+    "V": 5.0,
+    "Z_target_ohm": 1.6667,
+    "n_caps": 16,
+    "scenarios": {
+      "orig": {
+        "C_eff_total_uF": 54.7,
+        "Z_peak_sub100MHz_ohm": 0.1239,
+        "f_peak_MHz": 99.178,
+        "Z_at_13p56MHz": 0.0136,
+        "Z_at_27p12MHz": 0.0286,
+        "Z_at_40MHz": 0.0458,
+        "Z_at_80MHz": 0.0976,
+        "below_target_sub100MHz": true
+      },
+      "dom_nom": {
+        "C_eff_total_uF": 52.77,
+        "Z_peak_sub100MHz_ohm": 0.1239,
+        "f_peak_MHz": 99.178,
+        "Z_at_13p56MHz": 0.0136,
+        "Z_at_27p12MHz": 0.0286,
+        "Z_at_40MHz": 0.0458,
+        "Z_at_80MHz": 0.0976,
+        "below_target_sub100MHz": true
+      },
+      "dom_worst": {
+        "C_eff_total_uF": 38.14,
+        "Z_peak_sub100MHz_ohm": 0.1239,
+        "f_peak_MHz": 99.178,
+        "Z_at_13p56MHz": 0.0136,
+        "Z_at_27p12MHz": 0.0286,
+        "Z_at_40MHz": 0.0458,
+        "Z_at_80MHz": 0.0976,
+        "below_target_sub100MHz": true
+      }
+    }
+  },
+  "SYS_5V": {
+    "V": 5.0,
+    "Z_target_ohm": 1.0,
+    "n_caps": 8,
+    "scenarios": {
+      "orig": {
+        "C_eff_total_uF": 74.94,
+        "Z_peak_sub100MHz_ohm": 0.1399,
+        "f_peak_MHz": 0.001,
+        "Z_at_13p56MHz": 0.0208,
+        "Z_at_27p12MHz": 0.0272,
+        "Z_at_40MHz": 0.044,
+        "Z_at_80MHz": 0.0938,
+        "below_target_sub100MHz": true
+      },
+      "dom_nom": {
+        "C_eff_total_uF": 73.8,
+        "Z_peak_sub100MHz_ohm": 0.1399,
+        "f_peak_MHz": 0.001,
+        "Z_at_13p56MHz": 0.0208,
+        "Z_at_27p12MHz": 0.0272,
+        "Z_at_40MHz": 0.044,
+        "Z_at_80MHz": 0.0938,
+        "below_target_sub100MHz": true
+      },
+      "dom_worst": {
+        "C_eff_total_uF": 52.35,
+        "Z_peak_sub100MHz_ohm": 0.14,
+        "f_peak_MHz": 0.004,
+        "Z_at_13p56MHz": 0.0208,
+        "Z_at_27p12MHz": 0.0271,
+        "Z_at_40MHz": 0.044,
+        "Z_at_80MHz": 0.0938,
+        "below_target_sub100MHz": true
+      }
+    }
+  },
+  "VBUS": {
+    "V": 5.0,
+    "Z_target_ohm": 2.0,
+    "n_caps": 3,
+    "scenarios": {
+      "orig": {
+        "C_eff_total_uF": 5.98,
+        "Z_peak_sub100MHz_ohm": 2.599,
+        "f_peak_MHz": 0.032,
+        "Z_at_13p56MHz": 0.0414,
+        "Z_at_27p12MHz": 0.0894,
+        "Z_at_40MHz": 0.1337,
+        "Z_at_80MHz": 0.2826,
+        "below_target_sub100MHz": false
+      },
+      "dom_nom": {
+        "C_eff_total_uF": 5.94,
+        "Z_peak_sub100MHz_ohm": 2.6182,
+        "f_peak_MHz": 0.032,
+        "Z_at_13p56MHz": 0.0414,
+        "Z_at_27p12MHz": 0.0894,
+        "Z_at_40MHz": 0.1337,
+        "Z_at_80MHz": 0.2826,
+        "below_target_sub100MHz": false
+      },
+      "dom_worst": {
+        "C_eff_total_uF": 4.62,
+        "Z_peak_sub100MHz_ohm": 3.3439,
+        "f_peak_MHz": 0.037,
+        "Z_at_13p56MHz": 0.0405,
+        "Z_at_27p12MHz": 0.0889,
+        "Z_at_40MHz": 0.1334,
+        "Z_at_80MHz": 0.2824,
+        "below_target_sub100MHz": false
+      }
+    }
+  }
+}

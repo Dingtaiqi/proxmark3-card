@@ -1,0 +1,81 @@
+{
+  "device": {
+    "nets": [
+      "USB_DP",
+      "USB_DM"
+    ],
+    "pads": [
+      "U6_AD6",
+      "U6_AD4",
+      "D1_1",
+      "D1_3"
+    ],
+    "coord_offset_mm": [
+      68.12493,
+      40.08404
+    ],
+    "polygons": {
+      "USB_DP": {
+        "area_mm2": 1.0971095168999914,
+        "reduction_delta_pct": -0.08630722233433641,
+        "GND_area_pct": 99.65789560545991
+      },
+      "USB_DM": {
+        "area_mm2": 1.2902597821499797,
+        "reduction_delta_pct": -0.025048230943158778,
+        "GND_area_pct": 99.64520380267317
+      }
+    }
+  },
+  "connector": {
+    "nets": [
+      "USB_DP_J",
+      "USB_DM_J"
+    ],
+    "pads": [
+      "D1_6",
+      "D1_4",
+      "J1_A6",
+      "J1_A7",
+      "J1_B6",
+      "J1_B7"
+    ],
+    "coord_offset_mm": [
+      73.61309,
+      39.89994
+    ],
+    "polygons": {
+      "USB_DP_J": {
+        "area_mm2": 1.9829891179499948,
+        "reduction_delta_pct": -0.01686764929635931,
+        "GND_area_pct": 99.99999999999987
+      },
+      "USB_DM_J": {
+        "area_mm2": 1.8980923317999834,
+        "reduction_delta_pct": -0.055376434137943686,
+        "GND_area_pct": 99.79523236544361
+      }
+    }
+  },
+  "feed": {
+    "nets": [
+      "BLE_ANT"
+    ],
+    "pads": [
+      "U6_H23",
+      "L1_1",
+      "C43_1"
+    ],
+    "coord_offset_mm": [
+      63.53012,
+      46.62506
+    ],
+    "polygons": {
+      "BLE_ANT": {
+        "area_mm2": 0.9563573898999933,
+        "reduction_delta_pct": -0.03381578407979369,
+        "GND_area_pct": 91.84507550434859
+      }
+    }
+  }
+}
