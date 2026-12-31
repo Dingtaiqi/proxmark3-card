@@ -21,6 +21,11 @@
 
 ## 验证进度
 
+[任务 15 · USB 与数字接口 SI](verification/r9g-v11/15-数据线与USB线缆SI/数据线与USB线缆SI复核.md) 和 [任务 16 · EMI 预合规、电源与底噪](verification/r9g-v11/16-EMI与电源模拟补全/EMI与电源模拟补全报告.md) 已归档。可从 [看板第 7 页](verification/r9g-v11/R9G-v11-全仿真总览看板.html#t7) 查看 13 张图及首板频率建议，并使用 [摸底记录表](verification/r9g-v11/16-EMI与电源模拟补全/首板摸底记录.csv) 记录实测。
+
+**v11 首板关注点**　U15.4 至最近同网 100 nF 电容 C75.1 约 18.51 mm，超过 [厂商建议的 2 mm](https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/MCP6291-Family-Data-Sheet-DS20001812G.pdf#page=17)。优先测 U15 电源纹波和 U6 VBUS 插入峰值。此处为模型和布局复核，仍需实板确认。
+
+
 | 项目 | v11 已有记录 | 还需确认 |
 | --- | --- | --- |
 | 原理图与 PCB | [DRC](hardware/si3/r9g-v11/R9G/pcb-check.json) 0 违规、0 飞线。[ERC](hardware/si3/r9g-v11/R9G/erc.json) 0 错误、10 项警告 | 7 项物料属性和 3 项 U9 悬空引脚提示 |
@@ -36,7 +41,7 @@ R9G v11 的 X4 提供 **80 MHz 参考时钟**。实际采样率和时序裕量�
 | --- | --- |
 | [SI3 R9G v11](hardware/si3/r9g-v11/) | 当前硬件，U2 为 ADC08100。仓库尚无经过该版实板验证的位流与固件组合。 |
 | [SI3 R9B / 连续接收 RTL](fpga/si3/README.md) | 已合入 `main`：包含单帧采集、连续 I/Q 接收流水线 RTL、仿真台及 [Vivado 位流与实现报告](fpga/si3/prebuilt/)（含 `si3_frame.bit`、`si3_stream.bit`）。 |
-| [R9G v11 仿真与交互看板](verification/r9g-v11/) | 01–14 全部仿真数据、图表、RTX 3060 3D 渲染、首板测点定位图、离线总览看板与预编译台架/固件镜像。 |
+| [R9G v11 仿真与交互看板](verification/r9g-v11/) | 01–16 仿真报告、关键数据与图表、RTX 3060 3D 渲染、首板测点定位图、离线总览看板与预编译台架/固件镜像。 |
 | [nRF 台架](firmware/nrf52-bringup/) 与 [PM3 固件移植](firmware/pm3-port/) | 早期板级定义、固件构建与无板测试。移植至 v11 前需复核引脚和上电时序。 |
 | [SI2 台架与 R9B 历史记录](docs/si2-and-r9b.md) | SI2 板图、制造文件入口、Vivado 构建、SPI 自检、时序数据及已知问题。 |
 

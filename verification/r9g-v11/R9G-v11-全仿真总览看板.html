@@ -59,6 +59,33 @@
   .modal img { max-width:95vw; max-height:85vh; border-radius:8px; border:1px solid #334155; }
   .modal-cap { color:#e2e8f0; margin-top:10px; font-size:14px; }
   .modal-close { position:fixed; top:18px; right:26px; font-size:30px; color:#fff; cursor:pointer; }
+  .img-grid { grid-template-columns: repeat(auto-fit,minmax(min(100%,395px),1fr)); }
+  .img-card { min-width:0; }
+  .tab-pane .sec-box { min-width:0; overflow-x:auto; }
+  .tab-btn:focus-visible,.img-card:focus-visible { outline:3px solid #a7f3d0; outline-offset:3px; }
+  .si-intro {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,370px),1fr));gap:16px}
+  .si-intro .sec-box {margin-bottom:0}
+  #t7 .callout {border:1px solid #946934;background:linear-gradient(115deg,#26252a,var(--panel) 70%)}
+  #t7 .callout h2 {border-left-color:var(--warn)}
+  #t7 p {font-size:14px;line-height:1.7;margin:.6em 0}
+  .task-links {display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+  .task-links a {color:#bce6ff;background:var(--panel2);border:1px solid #385173;padding:7px 11px;border-radius:7px;text-decoration:none;font-size:13px}
+  .task-links a:hover {border-color:var(--accent)}
+  #t7 tr td:nth-child(2) {color:#7dd3fc;font-weight:650;white-space:nowrap}
+  #t7 .status {color:#fbd38d;font-weight:600}
+  #t7 .eyebrow {font-size:12px;color:var(--accent);letter-spacing:.03em}
+  #t7 h2 + .sub {margin:-3px 0 14px}
+  .chk-item input {flex-shrink:0}
+  .modal-cap {text-align:center}
+  @media (max-width:620px) {
+    .wrap {padding:14px 12px 32px} header {padding:18px 12px}
+    h1 {font-size:20px} .sec-box {padding:14px 12px}
+    .tabs {gap:6px} .tab-btn {font-size:13px;padding:9px 11px}
+    .kpi-grid {grid-template-columns:repeat(auto-fit,minmax(min(100%,164px),1fr));gap:8px}
+    .quick-links a {margin:3px 4px 3px 0}
+    #t7 th,#t7 td {padding:8px 6px;line-height:1.55}
+    #t7 .img-meta {padding:10px}.modal{padding:10px}.modal img{max-height:79vh}
+  }
 </style>
 </head>
 <body>
@@ -66,7 +93,7 @@
   <div class="hdr-top">
     <div>
       <h1>SI3-R9G-PROTO v11 全链路仿真总览与首板验收看板</h1>
-      <div class="sub">6 层 1.6 mm ENIG + POFV · XC7S15 + nRF52840 · Z2260（44 核 Xeon + RTX 3060 12 GB OptiX）全离线报告</div>
+      <div class="sub">6 层 1.6 mm ENIG + POFV · XC7S15 + nRF52840 · 数字信号 · 电源 · 电磁 · 热 · 装配前验证</div>
     </div>
     <div class="quick-links">
       <a href="R9G-v11-测点定位.html" target="_blank">📍 打开首板测点定位图</a>
@@ -82,7 +109,7 @@
     <div class="kpi"><div class="k-label">80 MSPS ADC 总线与时钟</div><div class="k-val ok">+4.84 ns 裕量</div><div class="k-sub">眼高 3.23–3.28 V · 总偏斜 0.266 ns · 3D 串扰已核验</div></div>
     <div class="kpi"><div class="k-label">全板 7 轨 PDN（原版 vs 国产）</div><div class="k-val ok">6 稳压轨重合</div><div class="k-sub">国产电感满载仅 +0.1 °C · 降本 ~¥239</div></div>
     <div class="kpi"><div class="k-label">3D 瞬态热仿真与外壳</div><div class="k-val warn">禁密闭塑料壳</div><div class="k-sub">塑料壳 96.6 °C → 铝壳+1mm导热垫 53.8 °C (-43 °C)</div></div>
-    <div class="kpi"><div class="k-label">USB 浪涌 / +8kV ESD / EMI</div><div class="k-val warn">可叠焊兜底</div><div class="k-sub">C42 并联 10 µF 聚合物压至 5.02 V · ESD 残余 3.4 µJ</div></div>
+    <div class="kpi"><div class="k-label">USB 浪涌 / +8kV ESD / EMI</div><div class="k-val warn">先测 U6 VBUS</div><div class="k-sub">入口在 U9 前 · 记录瞬时峰值和 100 ms 后电压</div></div>
     <div class="kpi"><div class="k-label">FPGA RTL + 3 套 Zephyr 固件</div><div class="k-val accent">全量通过构建</div><div class="k-sub">si3_frame / si3_stream / selftest_b HEX 就绪</div></div>
   </div>
 
@@ -93,6 +120,7 @@
     <button class="tab-btn" onclick="showTab('t4', this)">🔥 4. PDN / 3D 热 / ESD 与 EMI (Waves 2–4)</button>
     <button class="tab-btn" onclick="showTab('t5', this)">💻 5. FPGA RTL 回归 &amp; 3 套固件 (Wave 6)</button>
     <button class="tab-btn" onclick="showTab('t6', this)">✅ 6. 首板实测验收清单</button>
+    <button class="tab-btn" id="tab7" aria-controls="t7" onclick="showTab('t7', this)">📶 7. 数据线 SI 与 EMI 预合规（任务 15–16）</button>
   </div>
 
   <div id="t1" class="tab-pane active">
@@ -280,7 +308,7 @@
       <img src="13-全板深度仿真补全/wave4_esd_surge_tvs_emi.png" alt="Wave 4: 非线性 D1/TVS 热插拔 +8kV ESD 与 2.4G EMI" loading="lazy">
       <div class="img-meta">
         <div class="img-title">Wave 4: 非线性 D1/TVS 热插拔 +8kV ESD 与 2.4G EMI</div>
-        <div class="img-cap">C42 并联 10 µF 聚合物将 1 µs 快插峰值从 5.99 V 压至 5.02 V</div>
+        <div class="img-cap">早期单一模型下并联 10 µF 的结果仅作对照，见第 7 页的多线缆与主机储能扫参。</div>
       </div>
     </div>
       </div>
@@ -334,14 +362,128 @@
   <div id="t6" class="tab-pane">
     <div class="sec-box">
       <h2>首板收到后的实测验收清单（点击勾选，自动保存在本地浏览器）</h2>
+      <div class="task-links"><a href="16-EMI与电源模拟补全/首板摸底记录.csv" download>下载首板摸底记录表</a><a href="#t7">测量依据和图表</a></div>
       <div id="checklist"></div>
+    </div>
+  </div>
+  <div id="t7" class="tab-pane" aria-labelledby="tab7">
+    <div class="eyebrow">SI3-R9G-PROTO v11　/　任务 15–16　/　模型结果，待首板实测</div>
+    <div class="task-links">
+      <a href="15-数据线与USB线缆SI/数据线与USB线缆SI复核.md">15 · 数据线 SI 报告</a>
+      <a href="16-EMI与电源模拟补全/EMI与电源模拟补全报告.md">16 · EMI 与电源报告</a>
+      <a href="15-数据线与USB线缆SI/datalines_geometry.csv" download>走线几何表</a>
+      <a href="16-EMI与电源模拟补全/首板摸底记录.csv" download>首板摸底记录</a>
+      <a href="#t6">打开验收清单</a>
+    </div>
+    <div class="si-intro">
+      <div class="sec-box">
+        <h2>首板固件频率建议</h2>
+        <table aria-label="首板固件频率推荐表">
+          <thead><tr><th>接口</th><th>起步频率</th><th>提速前确认</th></tr></thead>
+          <tbody>
+            <tr><td>QSPI</td><td>16 MHz</td><td>使用高驱动。32 MHz 的最小脉宽余量约 0.26 ns。</td></tr>
+            <tr><td>SPI</td><td>4 MHz</td><td>高驱动下 MISO 建立余量约 63.9 ns。8 MHz 时约 1.4 ns。</td></tr>
+            <tr><td>CFG</td><td>4 MHz</td><td>检查 CCLK、DIN、INIT_B、DONE 和 PROGRAM_B。</td></tr>
+            <tr><td>SWD</td><td>1 MHz</td><td>缩短飞线并就近回地，观察是否重复跨过门限。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="sec-box callout">
+        <h2>U15 去耦复核 <span class="badge badge-warn">待测</span></h2>
+        <p>v11 的 MCP6294 电源脚 U15.4 到最近同网 100 nF 电容 C75.1 为 <span class="status">18.51 mm</span>。厂商建议在 2 mm 内放置 10–100 nF 旁路。邻近的 C62、C70 接 3.3 V。</p>
+        <p>测 U15.4 对 U15.11 的纹波。低电感 100 nF 假设支路在 40 MHz 可降低阻抗，但在 6.84 MHz 附近可能抬升约 7.8 dB。先实测再决定改版。</p>
+        <div class="task-links"><a href="16-EMI与电源模拟补全/results/bypass_distances.csv">距离数据</a><a href="16-EMI与电源模拟补全/results/afe_rail_summary.csv">阻抗对照</a></div>
+      </div>
+    </div>
+    <div class="sec-box" style="margin-top:18px">
+      <h2>USB 线缆与 250 Ω 磁环</h2>
+      <p><b>基准线</b>　先用不超过 1 m 的屏蔽线，差分 90 Ω，供电和回流各用 22 AWG 或更粗。448 mA 为整板输入假设。U6 位于 U9 前，须单独确认插入峰值。</p>
+      <p><b>磁环</b>　板端整线套 250 Ω @ 100 MHz 的模型中，开路 1 m / 1.5 m 的 30–300 MHz 全带最大值分别下降 6.46 / 6.38 dB。1 m 线在 80 MHz 约升 0.49 dB。主机机壳会移峰，固定摆位比较整段频谱。</p>
+      <div class="sub">直流 LISN 与辐射模型仅用于预筛查。Class B 参考线不代表认证结论，电源闭环裕度和真实激励均待实测。</div>
+    </div>
+    <div class="sec-box">
+      <h2>15A　全速 USB 与供电</h2><div class="sub">12 Mbit/s，双向、正反插和线材敏感性。点击任意图查看高清原图。</div>
+      <div class="img-grid">
+        <div class="img-card" role="button" tabindex="0" aria-label="放大USB 全速眼图与单端模板" onclick="openModal('15-数据线与USB线缆SI/figures/15A_USB眼图.png', 'USB 全速眼图与单端模板')">
+          <img src="15-数据线与USB线缆SI/figures/15A_USB眼图.png" loading="lazy" decoding="async" alt="USB 全速眼图与单端模板">
+          <div class="img-meta"><div class="img-title">USB 全速眼图与单端模板</div><div class="img-cap">分别看差分开口、单端交叉点及末端边沿。</div></div>
+        </div>
+        <div class="img-card" role="button" tabindex="0" aria-label="放大448 mA 线损与接通振铃" onclick="openModal('15-数据线与USB线缆SI/figures/15A_USB压降与插入.png', '448 mA 线损与接通振铃')">
+          <img src="15-数据线与USB线缆SI/figures/15A_USB压降与插入.png" loading="lazy" decoding="async" alt="448 mA 线损与接通振铃">
+          <div class="img-meta"><div class="img-title">448 mA 线损与接通振铃</div><div class="img-cap">短线低电阻有助于减小压降，仍需抓取 U9 前端的峰值。</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="sec-box">
+      <h2>15B–C　数字总线与调试</h2><div class="sub">5,855 个电路算例。缺少绑定到实板的 IBIS 时使用驱动与负载范围。</div>
+      <div class="img-grid">
+        <div class="img-card" role="button" tabindex="0" aria-label="放大Flash 片选绕行与数据支路" onclick="openModal('15-数据线与USB线缆SI/figures/15B_Flash绕行.png', 'Flash 片选绕行与数据支路')">
+          <img src="15-数据线与USB线缆SI/figures/15B_Flash绕行.png" loading="lazy" decoding="async" alt="Flash 片选绕行与数据支路">
+          <div class="img-meta"><div class="img-title">Flash 片选绕行与数据支路</div><div class="img-cap">片选总线长 136.54 mm。IO3 包含通往 R12 的支路。</div></div>
+        </div>
+        <div class="img-card" role="button" tabindex="0" aria-label="放大QSPI 时序余量与快沿反射" onclick="openModal('15-数据线与USB线缆SI/figures/15B_QSPI波形与时序.png', 'QSPI 时序余量与快沿反射')">
+          <img src="15-数据线与USB线缆SI/figures/15B_QSPI波形与时序.png" loading="lazy" decoding="async" alt="QSPI 时序余量与快沿反射">
+          <div class="img-meta"><div class="img-title">QSPI 时序余量与快沿反射</div><div class="img-cap">比较 8 / 16 / 32 MHz 及输入采样窗口保留量。</div></div>
+        </div>
+        <div class="img-card" role="button" tabindex="0" aria-label="放大SPI、CFG、SAM 与 SWD" onclick="openModal('15-数据线与USB线缆SI/figures/15C_SPI配置与调试.png', 'SPI、CFG、SAM 与 SWD')">
+          <img src="15-数据线与USB线缆SI/figures/15C_SPI配置与调试.png" loading="lazy" decoding="async" alt="SPI、CFG、SAM 与 SWD">
+          <div class="img-meta"><div class="img-title">SPI、CFG、SAM 与 SWD</div><div class="img-cap">R59 保持 68 Ω，SWD 飞线先查探头内阻和回流。</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="sec-box">
+      <h2>16A–B　传导与线缆共模</h2><div class="sub">七个全波模型，每个 147 个频点。功率平衡未满足筛查阈值的点保留在数值记录中。</div>
+      <div class="img-grid">
+        <div class="img-card" role="button" tabindex="0" aria-label="放大双线 LISN 与滤波对比" onclick="openModal('16-EMI与电源模拟补全/figures/16A_LISN传导与整改.png', '双线 LISN 与滤波对比')">
+          <img src="16-EMI与电源模拟补全/figures/16A_LISN传导与整改.png" loading="lazy" decoding="async" alt="双线 LISN 与滤波对比">
+          <div class="img-meta"><div class="img-title">双线 LISN 与滤波对比</div><div class="img-cap">优先检查 27.5–30 MHz。相位扫参 P95 与实测准峰值含义不同。</div></div>
+        </div>
+        <div class="img-card" role="button" tabindex="0" aria-label="放大3 m 共模电场与磁环响应" onclick="openModal('16-EMI与电源模拟补全/figures/16B_USB共模与磁环.png', '3 m 共模电场与磁环响应')">
+          <img src="16-EMI与电源模拟补全/figures/16B_USB共模与磁环.png" loading="lazy" decoding="async" alt="3 m 共模电场与磁环响应">
+          <div class="img-meta"><div class="img-title">3 m 共模电场与磁环响应</div><div class="img-cap">对 50 Ω 开路源归一化，实测还需要真实共模激励。</div></div>
+        </div>
+        <div class="img-card" role="button" tabindex="0" aria-label="放大远端回流边界和峰位" onclick="openModal('16-EMI与电源模拟补全/figures/16B_远端机壳敏感性.png', '远端回流边界和峰位')">
+          <img src="16-EMI与电源模拟补全/figures/16B_远端机壳敏感性.png" loading="lazy" decoding="async" alt="远端回流边界和峰位">
+          <div class="img-meta"><div class="img-title">远端回流边界和峰位</div><div class="img-cap">浮置金属平板用于对照，不能代替实际主机。</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="sec-box">
+      <h2>16C　板内辐射与近场探测</h2><div class="sub">使用左下角为原点的工程坐标。探头距顶面 5 mm，先扫 ADC_CLK5 和 U10。</div>
+      <div class="img-grid">
+        <div class="img-card" role="button" tabindex="0" aria-label="放大板级谐波与相位复核" onclick="openModal('16-EMI与电源模拟补全/figures/16C_板级谐波与相位复核.png', '板级谐波与相位复核')">
+          <img src="16-EMI与电源模拟补全/figures/16C_板级谐波与相位复核.png" loading="lazy" decoding="async" alt="板级谐波与相位复核">
+          <div class="img-meta"><div class="img-title">板级谐波与相位复核</div><div class="img-cap">分开观察 80 与 81.36 MHz、240 与 244.08 MHz。</div></div>
+        </div>
+        <div class="img-card" role="button" tabindex="0" aria-label="放大近场 H / E 探头落点" onclick="openModal('16-EMI与电源模拟补全/figures/16C_近场探头定位.png', '近场 H / E 探头落点')">
+          <img src="16-EMI与电源模拟补全/figures/16C_近场探头定位.png" loading="lazy" decoding="async" alt="近场 H / E 探头落点">
+          <div class="img-meta"><div class="img-title">近场 H / E 探头落点</div><div class="img-cap">标记为局部峰值，颜色按两种探头分别归一化。</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="sec-box">
+      <h2>16D　输出网络和模拟供电</h2><div class="sub">区分无源峰化、供电纹波和 ADC 噪声。</div>
+      <div class="img-grid">
+        <div class="img-card" role="button" tabindex="0" aria-label="放大LC 与偏压灵敏度" onclick="openModal('16-EMI与电源模拟补全/figures/16D_LC与偏压.png', 'LC 与偏压灵敏度')">
+          <img src="16-EMI与电源模拟补全/figures/16D_LC与偏压.png" loading="lazy" decoding="async" alt="LC 与偏压灵敏度">
+          <div class="img-meta"><div class="img-title">LC 与偏压灵敏度</div><div class="img-cap">35% 保留率时 C52 为 7.7 µF，整轨约 27.83 µF。</div></div>
+        </div>
+        <div class="img-card" role="button" tabindex="0" aria-label="放大U15.4 局部旁路与阻抗" onclick="openModal('16-EMI与电源模拟补全/figures/16D_U15旁路与供电.png', 'U15.4 局部旁路与阻抗')">
+          <img src="16-EMI与电源模拟补全/figures/16D_U15旁路与供电.png" loading="lazy" decoding="async" alt="U15.4 局部旁路与阻抗">
+          <div class="img-meta"><div class="img-title">U15.4 局部旁路与阻抗</div><div class="img-cap">核对 5–10、20–25 和 40 MHz，再评估局部支路。</div></div>
+        </div>
+        <div class="img-card" role="button" tabindex="0" aria-label="放大模拟链底噪与 U27 翻转" onclick="openModal('16-EMI与电源模拟补全/figures/16D_模拟噪声与U27.png', '模拟链底噪与 U27 翻转')">
+          <img src="16-EMI与电源模拟补全/figures/16D_模拟噪声与U27.png" loading="lazy" decoding="async" alt="模拟链底噪与 U27 翻转">
+          <div class="img-meta"><div class="img-title">模拟链底噪与 U27 翻转</div><div class="img-cap">U27 监测 AFE_5V。慢升、慢降时记录多次过阈值的情况。</div></div>
+        </div>
+      </div>
     </div>
   </div>
 </div>
 
 <div id="modal" class="modal" onclick="this.classList.remove('open')">
   <span class="modal-close">&times;</span>
-  <img id="modal-img" src="">
+  <img id="modal-img" alt="">
   <div id="modal-cap" class="modal-cap"></div>
 </div>
 
@@ -351,19 +493,37 @@ function showTab(id, btn) {
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   document.getElementById(id).classList.add('active');
   btn.classList.add('active');
+  document.querySelectorAll('.tab-btn').forEach(b => b.setAttribute('aria-pressed',String(b === btn)));
+  if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
 }
 function openModal(src, title) {
   document.getElementById('modal-img').src = src;
+  document.getElementById('modal-img').alt = title;
   document.getElementById('modal-cap').textContent = title;
   document.getElementById('modal').classList.add('open');
 }
 
+function followSection() {
+  if (!/^#t[1-7]$/.test(location.hash)) return;
+  const id = location.hash.slice(1);
+  showTab(id,document.querySelectorAll('.tab-btn')[Number(id.slice(1))-1]);
+}
+window.addEventListener('hashchange',followSection);
+followSection();
+document.addEventListener('keydown',e => {
+  if(e.key === 'Escape') document.getElementById('modal').classList.remove('open');
+  if((e.key === 'Enter' || e.key === ' ') && e.target.matches('#t7 .img-card')) {
+    e.preventDefault();
+    e.target.click();
+  }
+});
 const items = [
   ["chk1", "上电前万用表通断档测 7 条电源轨（VBUS/SYS_5V/AFE_5V/IO_3V3/NRF_3V3/AUX_1V8/CORE_1V0）对地阻值，确认无短路。"],
   ["chk2", "限流电源 5.0 V / 150 mA 接入，实测静态电流与 nRF52840 SWD 识别，先刷入 R9G-v11-nRF52840-POWER-ONLY.hex 验证顺序上电。"],
-  ["chk3", "示波器单次触发抓 C42 端 USB 热插拔尖峰（对比 U6 VBUS 5.8 V 上限）；若超 5.6 V，在 C42 焊盘叠焊一颗 10 µF 聚合物/钽电容（仿真可压至 5.02 V）。"],
+  ["chk3", "同时测 J1、U6 VBUS 与 U9 后级。抓取插入首峰及超过 100 ms 的记录。U6 的 5.8 V 是绝对最大值，接近上限就暂停重复插拔。"],
   ["chk4", "测量 U11 输出 AUX_1V8 上升时间（确认落在 Spartan-7 0.2–50 ms 规范内），并对 C16/C52 国产电容做负载跳变压降抽测。"],
   ["chk5", "双向异常掉电反灌实测：分别先断 IO_3V3 或先断 AFE_5V，确认 U22/U32/R106 无持续反向电流及电压钳位异常。"],
+  ["chk11", "U15 旁路与纹波。用低电容差分探头测 U15.4 对 U15.11，记录同一负载下的峰峰值和 5–10、20–25、40 MHz 频谱，同时对照 U13 输出与 ADC_SAMPLE。记录探头接地和带宽。"],
   ["chk6", "刷入 R9G-v11-pm3_si2_selftest_b.hex 或 R9G-v11-pm3_si3_frame.hex，确认 FPGA 从串加载 DONE 拉高、SPI 4 MHz 自检/采帧逐字节零误码。"],
   ["chk7", "示波器观察 R76 (ADC_CLOCK)、R84 (ADC_RETURN) 及 R74 (ADC_D6) 波形，确认无越限串扰毛刺。"],
   ["chk8", "用 VNA / 示波器实测 HF_WIND (13.56 MHz) 与 LF_WIND (U19 5 档) 谐振峰，以及 U19 端压峰不超过 ±25 V。"],
@@ -372,12 +532,14 @@ const items = [
 ];
 const box = document.getElementById('checklist');
 items.forEach(([k, txt]) => {
-  const saved = localStorage.getItem('r9g_v11_' + k) === '1';
+  let saved = false;
+  try { saved = localStorage.getItem('r9g_v11_' + k) === '1'; } catch {}
   const div = document.createElement('div');
   div.className = 'chk-item' + (saved ? ' done' : '');
   div.innerHTML = `<input type="checkbox" ${saved?'checked':''}><div>${txt}</div>`;
+  div.querySelector('input').setAttribute('aria-label', txt);
   div.querySelector('input').addEventListener('change', e => {
-    localStorage.setItem('r9g_v11_' + k, e.target.checked ? '1' : '0');
+    try { localStorage.setItem('r9g_v11_' + k, e.target.checked ? '1' : '0'); } catch {}
     div.classList.toggle('done', e.target.checked);
   });
   box.appendChild(div);
