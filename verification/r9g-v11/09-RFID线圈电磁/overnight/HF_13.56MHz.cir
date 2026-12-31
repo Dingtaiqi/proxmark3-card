@@ -1,0 +1,55 @@
+* R9G v11 Full HF 13.56 MHz TX + RX Demodulation Transient (with 848 kHz Load Modulation)
+.model D_BAT54 D(IS=1e-7 N=1.05 RS=2.0 CJO=10p BV=30)
+
+* Bias rail (RX_BIAS = 1.40V)
+Vbias rx_bias 0 DC 1.40
+Vio io3v3 0 DC 3.30
+Vafe afe5v 0 DC 5.00
+
+* 5V 13.56MHz square wave driver (U17/U18 7x270 Ohm parallel = 40.3 Ohm)
+Vtx tx_src 0 PULSE(0 5.0 0 2n 2n 34.87n 73.746n)
+Rdrv tx_src hf_drive 40.3
+
+* Series tuning C84(120pF) || C85(10pF) = 130pF
+Cser hf_drive hf_hot 130p
+
+* HF_WIND coil (1.062uH, 0.85 Ohm) + coupled card load modulation (848kHz burst: 20% impedance dip)
+Lhf hf_hot hf_mid 1.062u
+Rhf hf_mid 0 0.85
+Chot_par hf_hot 0 6p
+* Behavioral reflected card load modulation at 848kHz (simulated via controlled resistor switching 5us..12us)
+Vmod mod_ctrl 0 PULSE(0 1 4u 20n 20n 590n 1.179u)
+Bmod hf_hot 0 I = V(hf_hot) * (0.002 + 0.004 * V(mod_ctrl))
+
+* RX Attenuator & Clamp: C78(1nF) + R25(2.2k) + R26(47) + D2(BAT54S)
+C78 hf_hot hf_ac 1n
+R25 hf_ac hf_att 2.2k
+R26 hf_att rx_bias 47
+D2_hi hf_att afe5v D_BAT54
+D2_lo 0 hf_att D_BAT54
+
+* U14 (AD8052, non-inverting gain = 1 + R28(1k)/R27(1k) = 2.0, BW ~ 100MHz)
+E_u14 u14_ideal 0 VALUE = { min(4.8, max(0.2, 1.40 + 2.0*(V(hf_att) - 1.40))) }
+R_u14 u14_ideal rx_hf_raw 5
+C_u14 rx_hf_raw 0 3p
+
+* Envelope Detector: D3(BAT54WS) + R29(10k to RX_BIAS) + C80(150pF to RX_BIAS)
+D3 rx_hf_raw hf_env D_BAT54
+R29 hf_env rx_bias 10k
+C80 hf_env rx_bias 150p
+
+* U15 (MCP6294 buffer) -> U1 (TMUX1511 2 Ohm) -> U32 (TMUX1101 1.8 Ohm, 17pF) -> U22 (OPA354) -> R80(68) + C112(68pF) -> ADC_SAMPLE
+E_u15 rx_hf_pkd 0 VALUE = { min(4.9, max(0.1, V(hf_env))) }
+R_mux rx_hf_pkd adc_in_iso 3.8
+C_u32 adc_in_iso 0 17p
+E_u22 adc_buf 0 VALUE = { min(3.25, max(0.05, V(adc_in_iso))) }
+R80 adc_buf adc_sample 68
+C112 adc_sample 0 68p
+
+.tran 2n 12u 0 2n
+.control
+run
+wrdata /var/tmp/r9g-em-coil/overnight_results/hf_rx_tran.dat v(hf_hot) v(hf_att) v(rx_hf_raw) v(hf_env) v(adc_sample) i(Vtx)
+quit
+.endc
+.end

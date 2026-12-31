@@ -1,0 +1,27 @@
+Controlled host fall at t=180 ms. Simplified current-limited eFuse envelope.
+.options reltol=1e-5 trtol=1 itl4=1000 abstol=1e-9
+Vhost h 0 DC 0 PWL(0 0 1u 5.25 180m 5.25 180.2m 0 220m 0)
+Rcable h l 0.15
+Lcable l bus 0.6u
+Resr bus cap .025
+Cvb cap 0 4.69u
+Ralways bus 0 250
+Venable en 0 DC 0 PWL(0 0 119.99m 0 120m 3.3 220m 3.3)
+Vlim rampref 0 DC 0 PWL(0 0 120m 0 132.502m 5.6 220m 5.6)
+Bef bus insense I=max(0,min(0.653725490196,(min(v(bus),v(rampref))-v(sys))/.028))
+Vsense insense sys 0
+Rout sys sCap 0.02
+Csys sCap 0 101.04u
+Vload gate 0 DC 0 PWL(0 0 138m 0 138.5m 1 220m 1)
+Bload sys 0 I=v(gate)*v(sys)*0.0896
+Rleak sys 0 10meg
+.control
+set wr_vecnames
+set wr_singlescale
+set noaskquit
+set numdgt=12
+tran .1u 220m 0 10u
+wrdata trace.dat v(bus) v(sys) i(Vhost) i(Vsense) v(en) v(gate)
+quit
+.endc
+.end

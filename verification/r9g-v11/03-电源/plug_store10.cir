@@ -1,0 +1,20 @@
+Charged reservoir plus finite upstream current
+.options method=gear maxord=2 reltol=1e-6 abstol=1e-10 vntol=1e-8 itl4=250
+Bcharge 0 src I=max(0,min(0.5,(5.0-v(src))/.05))
+Cstore ch 0 10u IC=5.0
+Rstore ch src .05
+Rcable src mid 0.25
+Lcable mid usb 0.6u IC=0
+Rs usb cap .025
+Centry cap 0 6.7u IC=0
+Vzero usb load 0
+Rpre load 0 250
+.control
+set wr_vecnames
+set wr_singlescale
+set numdgt=12
+tran 1n 100u 0 25n uic
+wrdata out.dat v(usb) i(lcable) v(src) v(ch) v(cap)
+quit
+.endc
+.end

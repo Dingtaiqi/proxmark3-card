@@ -1,0 +1,48 @@
+[
+ {
+  "analytic_control": true,
+  "dx_mm": 0.1,
+  "dk": 4.2,
+  "halfwidth_mm": 1,
+  "side_boundary": "open",
+  "shift": 0.0,
+  "outer_mask_10um": false,
+  "xyz": [
+   32,
+   24,
+   11
+  ],
+  "nodes": 8448,
+  "free_nodes": 6912,
+  "iter_count": 0,
+  "residual": 2.403742703623763e-15,
+  "charge_balance": 1.2688263138573208e-15,
+  "c_from_Q_pF": 0.44625106576512036,
+  "c_from_energy_pF": 0.44625106576512025,
+  "wall_s": 0.1977794190001987,
+  "maxrss_MiB": 80.4375
+ },
+ {
+  "analytic_control": false,
+  "dx_mm": 0.025,
+  "dk": 4.2,
+  "halfwidth_mm": 2.5,
+  "side_boundary": "ground",
+  "shift": 0.0,
+  "outer_mask_10um": false,
+  "xyz": [
+   201,
+   237,
+   86
+  ],
+  "nodes": 4096782,
+  "free_nodes": 3379405,
+  "iter_count": 7,
+  "residual": 2.6860074869014676e-09,
+  "charge_balance": 4.22457921545533e-10,
+  "c_from_Q_pF": 1.0015096422164584,
+  "c_from_energy_pF": 1.0015096422164835,
+  "wall_s": 32.40526373700004,
+  "maxrss_MiB": 2706.66796875
+ }
+]

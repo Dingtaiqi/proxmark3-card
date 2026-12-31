@@ -1,0 +1,72 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R9G v11 · 首板测点</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f3;color:#102d35;font:15px/1.58 "Microsoft YaHei UI","PingFang SC",sans-serif}main{max-width:1410px;margin:auto;padding:28px 34px}.top{display:flex;justify-content:space-between;align-items:center}.model{font:bold 13px/1.5 Consolas,monospace;letter-spacing:.10em;color:#006b68}.tag{display:inline-block;background:#d7ebe6;border-radius:6px;color:#15605d;padding:4px 9px;font-size:12px}h1{font-size:30px;letter-spacing:-.02em;line-height:1.32;margin:7px 0 16px}h2{font-size:20px;margin:0}p{margin:0}nav{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:15px}button{background:none;color:#2d4e51;font:inherit;cursor:pointer;border:1px solid transparent;border-radius:7px;padding:7px 15px}button:hover{background:#e8efec}button[aria-pressed=true]{background:#114d51;color:white}button:focus-visible{outline:3px solid #eda947;outline-offset:2px}section{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(345px,1fr);gap:20px}.panel{background:white;border:1px solid #dce4df;border-radius:15px;overflow:hidden}.maphead,.side,.zoom,.legend,footer,.switcher{display:flex;align-items:center;gap:9px}.maphead,.legend{padding:13px 17px;justify-content:space-between}.switcher{padding:3px;background:#eef3f1;border-radius:9px;gap:1px}.maphead button{font-size:13px;padding:4px 10px}.zoom button{border:1px solid #dfe8e5;min-width:30px}.zoom span{font:14px Consolas}.view{overflow:hidden;aspect-ratio:85.6/54;border-block:1px solid #e0e5e1;position:relative;background:#071e25}.view svg{width:100%;height:100%;display:block;touch-action:none;cursor:grab;user-select:none}.view svg.drag{cursor:grabbing}.legend{gap:16px;justify-content:flex-start;font-size:12px;flex-wrap:wrap}.legend i{display:inline-block;border-radius:50%;width:10px;height:10px;margin-right:5px}.legend span{display:flex;align-items:center}.label{font:13px Consolas;color:#47716e}.location{margin-top:12px;padding:12px 16px;border-left:3px solid #2f8179;background:#ecf3f0;color:#315959;font-size:13px}.summary{padding:19px 19px 13px;border-bottom:1px solid #e0e9e4}.summary p{margin-top:6px;color:#385658;font-size:13px;line-height:1.75}.pt{display:grid;grid-template-columns:24px 74px 1fr auto;align-items:center;width:100%;font-size:13px;text-align:left;padding:10px 16px;gap:7px;border-radius:0;border-bottom:1px solid #e9efed}.pt[aria-pressed=true]{background:#e1f2ed;color:#0c5552}.pt b,.pt code,.mono{font-family:Consolas,monospace}.pt b{font-size:15px}.pt code{font-size:13px;word-break:break-all}.pt small{color:#5d7375}.circ{display:inline-flex;width:22px;height:22px;align-items:center;justify-content:center;color:#1f625c;background:#deebe7;border-radius:50%;font:bold 12px Consolas}.pt[aria-pressed=true] .circ{color:white;background:#0a6562}.focus{padding:18px 19px}.focus h2{font:700 21px/1.25 Consolas;word-break:break-all}.focus h2 span{font-size:15px;color:#0c746b}.focus p{padding:7px 0 10px;font-size:14px}.measure{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:5px}.measure div{background:#f2f6f4;border-radius:8px;padding:9px}.measure small{display:block;color:#54706d;font-size:11px;line-height:1.2}.measure b{font:700 18px Consolas;display:block;margin-top:5px}.gbox{padding:10px 1px 0;font-size:13px;color:#446463}.gbox strong{color:#057765}.hint{color:#607573;font-size:12px;margin-top:10px}footer{border-top:1px solid #d3dfdc;margin-top:23px;justify-content:space-between;padding:12px 0;color:#486965;font-size:12px}.small{font-size:13px;color:#567370}.view .mark{cursor:pointer}
+@media(max-width:930px){main{padding:15px}section{grid-template-columns:1fr;gap:12px}.tag{font-size:11px}.top .small{display:none}h1{font-size:24px}nav button{padding:5px 8px;font-size:13px}.maphead{padding:8px;gap:3px}.maphead button{padding:4px 6px}.zoom,.side{gap:4px}.legend{padding:8px;gap:10px}.maphead .label{display:none}.side .switcher{flex-shrink:0}footer{align-items:flex-start;flex-direction:column}.location{margin-top:5px}.view svg{min-height:172px}.pt{padding:9px 14px}.summary{padding-top:14px}}
+</style><main>
+<div class=top><div class=model>SI3 · R9G-PROTO / V11</div><div class=small>85.60 × 54.00 mm　·　6 层　·　Gerber 与飞针坐标</div></div>
+<h1>首板测点定位</h1>
+<nav id=nav aria-label="测试分组"></nav>
+<section>
+<div><div class=panel><div class=maphead><div class=side><div class=switcher id=sides><button id=front>正面</button><button id=back>背面</button></div><span class=label id=dir></span></div><div class=zoom><button id=minus aria-label="缩小">−</button><span id=scale>1×</span><button id=plus aria-label="放大">+</button><button id=fit>全板</button><button id=center>看细节</button></div></div>
+<div class=view><svg id=board xmlns="http://www.w3.org/2000/svg" viewBox="0 0 85.6 54" role="img" aria-label="PCB 实际焊盘和选中测点"><defs><clipPath id=shape><rect width="85.6" height="54" rx="3"/></clipPath></defs><image id=art width="85.6" height="54" clip-path="url(#shape)"/><g id=symbols></g></svg></div>
+<div class=legend><span><i style="background:#ff734f"></i>当前测点</span><span><i style="background:#28cec3"></i>同组测点</span><span><i style="background:#9df36e"></i>参考地</span><span><i style="background:#cfb77e"></i>阻焊开窗</span></div></div>
+<div id=ori class=location></div>
+<p class=hint>点列表可自动切换板面。滚轮缩放，拖动平移。画面仅供定位，元件遮挡及探针间距需在实板确认。</p>
+</div>
+<aside class=panel><div class=summary><h2 id=label></h2><p id=desc></p></div><div id=rows></div><div class=focus><h2 id=title></h2><p id=note></p><div id=grid class=measure></div><div class=gbox id=gnd></div><div class=hint id=cad></div></div></aside>
+</section><footer><span>背面从正面左右翻转，上下方向不变。坐标单位均为 mm。</span><span>离线查看 · 不连接服务器 · 不修改工程</span></footer></main>
+<script>
+const data=__DATA__, im=__MAPS__,$=k=>document.getElementById(k),P=data.pins,W=85.6,H=54,B=$("board");
+let group=0,side='T',key='',x=W/2,y=H/2,z=1,drag=null,drawn='';
+const X=p=>side==='T'?p.x:W-p.x, Y=p=>H-p.y, clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function act(b,ok){b.setAttribute("aria-pressed",String(ok))}
+function recenter(f){const p=P[key];x=X(p);y=Y(p);z=f;paint()}
+function zoom(val,atx=x,aty=y){let n=clamp(val,1,16);x=atx+(x-atx)*z/n;y=aty+(y-aty)*z/n;z=n;paint()}
+function paint(){
+ if(drawn!==side){$('art').setAttribute('href',im[side]);drawn=side}
+ const a=W/(2*z),b=H/(2*z); x=clamp(x,a,W-a);y=clamp(y,b,H-b);
+ B.setAttribute('viewBox',[x-a,y-b,a*2,b*2].join(" "));$("scale").textContent=+z.toFixed(1)+'×';let s='';
+ const mark=(p,mode,n)=>{
+ const fill=mode===1?'#ff734f':mode===2?'#9df36e':'#28cec3',xx=X(p),yy=Y(p),r=1/z;
+ const dot=mode===1?0.82:0.56;
+ if(mode===2&&z<2.1)return;
+ s+='<g data-key="'+p.id+'" class="mark" transform="translate('+xx+' '+yy+') scale('+r+')"><title>'+p.label+' · '+p.net+'</title><circle r="'+dot+'" fill="none" stroke="#041618" stroke-width=".48"/><circle r="'+dot+'" fill="none" stroke="'+fill+'" stroke-width=".25"/><circle r=".115" fill="white"/>';
+ if(mode===1||mode===2) {const dx=xx>x?-1:1,dy=yy>y?-1:1,tx=dx*4.6;
+ let ty=dy*3.7;
+ if(mode===2){const tx0=(X(P[key])-xx)*z+(X(P[key])>x?-1:1)*4.6,ty0=(Y(P[key])-yy)*z+(Y(P[key])>y?-1:1)*3.7;
+ if(Math.abs(tx-tx0)<6.1&&Math.abs(ty-ty0)<2.35)ty=dy*8.7}
+ const msg=mode===2?'GND':p.label;
+ s+='<path d="M'+(.55*dx)+' '+(.55*dy)+' L'+(tx*.77)+' '+(ty*.88)+'" stroke="'+fill+'" stroke-width=".2"/><rect x="'+(tx-2.94)+'" y="'+(ty-1.03)+'" width="5.88" height="2.06" fill="'+fill+'" rx=".42"/><text x="'+tx+'" y="'+(ty+.4)+'" fill="#062427" font-family="Consolas,monospace" font-size="1.16" font-weight="bold" text-anchor="middle">'+msg+'</text>'}
+ s+='</g>'};
+ for(const [i,k] of data.groups[group].ids.entries()) if(P[k].side===side&&k!==key)mark(P[k],0,i);
+ const p=P[key],gr=P[p.gnd]; if(gr&&z>=2.1&&((gr.side===side)||(gr.id.startsWith("PAD"))))mark(gr,2,0);
+ mark(p,1,0);$('symbols').innerHTML=s;
+}
+function select(k,detail=false){
+ key=k;const p=P[k];side=p.side;const g=data.groups[group];const t=(side==='T');
+ $('label').textContent=g.title;$('desc').textContent=g.note;
+ $('rows').innerHTML=g.ids.map((v,i)=>'<button class="pt" aria-pressed="'+(v===k)+'" data-id="'+v+'"><span class=circ>'+(i+1)+'</span><b>'+P[v].label+'</b><code>'+P[v].net+'</code><small>'+(P[v].side==='T'?'正面':'背面')+'</small></button>').join('');
+ $('title').innerHTML=p.label+' <span>'+p.net+'</span>';$('note').textContent=p.note;
+ $('grid').innerHTML='<div><small>从当前面左边量</small><b>'+X(p).toFixed(3)+'</b></div><div><small>从下边量</small><b>'+p.y.toFixed(3)+'</b></div>';
+ $('gnd').innerHTML=p.gnd?('参考地　<strong>'+P[p.gnd].label+'</strong>　'+(p.gnd.startsWith('PAD')?'通孔':'同面')+(Math.hypot(P[p.gnd].x-p.x,P[p.gnd].y-p.y)>3?' · 距离较远，仅作低频参考':' · 优先短接地弹簧')):'建议用低电容差分探头，先核实两端电位。';
+ $('cad').textContent='工程坐标　X '+p.x.toFixed(3)+'　Y '+p.y.toFixed(3)+'　·　'+(p.aperture?'中心开窗已核对':'开窗待核');
+ $('dir').textContent=t?'USB 在右侧':'USB 在左侧';
+ $('ori').textContent=t?'当前为正面，USB 接口朝右。金色区域按顶层阻焊开窗绘制。':'当前为背面，USB 接口朝左。画面已经左右镜像，可直接按当前面的读数定位。';
+ act($('front'),t);act($('back'),!t);
+ for (const el of $('nav').children)act(el,Number(el.dataset.g)===group);
+ if(detail)recenter(Math.max(z,4.5));else recenter(1)
+}
+function groupAt(i){group=i;select(data.groups[i].ids[0])}
+$('nav').innerHTML=data.groups.map((v,i)=>'<button data-g="'+i+'">'+v.title+'</button>').join('');
+$('nav').onclick=e=>{const el=e.target.closest('button');if(el)groupAt(+el.dataset.g)};
+$('rows').onclick=e=>{let el=e.target.closest('button');if(el)select(el.dataset.id,true)};
+function changeSide(s){if(s===side)return;let id=data.groups[group].ids.find(k=>P[k].side===s);if(!id){group=s==='B'?1:0;id=data.groups[group].ids[0]}select(id)}
+$('front').onclick=()=>changeSide('T');$('back').onclick=()=>changeSide('B');
+$('plus').onclick=()=>recenter(Math.min(z*1.75,16));$('minus').onclick=()=>zoom(z/1.75);$('fit').onclick=()=>recenter(1);$('center').onclick=()=>recenter(6.5);
+B.addEventListener('wheel',e=>{e.preventDefault();let q=new DOMPoint(e.clientX,e.clientY).matrixTransform(B.getScreenCTM().inverse());zoom(z*Math.exp(-e.deltaY*.0016),q.x,q.y)},{passive:false});
+B.onpointerdown=e=>{const hit=e.target.closest('[data-key]');if(hit){if(data.groups[group].ids.includes(hit.dataset.key))select(hit.dataset.key,true);return}
+ drag=[e.clientX,e.clientY,x,y];B.setPointerCapture(e.pointerId);B.classList.add('drag')};
+B.onpointermove=e=>{if(!drag)return;const s=W/B.getBoundingClientRect().width/z;x=drag[2]-(e.clientX-drag[0])*s;y=drag[3]-(e.clientY-drag[1])*s;paint()};
+B.onpointerup=B.onpointercancel=()=>{drag=null;B.classList.remove('drag')};groupAt(0)
+</script></html>

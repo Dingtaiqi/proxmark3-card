@@ -1,0 +1,17 @@
+﻿器件,引脚,符号名称,原理图网络,PCB PAD_NET,飞针表网络,判定范围
+U19,2,VP,LF_VP,LF_VP,LF_VP,三份记录一致，电压未测
+U19,3,GND,GND,GND,GND,三份记录一致，电压未测
+U19,4,VN,LF_VN,LF_VN,LF_VN,三份记录一致，电压未测
+U19,13,VDD,IO_3V3,IO_3V3,IO_3V3,三份记录一致，电压未测
+U19,16,ENB,GND,GND,GND,三份记录一致，电压未测
+U19,21,EP,LF_VN,LF_VN,LF_VN,三份记录一致，电压未测
+U17,10,GND,GND,GND,GND,三份记录一致，电压未测
+U17,20,VCC,AFE_5V,AFE_5V,AFE_5V,三份记录一致，电压未测
+U18,10,GND,GND,GND,GND,三份记录一致，电压未测
+U18,20,VCC,AFE_5V,AFE_5V,AFE_5V,三份记录一致，电压未测
+C96,1,1,LF_VP,LF_VP,LF_VP,三份记录一致，电压未测
+C96,2,2,GND,GND,GND,三份记录一致，电压未测
+C97,1,1,LF_VN,LF_VN,LF_VN,三份记录一致，电压未测
+C97,2,2,GND,GND,GND,三份记录一致，电压未测
+C98,1,1,IO_3V3,IO_3V3,IO_3V3,三份记录一致，电压未测
+C98,2,2,GND,GND,GND,三份记录一致，电压未测

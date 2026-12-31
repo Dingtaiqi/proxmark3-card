@@ -1,0 +1,22 @@
+IO fall; AFE stays on. Assumed clamp; SEL fall represents logic + comparator delay.
+.options reltol=1e-6 abstol=1e-12 itl4=200 method=gear maxord=2
+Vio io 0 DC 3.3 PWL(0 3.3 1u 3.3 6.0u 0 13.0u 0)
+Vinput in 0 1.65
+Vsel en 0 DC 5 PWL(0 5 5.5400909090909085u 5 5.552090909090908u 0 13.0u 0)
+Siso in out en 0 ss
+.model ss SW(Ron=1.8 Roff=1e12 Vt=2.5 Vh=0)
+Cswitch out 0 17.71p
+R106 out sense 1k
+Cin sense 0 4.66p
+Bin sense i_inj I=max(0,(v(sense)-v(io)-0.5)/5)
+Vread i_inj io 0
+Rbleed sense 0 1e10
+.control
+set wr_vecnames
+set wr_singlescale
+set numdgt=12
+tran 1n 13.0u 0 0.005u
+wrdata s.dat v(io) v(sense) i(Vread) v(en) v(out)
+quit
+.endc
+.end

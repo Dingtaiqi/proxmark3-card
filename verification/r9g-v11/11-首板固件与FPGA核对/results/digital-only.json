@@ -1,0 +1,22 @@
+{
+  "dut": "selftest_port only",
+  "not_included": "Board top, PLL, carrier, acquisition, glitch injection, routed timing",
+  "series": [
+    {
+      "clock_MHz": 4,
+      "transactions": 19,
+      "sampled_bits": 1256,
+      "window_changes": 0,
+      "sim_only_setup_ns": 73.835,
+      "sim_only_hold_ns": 122.638
+    },
+    {
+      "clock_MHz": 8,
+      "transactions": 19,
+      "sampled_bits": 1256,
+      "window_changes": 0,
+      "sim_only_setup_ns": 11.235,
+      "sim_only_hold_ns": 58.468
+    }
+  ]
+}

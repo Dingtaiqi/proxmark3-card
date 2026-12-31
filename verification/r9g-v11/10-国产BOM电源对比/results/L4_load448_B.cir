@@ -1,0 +1,14 @@
+Winding loss envelope L4 B load448
+.options reltol=1e-7 abstol=1e-10 method=gear maxord=2
+Vcoil src 0 DC 0 PWL(0u 0.016 0.35744u 0.016 0.3574402u -4.984 0.4u -4.984 0.4000002u 5 0.44155896538u 5 0.44155916538u 0.016 0.8u 0.016 0.8000002u 0.016 1.15744u 0.016 1.1574402u -4.984 1.2u -4.984 1.2000002u 5 1.24155896538u 5 1.24155916538u 0.016 1.6u 0.016 1.6000002u 0.016 1.95744u 0.016 1.9574402u -4.984 2u -4.984 2.0000002u 5 2.04155896538u 5 2.04155916538u 0.016 2.4u 0.016)
+Lcoil src b 1.5u IC=0.4764331591283
+Rdcr b 0 0.019
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=14
+tran 0.0016u 2.4000000000000004u 0 0.0016u uic
+wrdata t.dat i(Lcoil) v(src)
+quit
+.endc
+.end

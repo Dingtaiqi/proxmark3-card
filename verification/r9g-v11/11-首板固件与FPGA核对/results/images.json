@@ -1,0 +1,24 @@
+{
+  "scope": "standalone rail bench only; no analog path, FPGA programming, capture or transmit",
+  "board": "pm3_card_s1f/nrf52840",
+  "bin_bytes": 41404,
+  "hex_regions": [
+    [
+      0,
+      39084
+    ],
+    [
+      39088,
+      41404
+    ]
+  ],
+  "gap_bytes": 4,
+  "MSP": "0x20000c60",
+  "reset": "0x1811",
+  "bench_symbol": "0x200000a0",
+  "sha256": {
+    "R9G-v11-nRF52840-POWER-ONLY.hex": "cf537a4b2701ea87e6941e9e83168563b0f3694320a53c1a537dd11d79ccb5a0",
+    "R9G-v11-nRF52840-POWER-ONLY.bin": "ad756846a0c71f81c45ed4a58b4f5e9bad7e77012b65ae4937426b85c12df413",
+    "R9G-v11-nRF52840-POWER-ONLY.elf": "e8dff8691bd7d9f0000c5328d959693e03afd8d6e10f65f630326b9bf4e5375b"
+  }
+}

@@ -1,0 +1,62 @@
+{
+ "count": 196,
+ "vcco": {
+  "0": 2,
+  "14": 3,
+  "34": 3
+ },
+ "class_counts": {
+  "电源或固定电平": 81,
+  "原理图未连": 74,
+  "普通 I/O": 33,
+  "专用或配置端": 8
+ },
+ "physical": {
+  "相同": 120,
+  "未连接自动名": 74,
+  "自动名，全部焊盘成员一致": 2
+ },
+ "pins_xdc": {
+  "无用户端口约束": 172,
+  "同名": 14,
+  "总线命名差异": 8,
+  "串阻两端名称差异": 1,
+  "逻辑别名待核": 1
+ },
+ "si3_xdc": {
+  "无用户端口约束": 170,
+  "同名": 12,
+  "总线命名差异": 12,
+  "串阻两端名称差异": 1,
+  "逻辑别名待核": 1
+ },
+ "xdc_counts": [
+  24,
+  26
+ ],
+ "signal_counts": [
+  9,
+  7
+ ],
+ "base_connected_unassigned": {
+  "电源或固定电平": 81,
+  "普通 I/O": 9,
+  "专用或配置端": 8
+ },
+ "si3_connected_unassigned": {
+  "电源或固定电平": 81,
+  "普通 I/O": 7,
+  "专用或配置端": 8
+ },
+ "no_AUX_PG": true,
+ "profile_voltage_static": "LVCMOS33 vs VCCO nominal only",
+ "sha256": {
+  "交付\\R9G-PROTO-Neon\\R9G\\schematic-netlist.json": "c1b7b6869ffd4ffb00a3cd0342ab397b499d38c3b090251b71039216da8e8600",
+  "交付\\R9G-PROTO-Neon\\R9G\\gerber.zip": "2f631adc3ab7731287572e6c7d1082341dc9fc574c8cbd18e3c2d793958d75b4",
+  "交付\\R9G-PROTO-Neon\\R9G\\SI3-R9G-PROTO-native.epro2": "fc3524e2242bcfe371c33b7882ee5ee6aa6df476b5b3117f66f7c863c4a5b61c",
+  "proxmark3-card\\fpga\\pins.xdc": "fe4976cf8e7b1397a6cae0a12285bea5255638307ac7b3bf0765b5bab425a1a9",
+  "proxmark3-card\\fpga\\si3\\si3.xdc": "e0ebd8e5a34ebd7ab002e3abb57488eb68cae2b24533ed05659fa2c8f2f8a985",
+  "reports\\fpga-io\\package-io.rpt": "261eaf00e7113bdca9caa18b1328ddf4342a2b2a5497bb01ffaa0ae8d00bd66f"
+ },
+ "git": "44cba704c5e87f3ff8c69e6286d85112e3deb057808d208692a0eb7e57739346"
+}

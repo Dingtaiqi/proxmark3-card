@@ -1,0 +1,29 @@
+Input to ADC small-signal sensitivity
+.include ../../input/OPA354.lib
+.options itl1=4000 itl4=500 abstol=2e-13 reltol=1e-6
+Vio vio 0 3.3
+Vsrc src 0 dc 1.4 ac 1
+Rsrc src adc_in 0.01
+Ru32a adc_in mid 0.9
+Csw mid 0 17p
+Ru32b mid iso 0.9
+Ciso iso 0 0.71p
+R106 iso sense 1000
+Csense sense 0 0.66p
+Xu22 sense buf vio 0 buf OPA354
+Cbuf buf 0 0.5p
+R80 buf sample 68
+C112 sample 0 68p
+Csample sample 0 5.0p
+.control
+set noaskquit
+set numdgt=15
+set wr_singlescale
+set wr_vecnames
+op
+wrdata op.dat v(sense) v(buf) v(sample) i(Vio)
+ac dec 180 1k 200Meg
+wrdata ac.dat v(adc_in) v(sense) v(buf) v(sample)
+quit
+.endc
+.end

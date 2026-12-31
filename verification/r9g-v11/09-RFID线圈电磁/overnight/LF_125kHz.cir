@@ -1,0 +1,49 @@
+* R9G v11 Full LF 125 kHz TX + RX Demodulation Transient (with 4 kHz ASK Load Modulation)
+.model D_BAT54 D(IS=1e-7 N=1.05 RS=2.0 CJO=10p BV=30)
+
+Vbias rx_bias 0 DC 1.40
+Vafe afe5v 0 DC 5.00
+
+* 5V 125kHz square wave driver (U17/U18 7x270 Ohm = 40.3 Ohm)
+Vtx tx_src 0 PULSE(0 5.0 0 10n 10n 3.99u 8.0u)
+Rdrv tx_src lf_drive 40.3
+
+* Base C86+C87 = 920pF + U19(A0, 1.5 Ohm) + C88+C89+C90 = 16.9nF
+Cbase lf_drive lf_hot 920p
+Ru19 lf_drive lf_cap125 1.5
+C125 lf_cap125 lf_hot 16.9n
+
+* LF_WIND (92.8uH, 17.23 Ohm) + parasitic 65pF + ASK card modulation (4 kHz)
+Llf lf_hot lf_mid 92.8u
+Rlf lf_mid 0 17.23
+Chot_par lf_hot 0 65p
+Vmod mod_ctrl 0 PULSE(0 1 150u 1u 1u 125u 250u)
+Bmod lf_hot 0 I = V(lf_hot) * (0.001 + 0.003 * V(mod_ctrl))
+
+* RX Attenuator: C79(100nF) + R30(1k) + R31(47) + D4(BAT54S)
+C79 lf_hot lf_ac 100n
+R30 lf_ac lf_att 1k
+R31 lf_att rx_bias 47
+D4_hi lf_att afe5v D_BAT54
+D4_lo 0 lf_att D_BAT54
+
+* U14 (AD8052, gain = 1 + R33(750)/R32(1k) = 1.75)
+E_u14 rx_lf_raw 0 VALUE = { min(4.8, max(0.2, 1.40 + 1.75*(V(lf_att) - 1.40))) }
+
+* Envelope Detector: D5(BAT54WS) + R34(100k) + C81(1nF)
+D5 rx_lf_raw lf_env D_BAT54
+R34 lf_env rx_bias 100k
+C81 lf_env rx_bias 1n
+
+* U15 -> U1 -> U32 -> U22 -> R80/C112 -> ADC_SAMPLE
+E_u15 rx_lf_pkd 0 VALUE = { min(4.9, max(0.1, V(lf_env))) }
+R80 rx_lf_pkd adc_sample 68
+C112 adc_sample 0 68p
+
+.tran 200n 600u 0 200n
+.control
+run
+wrdata /var/tmp/r9g-em-coil/overnight_results/lf_rx_tran.dat v(lf_hot) v(lf_att) v(rx_lf_raw) v(lf_env) v(adc_sample) i(Vtx)
+quit
+.endc
+.end

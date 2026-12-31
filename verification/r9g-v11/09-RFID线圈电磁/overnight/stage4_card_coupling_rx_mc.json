@@ -1,0 +1,1221 @@
+{
+  "card_coupling": {
+    "HF_ID1_card": {
+      "dx0_z1": {
+        "M_nH": 303.96,
+        "k_pct": 18.291,
+        "V_hot_idle_V": 4.396,
+        "V_hot_mod_V": 5.759,
+        "dV_hot_mod_mV": 1362.92,
+        "mod_depth_pct": 31.0,
+        "V_card_idle_V": 8.93,
+        "I_coil_mA": 48.1
+      },
+      "dx0_z3": {
+        "M_nH": 294.28,
+        "k_pct": 17.709,
+        "V_hot_idle_V": 4.483,
+        "V_hot_mod_V": 5.809,
+        "dV_hot_mod_mV": 1325.46,
+        "mod_depth_pct": 29.57,
+        "V_card_idle_V": 8.84,
+        "I_coil_mA": 49.2
+      },
+      "dx0_z5": {
+        "M_nH": 277.21,
+        "k_pct": 16.682,
+        "V_hot_idle_V": 4.641,
+        "V_hot_mod_V": 5.894,
+        "dV_hot_mod_mV": 1252.61,
+        "mod_depth_pct": 26.99,
+        "V_card_idle_V": 8.65,
+        "I_coil_mA": 51.1
+      },
+      "dx0_z8": {
+        "M_nH": 244.5,
+        "k_pct": 14.713,
+        "V_hot_idle_V": 4.957,
+        "V_hot_mod_V": 6.048,
+        "dV_hot_mod_mV": 1091.07,
+        "mod_depth_pct": 22.01,
+        "V_card_idle_V": 8.19,
+        "I_coil_mA": 54.8
+      },
+      "dx0_z12": {
+        "M_nH": 199.24,
+        "k_pct": 11.989,
+        "V_hot_idle_V": 5.406,
+        "V_hot_mod_V": 6.238,
+        "dV_hot_mod_mV": 832.1,
+        "mod_depth_pct": 15.39,
+        "V_card_idle_V": 7.3,
+        "I_coil_mA": 59.9
+      },
+      "dx0_z16": {
+        "M_nH": 159.52,
+        "k_pct": 9.599,
+        "V_hot_idle_V": 5.787,
+        "V_hot_mod_V": 6.378,
+        "dV_hot_mod_mV": 590.91,
+        "mod_depth_pct": 10.21,
+        "V_card_idle_V": 6.25,
+        "I_coil_mA": 64.1
+      },
+      "dx0_z20": {
+        "M_nH": 127.24,
+        "k_pct": 7.657,
+        "V_hot_idle_V": 6.068,
+        "V_hot_mod_V": 6.471,
+        "dV_hot_mod_mV": 402.65,
+        "mod_depth_pct": 6.64,
+        "V_card_idle_V": 5.23,
+        "I_coil_mA": 67.2
+      },
+      "dx0_z25": {
+        "M_nH": 96.34,
+        "k_pct": 5.797,
+        "V_hot_idle_V": 6.298,
+        "V_hot_mod_V": 6.542,
+        "dV_hot_mod_mV": 243.25,
+        "mod_depth_pct": 3.86,
+        "V_card_idle_V": 4.11,
+        "I_coil_mA": 69.7
+      },
+      "dx0_z30": {
+        "M_nH": 73.69,
+        "k_pct": 4.434,
+        "V_hot_idle_V": 6.435,
+        "V_hot_mod_V": 6.582,
+        "dV_hot_mod_mV": 146.6,
+        "mod_depth_pct": 2.28,
+        "V_card_idle_V": 3.21,
+        "I_coil_mA": 71.2
+      },
+      "dx10_z1": {
+        "M_nH": 338.43,
+        "k_pct": 20.365,
+        "V_hot_idle_V": 4.102,
+        "V_hot_mod_V": 5.574,
+        "dV_hot_mod_mV": 1472.13,
+        "mod_depth_pct": 35.89,
+        "V_card_idle_V": 9.18,
+        "I_coil_mA": 44.4
+      },
+      "dx10_z3": {
+        "M_nH": 319.76,
+        "k_pct": 19.242,
+        "V_hot_idle_V": 4.258,
+        "V_hot_mod_V": 5.676,
+        "dV_hot_mod_mV": 1417.74,
+        "mod_depth_pct": 33.3,
+        "V_card_idle_V": 9.06,
+        "I_coil_mA": 46.4
+      },
+      "dx10_z5": {
+        "M_nH": 292.63,
+        "k_pct": 17.609,
+        "V_hot_idle_V": 4.498,
+        "V_hot_mod_V": 5.817,
+        "dV_hot_mod_mV": 1318.79,
+        "mod_depth_pct": 29.32,
+        "V_card_idle_V": 8.83,
+        "I_coil_mA": 49.3
+      },
+      "dx10_z8": {
+        "M_nH": 248.86,
+        "k_pct": 14.975,
+        "V_hot_idle_V": 4.914,
+        "V_hot_mod_V": 6.029,
+        "dV_hot_mod_mV": 1114.07,
+        "mod_depth_pct": 22.67,
+        "V_card_idle_V": 8.26,
+        "I_coil_mA": 54.3
+      },
+      "dx10_z12": {
+        "M_nH": 196.16,
+        "k_pct": 11.804,
+        "V_hot_idle_V": 5.436,
+        "V_hot_mod_V": 6.25,
+        "dV_hot_mod_mV": 813.55,
+        "mod_depth_pct": 14.97,
+        "V_card_idle_V": 7.22,
+        "I_coil_mA": 60.2
+      },
+      "dx10_z16": {
+        "M_nH": 153.88,
+        "k_pct": 9.26,
+        "V_hot_idle_V": 5.838,
+        "V_hot_mod_V": 6.395,
+        "dV_hot_mod_mV": 557.06,
+        "mod_depth_pct": 9.54,
+        "V_card_idle_V": 6.09,
+        "I_coil_mA": 64.7
+      },
+      "dx10_z20": {
+        "M_nH": 121.26,
+        "k_pct": 7.297,
+        "V_hot_idle_V": 6.116,
+        "V_hot_mod_V": 6.486,
+        "dV_hot_mod_mV": 369.81,
+        "mod_depth_pct": 6.05,
+        "V_card_idle_V": 5.02,
+        "I_coil_mA": 67.7
+      },
+      "dx10_z25": {
+        "M_nH": 91.07,
+        "k_pct": 5.48,
+        "V_hot_idle_V": 6.333,
+        "V_hot_mod_V": 6.552,
+        "dV_hot_mod_mV": 219.04,
+        "mod_depth_pct": 3.46,
+        "V_card_idle_V": 3.9,
+        "I_coil_mA": 70.1
+      },
+      "dx10_z30": {
+        "M_nH": 69.43,
+        "k_pct": 4.178,
+        "V_hot_idle_V": 6.457,
+        "V_hot_mod_V": 6.588,
+        "dV_hot_mod_mV": 130.77,
+        "mod_depth_pct": 2.03,
+        "V_card_idle_V": 3.03,
+        "I_coil_mA": 71.4
+      },
+      "dx20_z1": {
+        "M_nH": 285.52,
+        "k_pct": 17.182,
+        "V_hot_idle_V": 4.564,
+        "V_hot_mod_V": 5.853,
+        "dV_hot_mod_mV": 1289.14,
+        "mod_depth_pct": 28.25,
+        "V_card_idle_V": 8.75,
+        "I_coil_mA": 50.1
+      },
+      "dx20_z3": {
+        "M_nH": 270.75,
+        "k_pct": 16.293,
+        "V_hot_idle_V": 4.703,
+        "V_hot_mod_V": 5.926,
+        "dV_hot_mod_mV": 1222.87,
+        "mod_depth_pct": 26.0,
+        "V_card_idle_V": 8.57,
+        "I_coil_mA": 51.8
+      },
+      "dx20_z5": {
+        "M_nH": 248.16,
+        "k_pct": 14.933,
+        "V_hot_idle_V": 4.921,
+        "V_hot_mod_V": 6.032,
+        "dV_hot_mod_mV": 1110.42,
+        "mod_depth_pct": 22.56,
+        "V_card_idle_V": 8.25,
+        "I_coil_mA": 54.4
+      },
+      "dx20_z8": {
+        "M_nH": 210.77,
+        "k_pct": 12.683,
+        "V_hot_idle_V": 5.292,
+        "V_hot_mod_V": 6.192,
+        "dV_hot_mod_mV": 900.83,
+        "mod_depth_pct": 17.02,
+        "V_card_idle_V": 7.55,
+        "I_coil_mA": 58.6
+      },
+      "dx20_z12": {
+        "M_nH": 165.5,
+        "k_pct": 9.959,
+        "V_hot_idle_V": 5.731,
+        "V_hot_mod_V": 6.358,
+        "dV_hot_mod_mV": 627.09,
+        "mod_depth_pct": 10.94,
+        "V_card_idle_V": 6.43,
+        "I_coil_mA": 63.5
+      },
+      "dx20_z16": {
+        "M_nH": 129.41,
+        "k_pct": 7.787,
+        "V_hot_idle_V": 6.05,
+        "V_hot_mod_V": 6.465,
+        "dV_hot_mod_mV": 414.77,
+        "mod_depth_pct": 6.86,
+        "V_card_idle_V": 5.3,
+        "I_coil_mA": 67.0
+      },
+      "dx20_z20": {
+        "M_nH": 101.82,
+        "k_pct": 6.127,
+        "V_hot_idle_V": 6.261,
+        "V_hot_mod_V": 6.53,
+        "dV_hot_mod_mV": 269.46,
+        "mod_depth_pct": 4.3,
+        "V_card_idle_V": 4.31,
+        "I_coil_mA": 69.3
+      },
+      "dx20_z25": {
+        "M_nH": 76.54,
+        "k_pct": 4.606,
+        "V_hot_idle_V": 6.42,
+        "V_hot_mod_V": 6.577,
+        "dV_hot_mod_mV": 157.66,
+        "mod_depth_pct": 2.46,
+        "V_card_idle_V": 3.32,
+        "I_coil_mA": 71.0
+      },
+      "dx20_z30": {
+        "M_nH": 58.57,
+        "k_pct": 3.525,
+        "V_hot_idle_V": 6.508,
+        "V_hot_mod_V": 6.603,
+        "dV_hot_mod_mV": 94.08,
+        "mod_depth_pct": 1.45,
+        "V_card_idle_V": 2.58,
+        "I_coil_mA": 72.0
+      }
+    },
+    "HF_25mm_fob": {
+      "dx0_z1": {
+        "M_nH": 525.23,
+        "k_pct": 34.359,
+        "V_hot_idle_V": 2.857,
+        "V_hot_mod_V": 4.051,
+        "dV_hot_mod_mV": 1193.76,
+        "mod_depth_pct": 41.78,
+        "V_card_idle_V": 8.56,
+        "I_coil_mA": 23.4
+      },
+      "dx0_z3": {
+        "M_nH": 398.62,
+        "k_pct": 26.077,
+        "V_hot_idle_V": 3.326,
+        "V_hot_mod_V": 4.876,
+        "dV_hot_mod_mV": 1549.74,
+        "mod_depth_pct": 46.6,
+        "V_card_idle_V": 9.15,
+        "I_coil_mA": 33.0
+      },
+      "dx0_z5": {
+        "M_nH": 311.13,
+        "k_pct": 20.354,
+        "V_hot_idle_V": 3.944,
+        "V_hot_mod_V": 5.457,
+        "dV_hot_mod_mV": 1512.9,
+        "mod_depth_pct": 38.36,
+        "V_card_idle_V": 9.12,
+        "I_coil_mA": 42.1
+      },
+      "dx0_z8": {
+        "M_nH": 220.28,
+        "k_pct": 14.41,
+        "V_hot_idle_V": 4.86,
+        "V_hot_mod_V": 5.999,
+        "dV_hot_mod_mV": 1138.94,
+        "mod_depth_pct": 23.43,
+        "V_card_idle_V": 8.21,
+        "I_coil_mA": 53.5
+      },
+      "dx0_z12": {
+        "M_nH": 143.7,
+        "k_pct": 9.401,
+        "V_hot_idle_V": 5.725,
+        "V_hot_mod_V": 6.354,
+        "dV_hot_mod_mV": 629.02,
+        "mod_depth_pct": 10.99,
+        "V_card_idle_V": 6.34,
+        "I_coil_mA": 63.4
+      },
+      "dx0_z16": {
+        "M_nH": 96.81,
+        "k_pct": 6.333,
+        "V_hot_idle_V": 6.187,
+        "V_hot_mod_V": 6.507,
+        "dV_hot_mod_mV": 319.62,
+        "mod_depth_pct": 5.17,
+        "V_card_idle_V": 4.62,
+        "I_coil_mA": 68.5
+      },
+      "dx0_z20": {
+        "M_nH": 67.17,
+        "k_pct": 4.394,
+        "V_hot_idle_V": 6.413,
+        "V_hot_mod_V": 6.575,
+        "dV_hot_mod_mV": 161.82,
+        "mod_depth_pct": 2.52,
+        "V_card_idle_V": 3.32,
+        "I_coil_mA": 70.9
+      },
+      "dx0_z25": {
+        "M_nH": 44.19,
+        "k_pct": 2.891,
+        "V_hot_idle_V": 6.539,
+        "V_hot_mod_V": 6.611,
+        "dV_hot_mod_mV": 71.94,
+        "mod_depth_pct": 1.1,
+        "V_card_idle_V": 2.22,
+        "I_coil_mA": 72.3
+      },
+      "dx0_z30": {
+        "M_nH": 30.2,
+        "k_pct": 1.975,
+        "V_hot_idle_V": 6.592,
+        "V_hot_mod_V": 6.626,
+        "dV_hot_mod_mV": 33.96,
+        "mod_depth_pct": 0.52,
+        "V_card_idle_V": 1.53,
+        "I_coil_mA": 72.9
+      },
+      "dx10_z1": {
+        "M_nH": 485.68,
+        "k_pct": 31.772,
+        "V_hot_idle_V": 2.96,
+        "V_hot_mod_V": 4.299,
+        "dV_hot_mod_mV": 1339.26,
+        "mod_depth_pct": 45.25,
+        "V_card_idle_V": 8.79,
+        "I_coil_mA": 26.0
+      },
+      "dx10_z3": {
+        "M_nH": 351.09,
+        "k_pct": 22.967,
+        "V_hot_idle_V": 3.628,
+        "V_hot_mod_V": 5.195,
+        "dV_hot_mod_mV": 1567.25,
+        "mod_depth_pct": 43.2,
+        "V_card_idle_V": 9.21,
+        "I_coil_mA": 37.6
+      },
+      "dx10_z5": {
+        "M_nH": 263.59,
+        "k_pct": 17.244,
+        "V_hot_idle_V": 4.394,
+        "V_hot_mod_V": 5.753,
+        "dV_hot_mod_mV": 1359.1,
+        "mod_depth_pct": 30.93,
+        "V_card_idle_V": 8.79,
+        "I_coil_mA": 47.9
+      },
+      "dx10_z8": {
+        "M_nH": 179.83,
+        "k_pct": 11.764,
+        "V_hot_idle_V": 5.321,
+        "V_hot_mod_V": 6.201,
+        "dV_hot_mod_mV": 880.48,
+        "mod_depth_pct": 16.55,
+        "V_card_idle_V": 7.37,
+        "I_coil_mA": 58.8
+      },
+      "dx10_z12": {
+        "M_nH": 114.91,
+        "k_pct": 7.517,
+        "V_hot_idle_V": 6.021,
+        "V_hot_mod_V": 6.454,
+        "dV_hot_mod_mV": 433.1,
+        "mod_depth_pct": 7.19,
+        "V_card_idle_V": 5.33,
+        "I_coil_mA": 66.7
+      },
+      "dx10_z16": {
+        "M_nH": 77.34,
+        "k_pct": 5.06,
+        "V_hot_idle_V": 6.343,
+        "V_hot_mod_V": 6.554,
+        "dV_hot_mod_mV": 211.27,
+        "mod_depth_pct": 3.33,
+        "V_card_idle_V": 3.78,
+        "I_coil_mA": 70.2
+      },
+      "dx10_z20": {
+        "M_nH": 54.2,
+        "k_pct": 3.545,
+        "V_hot_idle_V": 6.49,
+        "V_hot_mod_V": 6.597,
+        "dV_hot_mod_mV": 107.09,
+        "mod_depth_pct": 1.65,
+        "V_card_idle_V": 2.71,
+        "I_coil_mA": 71.8
+      },
+      "dx10_z25": {
+        "M_nH": 36.34,
+        "k_pct": 2.377,
+        "V_hot_idle_V": 6.571,
+        "V_hot_mod_V": 6.62,
+        "dV_hot_mod_mV": 48.98,
+        "mod_depth_pct": 0.75,
+        "V_card_idle_V": 1.84,
+        "I_coil_mA": 72.6
+      },
+      "dx10_z30": {
+        "M_nH": 25.37,
+        "k_pct": 1.66,
+        "V_hot_idle_V": 6.605,
+        "V_hot_mod_V": 6.629,
+        "dV_hot_mod_mV": 24.04,
+        "mod_depth_pct": 0.36,
+        "V_card_idle_V": 1.29,
+        "I_coil_mA": 73.0
+      },
+      "dx20_z1": {
+        "M_nH": 137.34,
+        "k_pct": 8.985,
+        "V_hot_idle_V": 5.793,
+        "V_hot_mod_V": 6.378,
+        "dV_hot_mod_mV": 584.76,
+        "mod_depth_pct": 10.09,
+        "V_card_idle_V": 6.14,
+        "I_coil_mA": 64.1
+      },
+      "dx20_z3": {
+        "M_nH": 102.32,
+        "k_pct": 6.694,
+        "V_hot_idle_V": 6.139,
+        "V_hot_mod_V": 6.492,
+        "dV_hot_mod_mV": 353.07,
+        "mod_depth_pct": 5.75,
+        "V_card_idle_V": 4.84,
+        "I_coil_mA": 67.9
+      },
+      "dx20_z5": {
+        "M_nH": 82.09,
+        "k_pct": 5.37,
+        "V_hot_idle_V": 6.307,
+        "V_hot_mod_V": 6.544,
+        "dV_hot_mod_mV": 236.15,
+        "mod_depth_pct": 3.74,
+        "V_card_idle_V": 3.99,
+        "I_coil_mA": 69.8
+      },
+      "dx20_z8": {
+        "M_nH": 63.14,
+        "k_pct": 4.13,
+        "V_hot_idle_V": 6.438,
+        "V_hot_mod_V": 6.582,
+        "dV_hot_mod_mV": 143.75,
+        "mod_depth_pct": 2.23,
+        "V_card_idle_V": 3.13,
+        "I_coil_mA": 71.2
+      },
+      "dx20_z12": {
+        "M_nH": 46.97,
+        "k_pct": 3.073,
+        "V_hot_idle_V": 6.526,
+        "V_hot_mod_V": 6.607,
+        "dV_hot_mod_mV": 81.05,
+        "mod_depth_pct": 1.24,
+        "V_card_idle_V": 2.36,
+        "I_coil_mA": 72.1
+      },
+      "dx20_z16": {
+        "M_nH": 35.92,
+        "k_pct": 2.35,
+        "V_hot_idle_V": 6.572,
+        "V_hot_mod_V": 6.62,
+        "dV_hot_mod_mV": 47.88,
+        "mod_depth_pct": 0.73,
+        "V_card_idle_V": 1.82,
+        "I_coil_mA": 72.6
+      },
+      "dx20_z20": {
+        "M_nH": 27.97,
+        "k_pct": 1.829,
+        "V_hot_idle_V": 6.598,
+        "V_hot_mod_V": 6.628,
+        "dV_hot_mod_mV": 29.17,
+        "mod_depth_pct": 0.44,
+        "V_card_idle_V": 1.42,
+        "I_coil_mA": 72.9
+      },
+      "dx20_z25": {
+        "M_nH": 20.86,
+        "k_pct": 1.365,
+        "V_hot_idle_V": 6.616,
+        "V_hot_mod_V": 6.632,
+        "dV_hot_mod_mV": 16.29,
+        "mod_depth_pct": 0.25,
+        "V_card_idle_V": 1.06,
+        "I_coil_mA": 73.1
+      },
+      "dx20_z30": {
+        "M_nH": 15.85,
+        "k_pct": 1.037,
+        "V_hot_idle_V": 6.626,
+        "V_hot_mod_V": 6.635,
+        "dV_hot_mod_mV": 9.43,
+        "mod_depth_pct": 0.14,
+        "V_card_idle_V": 0.81,
+        "I_coil_mA": 73.2
+      }
+    },
+    "LF_ID1_card": {
+      "dx0_z1": {
+        "M_uH": 46.132,
+        "k_pct": 24.564,
+        "V_hot_idle_V": 2.652,
+        "V_hot_mod_V": 3.044,
+        "dV_hot_mod_mV": 391.37,
+        "mod_depth_pct": 14.76,
+        "V_card_idle_V": 12.03,
+        "I_coil_mA": 25.7
+      },
+      "dx0_z3": {
+        "M_uH": 44.198,
+        "k_pct": 23.534,
+        "V_hot_idle_V": 2.674,
+        "V_hot_mod_V": 3.082,
+        "dV_hot_mod_mV": 408.19,
+        "mod_depth_pct": 15.26,
+        "V_card_idle_V": 12.0,
+        "I_coil_mA": 26.7
+      },
+      "dx0_z5": {
+        "M_uH": 41.336,
+        "k_pct": 22.01,
+        "V_hot_idle_V": 2.714,
+        "V_hot_mod_V": 3.14,
+        "dV_hot_mod_mV": 426.45,
+        "mod_depth_pct": 15.72,
+        "V_card_idle_V": 11.91,
+        "I_coil_mA": 28.4
+      },
+      "dx0_z8": {
+        "M_uH": 36.258,
+        "k_pct": 19.306,
+        "V_hot_idle_V": 2.806,
+        "V_hot_mod_V": 3.242,
+        "dV_hot_mod_mV": 436.33,
+        "mod_depth_pct": 15.55,
+        "V_card_idle_V": 11.58,
+        "I_coil_mA": 31.4
+      },
+      "dx0_z12": {
+        "M_uH": 29.488,
+        "k_pct": 15.702,
+        "V_hot_idle_V": 2.974,
+        "V_hot_mod_V": 3.373,
+        "dV_hot_mod_mV": 399.32,
+        "mod_depth_pct": 13.43,
+        "V_card_idle_V": 10.73,
+        "I_coil_mA": 35.8
+      },
+      "dx0_z16": {
+        "M_uH": 23.613,
+        "k_pct": 12.573,
+        "V_hot_idle_V": 3.153,
+        "V_hot_mod_V": 3.476,
+        "dV_hot_mod_mV": 322.93,
+        "mod_depth_pct": 10.24,
+        "V_card_idle_V": 9.52,
+        "I_coil_mA": 39.7
+      },
+      "dx0_z20": {
+        "M_uH": 18.845,
+        "k_pct": 10.034,
+        "V_hot_idle_V": 3.308,
+        "V_hot_mod_V": 3.548,
+        "dV_hot_mod_mV": 239.83,
+        "mod_depth_pct": 7.25,
+        "V_card_idle_V": 8.17,
+        "I_coil_mA": 42.7
+      },
+      "dx0_z25": {
+        "M_uH": 14.275,
+        "k_pct": 7.601,
+        "V_hot_idle_V": 3.45,
+        "V_hot_mod_V": 3.605,
+        "dV_hot_mod_mV": 154.68,
+        "mod_depth_pct": 4.48,
+        "V_card_idle_V": 6.56,
+        "I_coil_mA": 45.2
+      },
+      "dx0_z30": {
+        "M_uH": 10.92,
+        "k_pct": 5.814,
+        "V_hot_idle_V": 3.541,
+        "V_hot_mod_V": 3.638,
+        "dV_hot_mod_mV": 96.71,
+        "mod_depth_pct": 2.73,
+        "V_card_idle_V": 5.19,
+        "I_coil_mA": 46.8
+      },
+      "dx10_z1": {
+        "M_uH": 49.601,
+        "k_pct": 26.411,
+        "V_hot_idle_V": 2.622,
+        "V_hot_mod_V": 2.975,
+        "dV_hot_mod_mV": 353.6,
+        "mod_depth_pct": 13.49,
+        "V_card_idle_V": 12.04,
+        "I_coil_mA": 23.9
+      },
+      "dx10_z3": {
+        "M_uH": 46.875,
+        "k_pct": 24.959,
+        "V_hot_idle_V": 2.645,
+        "V_hot_mod_V": 3.029,
+        "dV_hot_mod_mV": 384.06,
+        "mod_depth_pct": 14.52,
+        "V_card_idle_V": 12.04,
+        "I_coil_mA": 25.3
+      },
+      "dx10_z5": {
+        "M_uH": 43.128,
+        "k_pct": 22.964,
+        "V_hot_idle_V": 2.688,
+        "V_hot_mod_V": 3.104,
+        "dV_hot_mod_mV": 415.99,
+        "mod_depth_pct": 15.48,
+        "V_card_idle_V": 11.97,
+        "I_coil_mA": 27.3
+      },
+      "dx10_z8": {
+        "M_uH": 36.967,
+        "k_pct": 19.684,
+        "V_hot_idle_V": 2.791,
+        "V_hot_mod_V": 3.228,
+        "dV_hot_mod_mV": 436.82,
+        "mod_depth_pct": 15.65,
+        "V_card_idle_V": 11.64,
+        "I_coil_mA": 31.0
+      },
+      "dx10_z12": {
+        "M_uH": 29.347,
+        "k_pct": 15.627,
+        "V_hot_idle_V": 2.978,
+        "V_hot_mod_V": 3.376,
+        "dV_hot_mod_mV": 397.94,
+        "mod_depth_pct": 13.36,
+        "V_card_idle_V": 10.71,
+        "I_coil_mA": 35.9
+      },
+      "dx10_z16": {
+        "M_uH": 23.108,
+        "k_pct": 12.304,
+        "V_hot_idle_V": 3.17,
+        "V_hot_mod_V": 3.484,
+        "dV_hot_mod_mV": 314.81,
+        "mod_depth_pct": 9.93,
+        "V_card_idle_V": 9.4,
+        "I_coil_mA": 40.0
+      },
+      "dx10_z20": {
+        "M_uH": 18.237,
+        "k_pct": 9.711,
+        "V_hot_idle_V": 3.328,
+        "V_hot_mod_V": 3.557,
+        "dV_hot_mod_mV": 228.53,
+        "mod_depth_pct": 6.87,
+        "V_card_idle_V": 7.98,
+        "I_coil_mA": 43.1
+      },
+      "dx10_z25": {
+        "M_uH": 13.701,
+        "k_pct": 7.295,
+        "V_hot_idle_V": 3.467,
+        "V_hot_mod_V": 3.611,
+        "dV_hot_mod_mV": 144.29,
+        "mod_depth_pct": 4.16,
+        "V_card_idle_V": 6.34,
+        "I_coil_mA": 45.5
+      },
+      "dx10_z30": {
+        "M_uH": 10.439,
+        "k_pct": 5.558,
+        "V_hot_idle_V": 3.553,
+        "V_hot_mod_V": 3.642,
+        "dV_hot_mod_mV": 89.09,
+        "mod_depth_pct": 2.51,
+        "V_card_idle_V": 4.98,
+        "I_coil_mA": 47.0
+      },
+      "dx20_z1": {
+        "M_uH": 51.523,
+        "k_pct": 27.435,
+        "V_hot_idle_V": 2.609,
+        "V_hot_mod_V": 2.938,
+        "dV_hot_mod_mV": 329.16,
+        "mod_depth_pct": 12.62,
+        "V_card_idle_V": 12.02,
+        "I_coil_mA": 23.0
+      },
+      "dx20_z3": {
+        "M_uH": 45.954,
+        "k_pct": 24.469,
+        "V_hot_idle_V": 2.654,
+        "V_hot_mod_V": 3.047,
+        "dV_hot_mod_mV": 393.06,
+        "mod_depth_pct": 14.81,
+        "V_card_idle_V": 12.03,
+        "I_coil_mA": 25.8
+      },
+      "dx20_z5": {
+        "M_uH": 40.73,
+        "k_pct": 21.687,
+        "V_hot_idle_V": 2.723,
+        "V_hot_mod_V": 3.152,
+        "dV_hot_mod_mV": 429.21,
+        "mod_depth_pct": 15.76,
+        "V_card_idle_V": 11.88,
+        "I_coil_mA": 28.7
+      },
+      "dx20_z8": {
+        "M_uH": 33.697,
+        "k_pct": 17.943,
+        "V_hot_idle_V": 2.864,
+        "V_hot_mod_V": 3.293,
+        "dV_hot_mod_mV": 429.23,
+        "mod_depth_pct": 14.99,
+        "V_card_idle_V": 11.32,
+        "I_coil_mA": 33.1
+      },
+      "dx20_z12": {
+        "M_uH": 26.017,
+        "k_pct": 13.853,
+        "V_hot_idle_V": 3.077,
+        "V_hot_mod_V": 3.436,
+        "dV_hot_mod_mV": 358.53,
+        "mod_depth_pct": 11.65,
+        "V_card_idle_V": 10.08,
+        "I_coil_mA": 38.1
+      },
+      "dx20_z16": {
+        "M_uH": 20.153,
+        "k_pct": 10.731,
+        "V_hot_idle_V": 3.266,
+        "V_hot_mod_V": 3.53,
+        "dV_hot_mod_mV": 263.8,
+        "mod_depth_pct": 8.08,
+        "V_card_idle_V": 8.58,
+        "I_coil_mA": 41.9
+      },
+      "dx20_z20": {
+        "M_uH": 15.755,
+        "k_pct": 8.389,
+        "V_hot_idle_V": 3.406,
+        "V_hot_mod_V": 3.588,
+        "dV_hot_mod_mV": 182.02,
+        "mod_depth_pct": 5.34,
+        "V_card_idle_V": 7.12,
+        "I_coil_mA": 44.5
+      },
+      "dx20_z25": {
+        "M_uH": 11.775,
+        "k_pct": 6.27,
+        "V_hot_idle_V": 3.519,
+        "V_hot_mod_V": 3.63,
+        "dV_hot_mod_mV": 110.75,
+        "mod_depth_pct": 3.15,
+        "V_card_idle_V": 5.55,
+        "I_coil_mA": 46.4
+      },
+      "dx20_z30": {
+        "M_uH": 8.972,
+        "k_pct": 4.777,
+        "V_hot_idle_V": 3.586,
+        "V_hot_mod_V": 3.653,
+        "dV_hot_mod_mV": 67.31,
+        "mod_depth_pct": 1.88,
+        "V_card_idle_V": 4.33,
+        "I_coil_mA": 47.6
+      }
+    },
+    "LF_25mm_fob": {
+      "dx0_z1": {
+        "M_uH": 76.478,
+        "k_pct": 50.205,
+        "V_hot_idle_V": 2.726,
+        "V_hot_mod_V": 2.48,
+        "dV_hot_mod_mV": 246.24,
+        "mod_depth_pct": 9.03,
+        "V_card_idle_V": 8.18,
+        "I_coil_mA": 8.8
+      },
+      "dx0_z3": {
+        "M_uH": 57.985,
+        "k_pct": 38.065,
+        "V_hot_idle_V": 2.629,
+        "V_hot_mod_V": 2.568,
+        "dV_hot_mod_mV": 61.03,
+        "mod_depth_pct": 2.32,
+        "V_card_idle_V": 9.54,
+        "I_coil_mA": 13.5
+      },
+      "dx0_z5": {
+        "M_uH": 44.635,
+        "k_pct": 29.302,
+        "V_hot_idle_V": 2.592,
+        "V_hot_mod_V": 2.768,
+        "dV_hot_mod_mV": 176.11,
+        "mod_depth_pct": 6.79,
+        "V_card_idle_V": 10.43,
+        "I_coil_mA": 19.2
+      },
+      "dx0_z8": {
+        "M_uH": 30.823,
+        "k_pct": 20.234,
+        "V_hot_idle_V": 2.718,
+        "V_hot_mod_V": 3.103,
+        "dV_hot_mod_mV": 385.56,
+        "mod_depth_pct": 14.19,
+        "V_card_idle_V": 10.58,
+        "I_coil_mA": 28.2
+      },
+      "dx0_z12": {
+        "M_uH": 19.531,
+        "k_pct": 12.821,
+        "V_hot_idle_V": 3.072,
+        "V_hot_mod_V": 3.408,
+        "dV_hot_mod_mV": 335.81,
+        "mod_depth_pct": 10.93,
+        "V_card_idle_V": 9.01,
+        "I_coil_mA": 37.9
+      },
+      "dx0_z16": {
+        "M_uH": 12.87,
+        "k_pct": 8.449,
+        "V_hot_idle_V": 3.358,
+        "V_hot_mod_V": 3.556,
+        "dV_hot_mod_mV": 197.89,
+        "mod_depth_pct": 5.89,
+        "V_card_idle_V": 6.82,
+        "I_coil_mA": 43.6
+      },
+      "dx0_z20": {
+        "M_uH": 8.786,
+        "k_pct": 5.768,
+        "V_hot_idle_V": 3.519,
+        "V_hot_mod_V": 3.624,
+        "dV_hot_mod_mV": 104.88,
+        "mod_depth_pct": 2.98,
+        "V_card_idle_V": 4.96,
+        "I_coil_mA": 46.4
+      },
+      "dx0_z25": {
+        "M_uH": 5.697,
+        "k_pct": 3.74,
+        "V_hot_idle_V": 3.612,
+        "V_hot_mod_V": 3.659,
+        "dV_hot_mod_mV": 47.12,
+        "mod_depth_pct": 1.3,
+        "V_card_idle_V": 3.33,
+        "I_coil_mA": 48.0
+      },
+      "dx0_z30": {
+        "M_uH": 3.856,
+        "k_pct": 2.531,
+        "V_hot_idle_V": 3.651,
+        "V_hot_mod_V": 3.673,
+        "dV_hot_mod_mV": 22.15,
+        "mod_depth_pct": 0.61,
+        "V_card_idle_V": 2.28,
+        "I_coil_mA": 48.6
+      },
+      "dx10_z1": {
+        "M_uH": 56.097,
+        "k_pct": 36.826,
+        "V_hot_idle_V": 2.62,
+        "V_hot_mod_V": 2.588,
+        "dV_hot_mod_mV": 31.84,
+        "mod_depth_pct": 1.22,
+        "V_card_idle_V": 9.68,
+        "I_coil_mA": 14.2
+      },
+      "dx10_z3": {
+        "M_uH": 42.59,
+        "k_pct": 27.959,
+        "V_hot_idle_V": 2.595,
+        "V_hot_mod_V": 2.811,
+        "dV_hot_mod_mV": 215.14,
+        "mod_depth_pct": 8.29,
+        "V_card_idle_V": 10.52,
+        "I_coil_mA": 20.3
+      },
+      "dx10_z5": {
+        "M_uH": 32.915,
+        "k_pct": 21.608,
+        "V_hot_idle_V": 2.68,
+        "V_hot_mod_V": 3.047,
+        "dV_hot_mod_mV": 367.06,
+        "mod_depth_pct": 13.7,
+        "V_card_idle_V": 10.66,
+        "I_coil_mA": 26.6
+      },
+      "dx10_z8": {
+        "M_uH": 22.98,
+        "k_pct": 15.086,
+        "V_hot_idle_V": 2.938,
+        "V_hot_mod_V": 3.318,
+        "dV_hot_mod_mV": 379.7,
+        "mod_depth_pct": 12.92,
+        "V_card_idle_V": 9.73,
+        "I_coil_mA": 34.8
+      },
+      "dx10_z12": {
+        "M_uH": 14.874,
+        "k_pct": 9.764,
+        "V_hot_idle_V": 3.272,
+        "V_hot_mod_V": 3.516,
+        "dV_hot_mod_mV": 244.07,
+        "mod_depth_pct": 7.46,
+        "V_card_idle_V": 7.59,
+        "I_coil_mA": 41.9
+      },
+      "dx10_z16": {
+        "M_uH": 10.051,
+        "k_pct": 6.598,
+        "V_hot_idle_V": 3.473,
+        "V_hot_mod_V": 3.605,
+        "dV_hot_mod_mV": 132.55,
+        "mod_depth_pct": 3.82,
+        "V_card_idle_V": 5.58,
+        "I_coil_mA": 45.6
+      },
+      "dx10_z20": {
+        "M_uH": 7.042,
+        "k_pct": 4.623,
+        "V_hot_idle_V": 3.575,
+        "V_hot_mod_V": 3.645,
+        "dV_hot_mod_mV": 70.18,
+        "mod_depth_pct": 1.96,
+        "V_card_idle_V": 4.06,
+        "I_coil_mA": 47.4
+      },
+      "dx10_z25": {
+        "M_uH": 4.71,
+        "k_pct": 3.092,
+        "V_hot_idle_V": 3.635,
+        "V_hot_mod_V": 3.667,
+        "dV_hot_mod_mV": 32.7,
+        "mod_depth_pct": 0.9,
+        "V_card_idle_V": 2.77,
+        "I_coil_mA": 48.4
+      },
+      "dx10_z30": {
+        "M_uH": 3.277,
+        "k_pct": 2.151,
+        "V_hot_idle_V": 3.661,
+        "V_hot_mod_V": 3.677,
+        "dV_hot_mod_mV": 16.1,
+        "mod_depth_pct": 0.44,
+        "V_card_idle_V": 1.95,
+        "I_coil_mA": 48.8
+      },
+      "dx20_z1": {
+        "M_uH": 13.744,
+        "k_pct": 9.023,
+        "V_hot_idle_V": 3.321,
+        "V_hot_mod_V": 3.539,
+        "dV_hot_mod_mV": 218.27,
+        "mod_depth_pct": 6.57,
+        "V_card_idle_V": 7.17,
+        "I_coil_mA": 42.9
+      },
+      "dx20_z3": {
+        "M_uH": 10.697,
+        "k_pct": 7.022,
+        "V_hot_idle_V": 3.448,
+        "V_hot_mod_V": 3.595,
+        "dV_hot_mod_mV": 147.24,
+        "mod_depth_pct": 4.27,
+        "V_card_idle_V": 5.88,
+        "I_coil_mA": 45.2
+      },
+      "dx20_z5": {
+        "M_uH": 9.015,
+        "k_pct": 5.918,
+        "V_hot_idle_V": 3.511,
+        "V_hot_mod_V": 3.62,
+        "dV_hot_mod_mV": 109.77,
+        "mod_depth_pct": 3.13,
+        "V_card_idle_V": 5.07,
+        "I_coil_mA": 46.3
+      },
+      "dx20_z8": {
+        "M_uH": 7.336,
+        "k_pct": 4.816,
+        "V_hot_idle_V": 3.566,
+        "V_hot_mod_V": 3.642,
+        "dV_hot_mod_mV": 75.69,
+        "mod_depth_pct": 2.12,
+        "V_card_idle_V": 4.21,
+        "I_coil_mA": 47.2
+      },
+      "dx20_z12": {
+        "M_uH": 5.723,
+        "k_pct": 3.757,
+        "V_hot_idle_V": 3.611,
+        "V_hot_mod_V": 3.659,
+        "dV_hot_mod_mV": 47.52,
+        "mod_depth_pct": 1.32,
+        "V_card_idle_V": 3.34,
+        "I_coil_mA": 48.0
+      },
+      "dx20_z16": {
+        "M_uH": 4.503,
+        "k_pct": 2.956,
+        "V_hot_idle_V": 3.639,
+        "V_hot_mod_V": 3.669,
+        "dV_hot_mod_mV": 29.98,
+        "mod_depth_pct": 0.82,
+        "V_card_idle_V": 2.65,
+        "I_coil_mA": 48.4
+      },
+      "dx20_z20": {
+        "M_uH": 3.566,
+        "k_pct": 2.341,
+        "V_hot_idle_V": 3.656,
+        "V_hot_mod_V": 3.675,
+        "dV_hot_mod_mV": 19.01,
+        "mod_depth_pct": 0.52,
+        "V_card_idle_V": 2.11,
+        "I_coil_mA": 48.7
+      },
+      "dx20_z25": {
+        "M_uH": 2.691,
+        "k_pct": 1.766,
+        "V_hot_idle_V": 3.669,
+        "V_hot_mod_V": 3.68,
+        "dV_hot_mod_mV": 10.91,
+        "mod_depth_pct": 0.3,
+        "V_card_idle_V": 1.6,
+        "I_coil_mA": 48.9
+      },
+      "dx20_z30": {
+        "M_uH": 2.056,
+        "k_pct": 1.349,
+        "V_hot_idle_V": 3.676,
+        "V_hot_mod_V": 3.682,
+        "dV_hot_mod_mV": 6.4,
+        "mod_depth_pct": 0.17,
+        "V_card_idle_V": 1.23,
+        "I_coil_mA": 49.0
+      }
+    }
+  },
+  "ngspice_rx_demod": {
+    "HF_13.56MHz": {
+      "V_hot_pk_V": 6.898,
+      "V_att_pp_mV": 281.41,
+      "V_raw_min_V": 1.118,
+      "V_raw_max_V": 1.681,
+      "V_adc_min_V": 1.431,
+      "V_adc_max_V": 1.473,
+      "V_adc_mod_swing_mV": 41.35,
+      "I_tx_pk_mA": 50.47,
+      "I_per_ch_pk_mA": 7.21,
+      "clipping_free": true
+    },
+    "LF_125kHz": {
+      "V_hot_pk_V": 6.003,
+      "V_att_pp_mV": 540.11,
+      "V_raw_min_V": 0.927,
+      "V_raw_max_V": 1.872,
+      "V_adc_min_V": 1.596,
+      "V_adc_max_V": 1.681,
+      "V_adc_mod_swing_mV": 85.07,
+      "I_tx_pk_mA": 45.96,
+      "I_per_ch_pk_mA": 6.57,
+      "clipping_free": true
+    }
+  },
+  "monte_carlo_2000": {
+    "HF_13.56MHz": {
+      "f0_MHz_p05_p50_p95": [
+        13.012,
+        13.231,
+        13.469
+      ],
+      "I_coil_mA_p05_p50_p95": [
+        69.6,
+        73.19,
+        76.64
+      ],
+      "V_hot_max_V": 7.12,
+      "V_cap_max_V": 9.53,
+      "I_ch_max_mA": 10.69,
+      "pass_all_safety_pct": 100.0
+    },
+    "LF_125kHz_A0": {
+      "f0_kHz_p05_p50_p95": [
+        121.36,
+        123.5,
+        125.66
+      ],
+      "I_coil_mA_p05_p50_p95": [
+        45.35,
+        48.58,
+        52.0
+      ],
+      "V_hot_max_V": 4.05,
+      "V_U19_max_V": 3.97,
+      "V_cap_max_V": 6.7,
+      "I_ch_max_mA": 7.83,
+      "pass_all_safety_pct": 100.0
+    },
+    "LF_134kHz_A1": {
+      "f0_kHz_p05_p50_p95": [
+        129.69,
+        131.87,
+        134.17
+      ],
+      "I_coil_mA_p05_p50_p95": [
+        44.84,
+        48.05,
+        51.4
+      ],
+      "V_hot_max_V": 4.28,
+      "V_U19_max_V": 4.2,
+      "V_cap_max_V": 6.8,
+      "I_ch_max_mA": 7.73,
+      "pass_all_safety_pct": 100.0
+    },
+    "LF_250kHz_A2": {
+      "f0_kHz_p05_p50_p95": [
+        248.51,
+        252.31,
+        256.12
+      ],
+      "I_coil_mA_p05_p50_p95": [
+        36.86,
+        39.31,
+        41.79
+      ],
+      "V_hot_max_V": 6.38,
+      "V_U19_max_V": 6.25,
+      "V_cap_max_V": 9.25,
+      "I_ch_max_mA": 6.24,
+      "pass_all_safety_pct": 100.0
+    },
+    "LF_375kHz_A3": {
+      "f0_kHz_p05_p50_p95": [
+        372.64,
+        378.25,
+        383.72
+      ],
+      "I_coil_mA_p05_p50_p95": [
+        27.85,
+        29.57,
+        31.31
+      ],
+      "V_hot_max_V": 7.11,
+      "V_U19_max_V": 6.97,
+      "V_cap_max_V": 10.14,
+      "I_ch_max_mA": 4.62,
+      "pass_all_safety_pct": 100.0
+    },
+    "LF_500kHz_OFF": {
+      "f0_kHz_p05_p50_p95": [
+        516.44,
+        525.67,
+        535.27
+      ],
+      "I_coil_mA_p05_p50_p95": [
+        18.96,
+        20.1,
+        21.34
+      ],
+      "V_hot_max_V": 6.54,
+      "V_U19_max_V": 6.41,
+      "V_cap_max_V": 10.09,
+      "I_ch_max_mA": 3.12,
+      "pass_all_safety_pct": 100.0
+    }
+  }
+}
