@@ -2,7 +2,7 @@
 
 **当前硬件为 SI3 R9G-PROTO v11，处于首板询价和装配复核阶段。** 这块 85.60 × 54.00 mm 的六层 PCB 集成了 LF/HF 线圈、nRF52840、Spartan-7 XC7S15 和 ADC08100。23 页原理图、PCB、制造文件及静态检查记录均已入库。首板电气测试和整机联调尚未完成。
 
-[硬件说明与首板清单](hardware/si3/r9g-v11/) · [嘉立创 EDA 工程包](hardware/si3/r9g-v11/R9G/SI3-R9G-PROTO-native.epro2) · [Gerber](hardware/si3/r9g-v11/R9G/gerber.zip) · [单板询价 BOM](hardware/si3/r9g-v11/quotation/SMT-BOM.xlsx) · [贴片坐标](hardware/si3/r9g-v11/R9G/SMT-CPL.csv)
+[硬件说明与首板清单](hardware/si3/r9g-v11/) · [嘉立创 EDA 工程包](hardware/si3/r9g-v11/R9G/SI3-R9G-PROTO-native.epro2) · [Gerber](hardware/si3/r9g-v11/R9G/gerber.zip) · [单板询价 BOM](hardware/si3/r9g-v11/quotation/SMT-BOM.xlsx) · [贴片坐标](hardware/si3/r9g-v11/R9G/SMT-CPL.csv) · [全链路仿真数据包](verification/r9g-v11/)
 
 ![R9G v11 顶层 Gerber 预览，左侧为两组板载线圈，右侧为器件焊盘和走线](hardware/si3/r9g-v11/top-view.png)
 
@@ -25,7 +25,8 @@
 | --- | --- | --- |
 | 原理图与 PCB | [DRC](hardware/si3/r9g-v11/R9G/pcb-check.json) 0 违规、0 飞线。[ERC](hardware/si3/r9g-v11/R9G/erc.json) 0 错误、10 项警告 | 7 项物料属性和 3 项 U9 悬空引脚提示 |
 | 制造与贴装 | [18 µm](hardware/si3/r9g-v11/R9G/CAM-0.018mm.json) 和 [25 µm](hardware/si3/r9g-v11/R9G/CAM-0.025mm.json) 两档 CAM 均未发现开短路。[DFM](hardware/si3/r9g-v11/R9G/DFM-audit-R9G.json) 未发现标称本体重叠 | 阻焊桥、钢网开口、替代料尺寸和首件焊点 |
-| 电源与信号 | [硬件修订和计算依据](hardware/si3/r9g-v11/)已记录 | 上电顺序、USB 浪涌、掉电反灌、温升、模拟频响和 ADC 采样时序均待实测 |
+| 电源、电磁与热仿真 | [全链路仿真包](verification/r9g-v11/)（[总览看板](verification/r9g-v11/R9G-v11-全仿真总览看板.html) · [测点定位图](verification/r9g-v11/R9G-v11-测点定位.html)）：已完成 HF/LF 线圈 3D FEM/FDTD、80 MSPS ADC/时钟眼图与 3D 串扰、7 轨 PDN、国产 BOM 对比、3D 瞬态热/外壳、非线性 ESD/热插拔及 `AE1` 远场分析 | 上电顺序、USB 热插拔尖峰、掉电反灌、C16/C52 偏压瞬态、实板温升、模拟频响、BLE 实测距离与 ADC 时序均待首板实测 |
+| RTL 与固件 | [Wave 6 回归记录](verification/r9g-v11/14-深度全波与固件渲染/WAVE5_7_SUMMARY.md)：7/7 FPGA RTL 测试台、3/3 主机 C 单元测试通过；已构建 3 套 `pm3-port` 固件及 1 套独立电源自检固件（HEX/BIN） | 尚未完成首板实机烧录、SWD/USB 枚举与全链路联调 |
 
 ## FPGA、固件与历史版本
 
@@ -34,8 +35,8 @@ R9G v11 的 X4 提供 **80 MHz 参考时钟**。实际采样率和时序裕量�
 | 版本或目录 | 内容与适用范围 |
 | --- | --- |
 | [SI3 R9G v11](hardware/si3/r9g-v11/) | 当前硬件，U2 为 ADC08100。仓库尚无经过该版实板验证的位流与固件组合。 |
-| [SI3 R9B](fpga/si3/README.md) | 主分支的 ADS830E 单帧采集设计、仿真方法及[实现报告](fpga/si3/prebuilt/)。 |
-| [连续接收开发分支](https://github.com/Dingtaiqi/proxmark3-card/tree/wip/si3-continuous-rx/fpga/si3) | 独立保存的开发工作，尚未合入 main。 |
+| [SI3 R9B / 连续接收 RTL](fpga/si3/README.md) | 已合入 `main`：包含单帧采集、连续 I/Q 接收流水线 RTL、仿真台及 [Vivado 位流与实现报告](fpga/si3/prebuilt/)（含 `si3_frame.bit`、`si3_stream.bit`）。 |
+| [R9G v11 仿真与交互看板](verification/r9g-v11/) | 01–14 全部仿真数据、图表、RTX 3060 3D 渲染、首板测点定位图、离线总览看板与预编译台架/固件镜像。 |
 | [nRF 台架](firmware/nrf52-bringup/) 与 [PM3 固件移植](firmware/pm3-port/) | 早期板级定义、固件构建与无板测试。移植至 v11 前需复核引脚和上电时序。 |
 | [SI2 台架与 R9B 历史记录](docs/si2-and-r9b.md) | SI2 板图、制造文件入口、Vivado 构建、SPI 自检、时序数据及已知问题。 |
 
