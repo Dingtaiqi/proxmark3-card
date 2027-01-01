@@ -1,0 +1,2 @@
+case,pitch_mm,model,profile,W,ambient_C,top_peak_C,bottom_peak_C,case_lumped_C,U5_board_C,U9_board_C,U15_board_C,via_pad_W,heat_error_W,iterations,eps_in,eps_out,h_in,h_out,assumed_pad_KW,ext_area_m2
+finemetal_shiny,0.1,metal_shiny,normal,2.24,25.0,89.20682728885185,84.82218795824934,60.908179145522695,63.72811490112514,71.08091185066337,70.01811752620489,1.819313390711256,9.632698727557454e-08,4,0.1175115207373272,0.12,3,5,1.55,0.010640799999999999

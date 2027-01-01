@@ -1,0 +1,65 @@
+v11 fixed-drive EMI source HF
+* real output IBIS not supplied, R & edge proxy
+Vexc src 0 dc 0 ac 1 pulse(0 5.0 0 1.5e-09 1.5e-09 3.537315634218289e-08 7.374631268436579e-08)
+* U17.18
+Rout37 src DRV1_18 12
+R37 DRV1_18 drive 270
+* U17.16
+Rout38 src DRV1_16 12
+R38 DRV1_16 drive 270
+* U17.14
+Rout39 src DRV1_14 12
+R39 DRV1_14 drive 270
+* U17.12
+Rout40 src DRV1_12 12
+R40 DRV1_12 drive 270
+* U17.9
+Rout41 src DRV1_9 12
+R41 DRV1_9 drive 10000
+* U18.7
+Rout52 src DRV2_7 12
+R52 DRV2_7 drive 270
+* U18.5
+Rout53 src DRV2_5 12
+R53 DRV2_5 drive 270
+* U18.3
+Rout54 src DRV2_3 12
+R54 DRV2_3 drive 270
+Cd drive 0 4p
+C84 drive hot 1.2e-10
+C85 drive hot 1e-11
+C78 hot hf_ac 1n
+R25 hf_ac att 2200
+R26 att 0 47
+Catt att 0 16p
+* D2 is below conduction at nominal midrail RX_BIAS. Catt covers pins and zero-bias C.
+Chot hot 0 1.5p
+R55 hot feed 0.02
+R56 ret 0 0.02
+Vport feed wire 0
+Ccoil wire ret 2.03p
+Vmag wire ww 0
+Lcoil ww n0 1.038457117680851e-06
+Rskin0 n0 n1 0.0580584517158113
+Lskin0 n0 n1 9.2402895788335e-09
+Rskin1 n1 n2 0.0242591546226374
+Lskin1 n1 n2 9.65241093355835e-10
+Rskin2 n2 n3 0.184189844418153
+Lskin2 n2 n3 1.33248746393074e-09
+Rskin3 n3 n4 0.921849939637689
+Lskin3 n3 n4 3.49326130195961e-09
+Rskin4 n4 n5 0.130620836013088
+Lskin4 n4 n5 2.30988352469764e-10
+Rskin5 n5 n6 3.11727028257253
+Lskin5 n5 n6 2.0672040601037e-09
+Rdc n6 ret 0.6219
+.options method=trap reltol=1e-7 abstol=1e-13 vntol=1e-9 trtol=3
+.control
+set noaskquit
+set wr_singlescale
+set numdgt=15
+ac lin 9 13560000.0 122040000.0
+wrdata hf_nom_ac.dat v(src) i(Vmag) i(Vport) v(hot) v(att) v(drive)
+quit
+.endc
+.end

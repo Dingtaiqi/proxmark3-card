@@ -1,0 +1,252 @@
+{
+  "revision": "SI3-R9G-PROTO v12 U15 single-side top assembly",
+  "source_v11_sha256": "fc3524e2242bcfe371c33b7882ee5ee6aa6df476b5b3117f66f7c863c4a5b61c",
+  "native_v12_sha256": "0efa3f42d6a2d85b73557029820b8c0cf4ec2b806351b8221c30ba47e03a5dac",
+  "gerber_sha256": "a44889f6b2cb47ebf556d1745940eade56c39f6b1926d94c6ecf38015c96e5b1",
+  "reopened_native": {
+    "EDA": "JLCEDA Pro 4.1.123",
+    "pages": 23,
+    "schematic_matches": true,
+    "BOM_equal": true,
+    "CPL_equal": true,
+    "DRC": 0,
+    "ratlines": 0,
+    "layer_geometry_matched": [
+      "GTL",
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "GBL",
+      "GTS",
+      "GBS",
+      "GTP",
+      "GBP",
+      "GTO",
+      "GBO",
+      "GKO",
+      "GDD_drawing_no_comments",
+      "GDL",
+      "GTA"
+    ],
+    "comparison": "compared geometry after resolving aperture definitions and ignoring header timestamps. Drill drawing compared without comments.",
+    "flying_probe_data_identical": true
+  },
+  "ERC": {
+    "errors": 0,
+    "warnings": 10,
+    "unchanged": true
+  },
+  "SMT": {
+    "BOM_rows": 92,
+    "placement_top": 281,
+    "placement_bottom": 0,
+    "bottom_smt_pad_additions": 0,
+    "backside_apertures_unchanged": 40,
+    "bottom_stencil_apertures": 0,
+    "backside_test_pad_records_unchanged": 20,
+    "quote_customer_supplied": 9,
+    "quote_factory_supplied": 272
+  },
+  "v11_to_v12": {
+    "new_ref": "C129",
+    "moved_ref": "C70",
+    "layers_with_edited_tracks": [
+      "L1",
+      "L2",
+      "L4"
+    ],
+    "track_nets": [
+      "GND",
+      "IO_3V3",
+      "AFE_5V"
+    ],
+    "other_signal_tracks_identical": true,
+    "moved_via": [
+      {
+        "was": [
+          70.42978,
+          31.07501,
+          "IO_3V3"
+        ],
+        "now": [
+          70.539884,
+          31.18,
+          "GND"
+        ],
+        "D": 0.48,
+        "drill": 0.3
+      }
+    ],
+    "new_net_count": 0,
+    "old_mask_bridges_lt_80um_unchanged": 34,
+    "paste_to_copper_overhangs_gt_2um": 299,
+    "largest_overhang_um": 21
+  },
+  "C129": {
+    "center": [
+      70.96000032,
+      31.180001139999998
+    ],
+    "rotation": 180.0,
+    "axis_100um_gap": [
+      0.184229,
+      "C62"
+    ],
+    "max_radius_100um": 1.994527335761579,
+    "nominal_body_closest": [
+      [
+        0.545,
+        "C62"
+      ],
+      [
+        0.555,
+        "R76"
+      ],
+      [
+        0.76488,
+        "U17"
+      ]
+    ],
+    "max_body_closest": [
+      [
+        0.23423,
+        "C62"
+      ],
+      [
+        0.32708,
+        "R76"
+      ],
+      [
+        0.35803,
+        "U17"
+      ]
+    ],
+    "mask_bridge_own": 0.23864000000001795,
+    "pads": [
+      {
+        "pin": 1,
+        "net": "AFE_5V",
+        "center_mm": [
+          71.38011632,
+          31.180001139999998
+        ],
+        "mask_gap_mm": 0.11817999999999529,
+        "neighbour": [
+          "U15_5"
+        ],
+        "paste_area_mm2": 0.2699999999999996,
+        "min_other_paste_to_body_max_mm": 0.12665662423118815
+      },
+      {
+        "pin": 2,
+        "net": "GND",
+        "center_mm": [
+          70.53988432,
+          31.180001139999998
+        ],
+        "mask_gap_mm": 0.12337999999999738,
+        "neighbour": [
+          "C62_2"
+        ],
+        "paste_area_mm2": 0.2699999999999996,
+        "min_other_paste_to_body_max_mm": 0.12665662423118815
+      }
+    ],
+    "dist_from_pin1_to_U15_4": 1.4801130752638298,
+    "dist_center_to_U15_4": 1.864446044566644
+  },
+  "C70": {
+    "center": [
+      81.89999876,
+      13.119999159999999
+    ],
+    "rotation": 90.0,
+    "axis_100um_gap": [
+      0.025345,
+      "C24"
+    ],
+    "max_radius_100um": 21.001445375297315,
+    "nominal_body_closest": [
+      [
+        0.31199,
+        "C24"
+      ],
+      [
+        0.37999,
+        "U5"
+      ],
+      [
+        0.76924,
+        "C59"
+      ]
+    ],
+    "max_body_closest": [
+      [
+        0.07534,
+        "C24"
+      ],
+      [
+        0.07951,
+        "U5"
+      ],
+      [
+        0.35556,
+        "C59"
+      ]
+    ],
+    "mask_bridge_own": 0.2386399999999984,
+    "pads": [
+      {
+        "pin": 1,
+        "net": "IO_3V3",
+        "center_mm": [
+          81.89999876,
+          12.69988316
+        ],
+        "mask_gap_mm": 0.17039999999998656,
+        "neighbour": [
+          "C24_1"
+        ],
+        "paste_area_mm2": 0.269999999999996,
+        "min_other_paste_to_body_max_mm": 0.17367900423118954
+      },
+      {
+        "pin": 2,
+        "net": "GND",
+        "center_mm": [
+          81.89999876,
+          13.540115159999997
+        ],
+        "mask_gap_mm": 0.17039999999998656,
+        "neighbour": [
+          "C24_2"
+        ],
+        "paste_area_mm2": 0.269999999999996,
+        "min_other_paste_to_body_max_mm": 0.17367900423118954
+      }
+    ],
+    "dist_from_pin1_to_U15_4": 21.245440261260804,
+    "dist_center_to_U15_4": 20.867551091194127
+  },
+  "plated_connectivity": {
+    "plate_holes": 971,
+    "via_count": 951,
+    "copper_islands": [
+      994,
+      738,
+      753,
+      763,
+      736,
+      699
+    ],
+    "named_nets": 202,
+    "pad_keys": 1144,
+    "split_pads": [],
+    "missing": [],
+    "shorts": [],
+    "opens": [],
+    "via_mismatch": []
+  },
+  "limits": "Engineering geometry/DFM only. No power, EMI or SI rerun or physical measurements."
+}

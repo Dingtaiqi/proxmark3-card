@@ -1,0 +1,2 @@
+case,pitch_mm,model,profile,W,ambient_C,top_peak_C,bottom_peak_C,case_lumped_C,U5_board_C,U9_board_C,U15_board_C,via_pad_W,heat_error_W,iterations,eps_in,eps_out,h_in,h_out,assumed_pad_KW,ext_area_m2
+finefree,0.1,free,normal,2.24,25.0,75.64870685781545,72.62696443281908,,71.56706684258495,65.64771142517333,66.21453065054999,0.0,7.90507268533247e-08,6,0.85,0,5,0,0,0.010640799999999999

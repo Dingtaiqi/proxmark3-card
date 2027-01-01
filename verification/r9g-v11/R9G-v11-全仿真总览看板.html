@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SI3-R9G-PROTO v11 全仿真总览与首板验收看板</title>
+<title>SI3-R9G-PROTO v11 与 v12 仿真总览</title>
 <style>
   :root {
     --bg: #0b101b; --panel: #131b2c; --panel2: #192338; --border: #263450;
@@ -86,16 +86,21 @@
     #t7 th,#t7 td {padding:8px 6px;line-height:1.55}
     #t7 .img-meta {padding:10px}.modal{padding:10px}.modal img{max-height:79vh}
   }
+  #t8 p {font-size:14px;line-height:1.72;margin:8px 0}
+  #t8 .eyebrow {font-size:13px;color:var(--accent)}
+  #t8 .comparison {border:1px solid #946934}
+  #t8 .comparison h2 {border-left-color:var(--warn)}
 </style>
 </head>
 <body>
 <header>
   <div class="hdr-top">
     <div>
-      <h1>SI3-R9G-PROTO v11 全链路仿真总览与首板验收看板</h1>
-      <div class="sub">6 层 1.6 mm ENIG + POFV · XC7S15 + nRF52840 · 数字信号 · 电源 · 电磁 · 热 · 装配前验证</div>
+      <h1>SI3-R9G-PROTO v11 与 v12 仿真总览</h1>
+      <div class="sub">前七页及总览指标为 v11 历史资料。第 8 页对照任务 17 与 v12 投板前复核。</div>
     </div>
     <div class="quick-links">
+      <a href="#t8">v12 投板前复核</a>
       <a href="R9G-v11-测点定位.html" target="_blank">📍 打开首板测点定位图</a>
       <a href="09-RFID线圈电磁/overnight/OVERNIGHT_3D_EM_REPORT.md" target="_blank">📄 RFID 3D EM 报告</a>
       <a href="13-全板深度仿真补全/WAVE1_4_SUMMARY.md" target="_blank">📄 Waves 1–4 汇总</a>
@@ -105,7 +110,7 @@
 
 <div class="wrap">
   <div class="kpi-grid">
-    <div class="kpi"><div class="k-label">双频 RFID 线圈 (3D FEM + FDTD)</div><div class="k-val ok">三方收敛 PASS</div><div class="k-sub">HF 1.045 µH (SRF 114 MHz) · LF 93.3 µH · C84–C95 无需改料</div></div>
+    <div class="kpi"><div class="k-label">双频 RFID 线圈 (3D FEM + FDTD)</div><div class="k-val warn">优先测 40.68 MHz</div><div class="k-sub">v11 裸板 H3 扫参最小余量约 0.99 dB，待实测</div></div>
     <div class="kpi"><div class="k-label">80 MSPS ADC 总线与时钟</div><div class="k-val ok">+4.84 ns 裕量</div><div class="k-sub">眼高 3.23–3.28 V · 总偏斜 0.266 ns · 3D 串扰已核验</div></div>
     <div class="kpi"><div class="k-label">全板 7 轨 PDN（原版 vs 国产）</div><div class="k-val ok">6 稳压轨重合</div><div class="k-sub">国产电感满载仅 +0.1 °C · 降本 ~¥239</div></div>
     <div class="kpi"><div class="k-label">3D 瞬态热仿真与外壳</div><div class="k-val warn">禁密闭塑料壳</div><div class="k-sub">塑料壳 96.6 °C → 铝壳+1mm导热垫 53.8 °C (-43 °C)</div></div>
@@ -121,6 +126,7 @@
     <button class="tab-btn" onclick="showTab('t5', this)">💻 5. FPGA RTL 回归 &amp; 3 套固件 (Wave 6)</button>
     <button class="tab-btn" onclick="showTab('t6', this)">✅ 6. 首板实测验收清单</button>
     <button class="tab-btn" id="tab7" aria-controls="t7" onclick="showTab('t7', this)">📶 7. 数据线 SI 与 EMI 预合规（任务 15–16）</button>
+    <button class="tab-btn" id="tab8" aria-controls="t8" onclick="showTab('t8', this)">8. v11 谐波与 v12 投板复核（任务 17–18）</button>
   </div>
 
   <div id="t1" class="tab-pane active">
@@ -479,6 +485,70 @@
       </div>
     </div>
   </div>
+  <div id="t8" class="tab-pane" aria-labelledby="tab8">
+    <div class="eyebrow">任务 17–18　/　v11 基准与 v12 实际铜面　/　工程模型，待首板验证</div>
+    <div class="task-links">
+      <a href="../r9g-v12/18-v12投板前电源与去耦/v12投板前速览.pdf">v12 八页速览</a>
+      <a href="../r9g-v12/18-v12投板前电源与去耦/v12投板前复核.md">任务 18 报告</a>
+      <a href="../r9g-v12/18-v12投板前电源与去耦/results/decisions.csv" download>USB 支路对照</a>
+      <a href="17-13p56MHz谐波与板内自干扰EMI/13p56MHz谐波与板内自干扰EMI报告.md">任务 17 报告</a>
+      <a href="17-13p56MHz谐波与板内自干扰EMI/首板复核记录.csv" download>v11 首板记录表</a>
+      <a href="../../hardware/si3/r9g-v12/README.md">v12 工程说明</a>
+    </div>
+    <div class="si-intro">
+      <div class="sec-box">
+        <h2>v12 已加入 C129，移动 C70</h2>
+        <p>281 颗全部在顶面。U15 的 13.56 MHz 供电磁感应分量从空焊时的 5.21 mVpp 降到装配时的 0.86 mVpp。额外的 U17、U18 旁路仍是假设接法。</p>
+        <p>生产前按 v12 成套核对 BOM、CPL 和 Gerber。L5 的电极覆盖对贴装偏差敏感，首件需要检查钢网和焊点。</p>
+      </div>
+      <div class="sec-box comparison">
+        <h2>首板优先看供电和 40.68 MHz</h2>
+        <p>U6 与 U8 在 U9 前级。先用可控电源测试，再抓取插入首峰、112 ms 记录和掉电反灌。候选阻尼尚未装板。</p>
+        <p>同一时间窗内 H3 估值为 v11 的 38.457 与 v12 的 38.462 dBµV/m。两组 v12 计算都触及步数上限，未达到 −80 dB 残能目标，仍需实测。</p>
+      </div>
+    </div>
+    <div class="sec-box"><h2>任务 18 · v12 投板前复核</h2><div class="img-grid">
+      <div class="img-card" role="button" tabindex="0" aria-label="放大18A · USB 插拔" onclick="openModal('../r9g-v12/18-v12投板前电源与去耦/figures/18A-USB保护候选.png', '18A · USB 插拔')">
+        <img src="../r9g-v12/18-v12投板前电源与去耦/figures/18A-USB保护候选.png" alt="18A · USB 插拔" loading="lazy" decoding="async">
+        <div class="img-meta"><div class="img-title">18A · USB 插拔</div><div class="img-cap">比较 U6 与 U8 的过冲、压降和功耗。</div></div>
+      </div>
+      <div class="img-card" role="button" tabindex="0" aria-label="放大18B · 供电去耦" onclick="openModal('../r9g-v12/18-v12投板前电源与去耦/figures/18B-去耦与供电阻抗.png', '18B · 供电去耦')">
+        <img src="../r9g-v12/18-v12投板前电源与去耦/figures/18B-去耦与供电阻抗.png" alt="18B · 供电去耦" loading="lazy" decoding="async">
+        <div class="img-meta"><div class="img-title">18B · 供电去耦</div><div class="img-cap">区分 C129 实装与额外电容模型。</div></div>
+      </div>
+      <div class="img-card" role="button" tabindex="0" aria-label="放大18C · 散热与外壳" onclick="openModal('../r9g-v12/18-v12投板前电源与去耦/figures/18C-温升与外壳.png', '18C · 散热与外壳')">
+        <img src="../r9g-v12/18-v12投板前电源与去耦/figures/18C-温升与外壳.png" alt="18C · 散热与外壳" loading="lazy" decoding="async">
+        <div class="img-meta"><div class="img-title">18C · 散热与外壳</div><div class="img-cap">板面热点与外壳均温分开记录。</div></div>
+      </div>
+      <div class="img-card" role="button" tabindex="0" aria-label="放大18D · AUX 与反灌" onclick="openModal('../r9g-v12/18-v12投板前电源与去耦/figures/18D-AUX启动与反灌.png', '18D · AUX 与反灌')">
+        <img src="../r9g-v12/18-v12投板前电源与去耦/figures/18D-AUX启动与反灌.png" alt="18D · AUX 与反灌" loading="lazy" decoding="async">
+        <div class="img-meta"><div class="img-title">18D · AUX 与反灌</div><div class="img-cap">核对瞬态低点与关断延迟。</div></div>
+      </div>
+      <div class="img-card" role="button" tabindex="0" aria-label="放大18E · 电感焊盘" onclick="openModal('../r9g-v12/18-v12投板前电源与去耦/figures/18E-电感焊盘公差.png', '18E · 电感焊盘')">
+        <img src="../r9g-v12/18-v12投板前电源与去耦/figures/18E-电感焊盘公差.png" alt="18E · 电感焊盘" loading="lazy" decoding="async">
+        <div class="img-meta"><div class="img-title">18E · 电感焊盘</div><div class="img-cap">覆盖比例表示几何交集，不能作为良率。</div></div>
+      </div>
+      <div class="img-card" role="button" tabindex="0" aria-label="放大18F · 谐波对照" onclick="openModal('../r9g-v12/18-v12投板前电源与去耦/figures/18F-v12谐波对照.png', '18F · 谐波对照')">
+        <img src="../r9g-v12/18-v12投板前电源与去耦/figures/18F-v12谐波对照.png" alt="18F · 谐波对照" loading="lazy" decoding="async">
+        <div class="img-meta"><div class="img-title">18F · 谐波对照</div><div class="img-cap">按相同激励和时间窗核对两版场解。</div></div>
+      </div>
+    </div></div>
+
+    <div class="sec-box"><h2>任务 17 · v11 线圈谐波与板内自干扰</h2><div class="img-grid">
+      <div class="img-card" role="button" tabindex="0" aria-label="放大17A · 谐波辐射" onclick="openModal('17-13p56MHz谐波与板内自干扰EMI/figures/17A_HF_harmonics_3m_EMI.png', '17A · 谐波辐射')">
+        <img src="17-13p56MHz谐波与板内自干扰EMI/figures/17A_HF_harmonics_3m_EMI.png" alt="17A · 谐波辐射" loading="lazy" decoding="async">
+        <div class="img-meta"><div class="img-title">17A · 谐波辐射</div><div class="img-cap">40.68 MHz 源端扫参上沿约 39.01 dBµV/m。</div></div>
+      </div>
+      <div class="img-card" role="button" tabindex="0" aria-label="放大17B · 敏感走线" onclick="openModal('17-13p56MHz谐波与板内自干扰EMI/figures/17B_nearfield_emf_and_U15_fix.png', '17B · 敏感走线')">
+        <img src="17-13p56MHz谐波与板内自干扰EMI/figures/17B_nearfield_emf_and_U15_fix.png" alt="17B · 敏感走线" loading="lazy" decoding="async">
+        <div class="img-meta"><div class="img-title">17B · 敏感走线</div><div class="img-cap">检查复位、配置、片选和 U15 供电。</div></div>
+      </div>
+      <div class="img-card" role="button" tabindex="0" aria-label="放大17C · 电感漏磁" onclick="openModal('17-13p56MHz谐波与板内自干扰EMI/figures/17C_inductor_leakage_to_LF_AFE.png', '17C · 电感漏磁')">
+        <img src="17-13p56MHz谐波与板内自干扰EMI/figures/17C_inductor_leakage_to_LF_AFE.png" alt="17C · 电感漏磁" loading="lazy" decoding="async">
+        <div class="img-meta"><div class="img-title">17C · 电感漏磁</div><div class="img-cap">实际漏磁系数与底噪需要样品对照。</div></div>
+      </div>
+    </div></div>
+  </div>
 </div>
 
 <div id="modal" class="modal" onclick="this.classList.remove('open')">
@@ -504,7 +574,7 @@ function openModal(src, title) {
 }
 
 function followSection() {
-  if (!/^#t[1-7]$/.test(location.hash)) return;
+  if (!/^#t[1-8]$/.test(location.hash)) return;
   const id = location.hash.slice(1);
   showTab(id,document.querySelectorAll('.tab-btn')[Number(id.slice(1))-1]);
 }
@@ -512,7 +582,7 @@ window.addEventListener('hashchange',followSection);
 followSection();
 document.addEventListener('keydown',e => {
   if(e.key === 'Escape') document.getElementById('modal').classList.remove('open');
-  if((e.key === 'Enter' || e.key === ' ') && e.target.matches('#t7 .img-card')) {
+  if((e.key === 'Enter' || e.key === ' ') && e.target.matches('#t7 .img-card, #t8 .img-card')) {
     e.preventDefault();
     e.target.click();
   }

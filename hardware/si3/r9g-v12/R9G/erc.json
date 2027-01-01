@@ -1,0 +1,67 @@
+[
+  {
+    "type": "warn",
+    "rule": "ATTRMATCHCODE",
+    "primitives": [
+      {
+        "primitiveId": "c950cf7d3081ee4f",
+        "sheet": "8a23a7506ab41eb3",
+        "name": "U8($7I10)"
+      },
+      {
+        "primitiveId": "82fbb8e8c51cdf01",
+        "sheet": "6097a1349b32cb94",
+        "name": "U10($8I11)"
+      },
+      {
+        "primitiveId": "5e1ed64199405fbf",
+        "sheet": "6097a1349b32cb94",
+        "name": "U12($8I12)"
+      },
+      {
+        "primitiveId": "187d3cb948ccec6d",
+        "sheet": "6097a1349b32cb94",
+        "name": "R102($8I22)"
+      },
+      {
+        "primitiveId": "1acd6867cc86444f",
+        "sheet": "6097a1349b32cb94",
+        "name": "L5($8I24)"
+      },
+      {
+        "primitiveId": "cf3a2aa37a24ccb9",
+        "sheet": "f55cdc8f86fc453c",
+        "name": "U13($9I4)"
+      },
+      {
+        "primitiveId": "059bfd78b9761e4b",
+        "sheet": "15a289558000f7bc",
+        "name": "U30($22I7)"
+      }
+    ]
+  },
+  {
+    "type": "warn",
+    "rule": "CHECKFLOATPIN",
+    "primitives": [
+      {
+        "primitiveId": "15f19d3c4c997c97-e3",
+        "sheet": "8a23a7506ab41eb3",
+        "designator": "U9",
+        "name": "10"
+      },
+      {
+        "primitiveId": "15f19d3c4c997c97-e27",
+        "sheet": "8a23a7506ab41eb3",
+        "designator": "U9",
+        "name": "4"
+      },
+      {
+        "primitiveId": "15f19d3c4c997c97-e31",
+        "sheet": "8a23a7506ab41eb3",
+        "designator": "U9",
+        "name": "3"
+      }
+    ]
+  }
+]
