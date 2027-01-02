@@ -1,26 +1,32 @@
 # Proxmark3 Card
 
-**当前硬件为 SI3 R9G-PROTO v12，处于工程样板复核阶段。** 板框为 85.60 × 54.00 mm，六层，281 颗器件全部在顶面。v12 新增 U15 的 100 nF 旁路 C129，并移动 C70。USB 入口阻尼和 U17、U18 的额外旁路仍为仿真候选。尚未完成首板实测。
+**当前首板推荐版本为 SI3 R9G-PROTO v13.1。** 85.60 × 54.00 mm，六层，顶面贴装 300 颗，背面 0 颗。已冻结 PCB、原理图、101 行 BOM 与坐标。8 对 0402 附近器件的间距已调整。尚未打板，电源表现与良率待实物验证。
 
-[硬件说明](hardware/si3/r9g-v12/) · [嘉立创 EDA 工程](hardware/si3/r9g-v12/R9G/si3-r9g-v12-u15-native.epro2) · [八页投板前速览](verification/r9g-v12/18-v12投板前电源与去耦/v12投板前速览.pdf) · [v12 验证索引](verification/r9g-v12/) · [离线看板](verification/r9g-v11/R9G-v11-全仿真总览看板.html#t8)
+[封版硬件](hardware/si3/r9g-v13.1/) · [导入嘉立创 EDA 专业版](hardware/si3/r9g-v13.1/R9G/si3-r9g-v13p1-native.epro2) · [逐脚与装配复核](verification/r9g-v13.1/) · [184 脚四路核对表](verification/r9g-v13.1/关键器件逐脚四路核对.csv)
 
-![v12 顶面新增 C129、移动 C70 及内层电源路径](hardware/si3/r9g-v12/review/v12顶面改动和内层接线.png)
-
-## 选用 v12 文件
+## 首板文件
 
 | 用途 | 文件与注意事项 |
-| --- | --- |
-| 打开工程 | 嘉立创 EDA 专业版可直接导入 [原生 .epro2](hardware/si3/r9g-v12/R9G/si3-r9g-v12-u15-native.epro2)。也可解压[文件夹工程 ZIP](hardware/si3/r9g-v12/PCB/si3-r9g-v12-u15-folder.zip)，保留完整目录并打开其中的 .eprj3。 |
-| 裸板加工 | [Gerber 和钻孔](hardware/si3/r9g-v12/R9G/gerber.zip)。标称板厚 1.6 mm。盘中孔按树脂塞孔与电镀盖帽核对。 |
-| 单板 SMT 询价 | [Excel](hardware/si3/r9g-v12/quotation/SMT-BOM.xlsx) 或 [CSV](hardware/si3/r9g-v12/quotation/SMT-BOM.csv) 任选一份，配合 [v12 顶面坐标](hardware/si3/r9g-v12/R9G/SMT-CPL.csv)。92 行、281 颗，其中 9 颗客供、272 颗厂供。 |
-| 追溯原始设计 | [EDA 工程 BOM](hardware/si3/r9g-v12/R9G/SMT-BOM.csv) · [原理图网表](hardware/si3/r9g-v12/R9G/schematic-netlist.json) · [供料与装配说明](hardware/si3/r9g-v12/quotation/) · [SHA-256 清单](hardware/si3/r9g-v12/SHA256.txt) |
+|---|---|
+| 嘉立创制板 | [Gerber 和钻孔](hardware/si3/r9g-v13.1/R9G/gerber.zip) · [制板备注](hardware/si3/r9g-v13.1/给嘉立创.txt)。按 1.6 mm 档、JLC06161H-3313、树脂塞孔加电镀盖帽核对。 |
+| 晚成鸟核价 | [完整询价包](hardware/si3/r9g-v13.1/quotation/R9G-v13.1-晚成鸟单面询价-首板封版.zip) 内有单表 Excel、CPL、Gerber、供料说明和两张装配图。9 颗客供，291 颗厂供。 |
+| 设计与装配 | [工程 BOM](hardware/si3/r9g-v13.1/R9G/SMT-BOM.csv) · [CPL](hardware/si3/r9g-v13.1/R9G/SMT-CPL.csv) · [网表](hardware/si3/r9g-v13.1/R9G/schematic-netlist.json) · [核价表逐件核对](verification/r9g-v13.1/核价与工程逐位号.csv) · [校验清单](hardware/si3/r9g-v13.1/SHA256SUMS.txt) |
 
-**BOM、CPL 与 Gerber 请按版本成套使用。** v11 只有 280 个位号，C70 的位置也不同。v12 设计 BOM 中 C42 为 6.3 V，询价版将 C42 单独列为 16 V。投产前还需核实入口过压、掉电反灌、L2–L5 焊盘和钢网、阻焊桥与温升。
+请使用同一套文件。Gerber 校验值以 `a5583a391cd3` 开头，勿与早期坐标混用。嘉立创 EDA 专业版 4.1.123 原生 DRC 0、飞线 0，ERC 0 错误、12 项属性警告。18 µm、25 µm 两档 CAM 均无开短路。最小顶面阻焊桥 83 µm。
 
-## 验证进度
+## 首板固件与装配注意事项
+
+1. **先确认 IO_3V3，再轮询 AFE_PG。** U13 的 AFE_5V 在 C55 为 100 nF 的厂商模型中约 46.72 ms 到 90%，约 46.83 ms 时 PG 越过 2.31 V。约 47 ms 是仿真参考，尚未实测。U6.W24 / P1.02 读取 AFE_PG，应设置超时和故障处理，首板同步测 AFE_5V，不用固定延时放行负载。
+2. **分开处理 AUX 电压和 PG。** U6.B9 / P0.30 / AIN6 通过 R115 10 kΩ 采样 AUX_1V8，固件应使用 SAADC。U11.6 AUX_PG 以 R113 3 kΩ 上拉到 SYS_5V，仅送 U33.1。U6.A12 / P0.02 请求 IO，U33.4 允许 U12 启动。失压先撤销请求，故障恢复须防止未经确认再次上电。本次只封硬件，原应用固件未改。
+3. **晚成鸟先核对 U6 钢网。** 73 个外围开口在 0.10 mm 钢网下最低面积比为 0.651，局部 0.09 mm 为 0.723，请厂方确认印刷、脱模和首件 SPI。U15 还需确认实际塑封飞边。U33 旁的旧 R17 字样及 D7 邻近丝印要让开焊盘，先看 CAM 生产稿再投产。
+
+![封版顶面视图。D6 的阴极朝下，D7 的阴极朝上，U33 的 1 脚在左上。](verification/r9g-v13.1/顶面极性与联锁引脚.png)
+
+## 验证记录与历史版本
 
 | 范围 | 已有记录 | 首板重点 |
-| --- | --- | --- |
+|---|---|---|
+| v13.1 封版 | [核查摘要](verification/r9g-v13.1/封版核查摘要.json) · [8 对装配净距](verification/r9g-v13.1/八对0402装配净距.csv) · [ERC](verification/r9g-v13.1/erc.json) | 用限流 5 V 电源分级上电，检查快速重插、AUX 联锁、反灌及掉电，保留插入 100 ms 后波形。 |
 | v12 设计与制造 | [DRC 和飞线](hardware/si3/r9g-v12/R9G/pcb-check.json) 0 / 0。[ERC](hardware/si3/r9g-v12/R9G/erc.json) 0 错误、10 项警告。[18 µm](hardware/si3/r9g-v12/R9G/CAM-0.018mm.json) 和 [25 µm](hardware/si3/r9g-v12/R9G/CAM-0.025mm.json) 两档 CAM 均未检出开短路。 | [DFM](hardware/si3/r9g-v12/R9G/DFM-audit-R9G.json) 和 [U17/U18 供电路径](hardware/si3/r9g-v12/review/U17-U18.svg) |
 | v12 任务 18 | [投板前综合复核](verification/r9g-v12/18-v12投板前电源与去耦/v12投板前复核.md) 覆盖 USB 插拔、AUX、去耦、C70 移位、温升、贴装公差和三维场对比。 | 先测 U6、U8 与 U9 两侧的电压和掉电反灌，再测 U15 纹波、AUX 负载瞬态和外壳温升。 |
 | v11 任务 17 | [谐波和板内自干扰](verification/r9g-v11/17-13p56MHz谐波与板内自干扰EMI/13p56MHz谐波与板内自干扰EMI报告.md) · [空白记录表](verification/r9g-v11/17-13p56MHz谐波与板内自干扰EMI/首板复核记录.csv) | 优先测 40.68 MHz。同一时间窗内 v11 与 v12 的场强差异小于模型不确定性，尚无整机合规结论。 |
@@ -28,8 +34,9 @@
 
 ## FPGA、固件与历史版本
 
-v12 保留双频线圈、nRF52840、Spartan-7 XC7S15、ADC08100 和 X4 的 80 MHz 参考时钟。已有 [v11 构建与回归记录](verification/r9g-v11/14-深度全波与固件渲染/WAVE5_7_SUMMARY.md)。v12 尚无实板验证的位流和固件组合。
+v13.1 保留双频线圈、nRF52840、Spartan-7 XC7S15、ADC08100 和 X4 的 80 MHz 参考时钟。已有 [v11 构建与回归记录](verification/r9g-v11/14-深度全波与固件渲染/WAVE5_7_SUMMARY.md)。v13.1 尚无实板验证的位流和固件组合。
 
+- [v12 硬件交付](hardware/si3/r9g-v12/) · [v12 复核](verification/r9g-v12/) · [v11 与 v12 仿真看板](verification/r9g-v11/R9G-v11-全仿真总览看板.html#t8)
 - [v11 硬件交付](hardware/si3/r9g-v11/) · [v11 验证资料与离线看板](verification/r9g-v11/) · [测点定位](verification/r9g-v11/R9G-v11-测点定位.html)
 - [SI3 RTL](fpga/si3/README.md) · [实现记录](fpga/si3/prebuilt/) · [nRF 台架](firmware/nrf52-bringup/) · [PM3 移植记录](firmware/pm3-port/)
 - [SI2 与 R9B 历史记录](docs/si2-and-r9b.md)

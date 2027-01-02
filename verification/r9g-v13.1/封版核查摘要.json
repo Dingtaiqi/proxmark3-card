@@ -1,0 +1,177 @@
+{
+ "hardware": "SI3-R9G-PROTO v13.1",
+ "status": "首板候选，尚未制板或实测",
+ "physical_testing": false,
+ "tools": "嘉立创 EDA 专业版 4.1.123",
+ "pages": 23,
+ "release_archive_sha256": "c721a2e046363c7488ed6a488797b10bc03fb7deaf63aa6dfa0fba12fec3f654",
+ "raw_archive_before_clean_sha256": "500ad8c537c29ef0f8b0daafa6bd8d6fde80f6175335b719a086dfbf9960c230",
+ "public_project": {
+  "headers_without_authors": 31,
+  "eda_documents": 289,
+  "cam_reimported": true,
+  "netlist_excludes_only_different_projectId": true,
+  "max_deviation_mm": {
+   "Gerber_TopLayer.GTL": 1e-05,
+   "Gerber_TopAssemblyLayer.GTA": 1.02e-05
+  },
+  "CPL_BOM_bytes_equal": true,
+  "drill_and_slot_positions_match": true,
+  "fly_rows_match": true
+ },
+ "frozen_files": {
+  "CAM-0.018mm.json": "3838d99888187878256b61d12535dac07562466e85a6a6c0b0326106a76b2a15",
+  "CAM-0.025mm.json": "a5522d8a0169e84fe41061046f8715594410932245a92cb6d1d9ec6aa9cb556c",
+  "DFM-audit-R9G.json": "3131f357311691fabdbde7a8d49b990b9acbbd855441b765e89a81a47262c1b2",
+  "erc.json": "45280c8b5605fe92f7c07ff38cb1e71a2bb27d267af5b0d31c500b30347be525",
+  "gerber.zip": "a5583a391cd3e8d28a458f31329fb3d4c7abb3d9451f7c42c214406b3569f673",
+  "pcb-check.json": "08583ad560d36dcad1ad6fa146bf5be091bad13e106fdad1dd2831a324150ce5",
+  "schematic-netlist.json": "6973d22ae173f0d5d09f505357b8c119ded6aa988c02ad946d28863cf1297bdb",
+  "SMT-BOM.csv": "9c45d7c9e6f21052b591c442f5d879fcbfc3d79ed439759008d8e34028b9fae1",
+  "SMT-CPL.csv": "da7118e0b5c9b1531d4adb90f7c4d50fe6391826a76c868e68299edd73917f01"
+ },
+ "release_top": 300,
+ "release_bottom": 0,
+ "no_bottom_paste": true,
+ "self_supplied": [
+  "U2",
+  "U5",
+  "U6",
+  "U12",
+  "U14",
+  "U16",
+  "U19",
+  "U22",
+  "U29"
+ ],
+ "supplier_placements": 291,
+ "rows": 101,
+ "excel_csv_cells_checked": 1020,
+ "new_since_v12": [
+  "C130",
+  "C131",
+  "C132",
+  "C133",
+  "C134",
+  "C135",
+  "D6",
+  "D7",
+  "D8",
+  "R110",
+  "R111",
+  "R112",
+  "R113",
+  "R114",
+  "R115",
+  "R116",
+  "R117",
+  "R118",
+  "U33"
+ ],
+ "modified_pins_since_v12": [
+  "C128_1",
+  "C42_1",
+  "C46_1",
+  "U11_3",
+  "U11_6",
+  "U12_13",
+  "U28_1",
+  "U28_2",
+  "U28_3",
+  "U28_6",
+  "U32_5",
+  "U6_AD2",
+  "U6_B9",
+  "U8_1",
+  "U8_3"
+ ],
+ "ic_and_RC": {
+  "新增": 41,
+  "改接": 15,
+  "关联复核": 128
+ },
+ "pad_checks": {
+  "explicit_pin_contracts": 184,
+  "component_references": 53,
+  "pass": 184,
+  "unmatched": 0,
+  "every_sch_pin": 1170,
+  "unconnected": 106,
+  "xy_max_mm": 1.7261902143418788e-06,
+  "named_nets": 210,
+  "fly_alias": {
+   "OE_POWER_OK": "NET_19"
+  },
+  "CAM_pitch_um": [
+   18,
+   25
+  ],
+  "opens": 0,
+  "shorts": 0,
+  "missing": 0
+ },
+ "eda": {
+  "drc": 0,
+  "ratlines": 0,
+  "ERC_errors": 0,
+  "ERC_attribute_warnings": 12,
+  "warning_refs": [
+   "U8",
+   "D6",
+   "D7",
+   "L2",
+   "L3",
+   "U10",
+   "U12",
+   "L5",
+   "U13",
+   "L4",
+   "X4",
+   "U30"
+  ]
+ },
+ "geometry": {
+  "total": 964,
+  "initial": 951,
+  "grew": 540,
+  "added": 14,
+  "removed": 1,
+  "decreased": 1,
+  "kept": 409,
+  "moved": 13,
+  "sizes": {
+   "0.45": 94,
+   "0.5": 731,
+   "0.48": 110,
+   "0.46": 29
+  },
+  "min_drill_to_drill_um": 308.0,
+  "min_drill_to_other_um": 175.01,
+  "min_ring_to_other_um": 92.161,
+  "min_annulus_um": 75.0,
+  "top_paste_pad_count": 1146,
+  "mask_relations": 430,
+  "vias_intersect_mask": 429,
+  "partial": 115,
+  "partial_pairs": 116,
+  "nominal_clearance_mm": 0.222,
+  "body_pairs": 44850,
+  "nominal_overlap": 0,
+  "lower_mask_gap_um": 83.0,
+  "top_silkscreen_intersecting_windows": 21,
+  "paste_outside_mask": 0,
+  "apertures": 1158,
+  "area_ratio_100": 0.65097347703988,
+  "area_ratio_90": 0.7233038633776444,
+  "u6_lt066_at100": 73,
+  "special_burr": [
+   "U15/U5",
+   "R118/U15"
+  ]
+ },
+ "timing_reference_only": {
+  "source": "TI TPS63050 SLVM997B grouped SS=100nF, prior v13.1 model, nominal 4.85V; not measured on hardware",
+  "time_to90_ms": 46.720717386783186,
+  "pg_above_2p31_ms": 46.83104723200758
+ }
+}

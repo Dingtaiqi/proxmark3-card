@@ -17,3 +17,5 @@ hardware/si3/r9g-v11/PCB/eprj3-intro.md -whitespace
 hardware/si3/r9g-v12/** -text whitespace=cr-at-eol
 verification/r9g-v11/17-*/** -text whitespace=cr-at-eol
 verification/r9g-v12/** -text whitespace=cr-at-eol
+hardware/si3/r9g-v13.1/** -text whitespace=cr-at-eol
+verification/r9g-v13.1/** -text whitespace=cr-at-eol
