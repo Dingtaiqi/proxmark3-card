@@ -27,6 +27,7 @@
 | 范围 | 已有记录 | 首板重点 |
 |---|---|---|
 | v13.1 封版 | [核查摘要](verification/r9g-v13.1/封版核查摘要.json) · [8 对装配净距](verification/r9g-v13.1/八对0402装配净距.csv) · [ERC](verification/r9g-v13.1/erc.json) | 用限流 5 V 电源分级上电，检查快速重插、AUX 联锁、反灌及掉电，保留插入 100 ms 后波形。 |
+| v13.1 缺货与降本 | [全量101行立创盘点](verification/r9g-v13.1/bom-cost-down/v13p1-全量101行立创实时盘点.csv) · [缺货与国产替代](verification/r9g-v13.1/bom-cost-down/v13p1-缺货与高价国产替代清单.md) · [单板 MOQ 控本](verification/r9g-v13.1/bom-cost-down/v13p1-单板MOQ极致控本方案.md) | 2027-01-02 `lceda` 实时盘点（CNY 含 13% 增值税）：零改 PCB 解开 7 行 0 库存；92 行全现货 1 板起购总价由原 85 行 ¥307.61 降至 ¥288.38（Tier 1）或 ¥228.53（Tier 1+2）。 |
 | v12 设计与制造 | [DRC 和飞线](hardware/si3/r9g-v12/R9G/pcb-check.json) 0 / 0。[ERC](hardware/si3/r9g-v12/R9G/erc.json) 0 错误、10 项警告。[18 µm](hardware/si3/r9g-v12/R9G/CAM-0.018mm.json) 和 [25 µm](hardware/si3/r9g-v12/R9G/CAM-0.025mm.json) 两档 CAM 均未检出开短路。 | [DFM](hardware/si3/r9g-v12/R9G/DFM-audit-R9G.json) 和 [U17/U18 供电路径](hardware/si3/r9g-v12/review/U17-U18.svg) |
 | v12 任务 18 | [投板前综合复核](verification/r9g-v12/18-v12投板前电源与去耦/v12投板前复核.md) 覆盖 USB 插拔、AUX、去耦、C70 移位、温升、贴装公差和三维场对比。 | 先测 U6、U8 与 U9 两侧的电压和掉电反灌，再测 U15 纹波、AUX 负载瞬态和外壳温升。 |
 | v11 任务 17 | [谐波和板内自干扰](verification/r9g-v11/17-13p56MHz谐波与板内自干扰EMI/13p56MHz谐波与板内自干扰EMI报告.md) · [空白记录表](verification/r9g-v11/17-13p56MHz谐波与板内自干扰EMI/首板复核记录.csv) | 优先测 40.68 MHz。同一时间窗内 v11 与 v12 的场强差异小于模型不确定性，尚无整机合规结论。 |
